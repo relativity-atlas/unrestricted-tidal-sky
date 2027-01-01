@@ -231,13 +231,17 @@ def contrast(a, b):
     return (hi + 0.05) / (lo + 0.05)
 
 
-def contrast_pairs(css):
+def palette(css):
+    """The one palette of the site: light for every visitor, with no block that follows the device setting."""
     blocks = re.findall(r":root\{(.*?)\}", css, re.S)
-    dark = dict(re.findall(r"--([a-z-]+):(#[0-9a-fA-F]{3,6})", blocks[0]))
-    light = dict(dark)
-    light.update(re.findall(r"--([a-z-]+):(#[0-9a-fA-F]{3,6})", blocks[1]))
+    if len(blocks) != 1 or "prefers-color-scheme" in css or not blocks[0].startswith("color-scheme:light;"):
+        raise AssertionError("the style sheet must hold exactly one palette, declared light")
+    return dict(re.findall(r"--([a-z-]+):(#[0-9a-fA-F]{3,6})", blocks[0]))
+
+
+def contrast_pairs(css):
     rows = []
-    for mode, t in (("dark", dark), ("light", light)):
+    for mode, t in (("light", palette(css)),):
         for fg, bg in (("text", "bg"), ("strong", "bg"), ("muted", "bg"), ("link", "bg"), ("accent", "bg"),
                        ("text", "panel"), ("muted", "panel"), ("link", "panel"), ("accent", "panel"),
                        ("text", "code"), ("button-text", "button-bg")):
@@ -1622,12 +1626,9 @@ BOX_PAIRS = [(fg, bg) for bg in ("panel", "code", "bg") for fg in ("text", "stro
 
 
 def box_contrast(css):
-    """Every text colour on every background of the guide's boxes and the plain-words block, in both schemes."""
-    blocks = re.findall(r":root\{(.*?)\}", css, re.S)
-    dark = dict(re.findall(r"--([a-z-]+):(#[0-9a-fA-F]{3,6})", blocks[0]))
-    light = dict(dark, **dict(re.findall(r"--([a-z-]+):(#[0-9a-fA-F]{3,6})", blocks[1])))
+    """Every text colour on every background of the guide's boxes and the plain-words block, in the one palette."""
     return [(mode, fg, bg, round(contrast(t[fg], t[bg]), 2))
-            for mode, t in (("dark", dark), ("light", light)) for fg, bg in BOX_PAIRS]
+            for mode, t in (("light", palette(css)),) for fg, bg in BOX_PAIRS]
 
 
 class GuideSiteTest(unittest.TestCase):
@@ -1635,7 +1636,7 @@ class GuideSiteTest(unittest.TestCase):
 
     def test_box_contrast(self):
         rows = box_contrast((SITE / "assets/style.css").read_text(encoding="utf-8"))
-        self.assertEqual(len(rows), 30)
+        self.assertEqual(len(rows), 15)
         self.assertEqual([r for r in rows if r[3] < 4.5], [])
 
     def test_guide_pages(self):
