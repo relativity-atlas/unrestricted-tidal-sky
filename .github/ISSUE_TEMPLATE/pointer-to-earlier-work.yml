@@ -1,0 +1,30 @@
+name: Pointer to earlier work
+description: A published source that states or contains something a result states.
+title: "Earlier work: <result id>"
+body:
+  - type: textarea
+    id: citation
+    attributes:
+      label: Citation
+      description: Full citation with DOI or arXiv identifier.
+    validations:
+      required: true
+  - type: input
+    id: locator
+    attributes:
+      label: Exact locator
+      description: Page, equation or section.
+    validations:
+      required: true
+  - type: input
+    id: result_id
+    attributes:
+      label: Which result it bears on
+    validations:
+      required: true
+  - type: textarea
+    id: relation
+    attributes:
+      label: What the source states, compared with the result
+    validations:
+      required: false

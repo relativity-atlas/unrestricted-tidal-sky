@@ -1,0 +1,231 @@
+[
+ {
+  "script": "accelerating-witnesses/accelerating_witnesses.py",
+  "exit": 0,
+  "seconds": 69.0,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python",
+   "run_time_seconds"
+  ]
+ },
+ {
+  "script": "bianchi-ix/bianchi_ix_convention.py",
+  "exit": 0,
+  "seconds": 0.7,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "bivector-divergences/bivector_divergence_convention.py",
+  "exit": 0,
+  "seconds": 3.3,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "bridge-families/bridge_families.py",
+  "exit": 0,
+  "seconds": 5.8,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python",
+   "run_time_seconds"
+  ]
+ },
+ {
+  "script": "central-wave-trace-rate/central_wave_rate.py",
+  "exit": 0,
+  "seconds": 23.9,
+  "output_equal": "yes"
+ },
+ {
+  "script": "charged-spin-reading/spin_reading.py",
+  "exit": 0,
+  "seconds": 0.3,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "first-variation-witness/first_variation_witness.py",
+  "exit": 0,
+  "seconds": 7.4,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "family.seconds",
+   "versions"
+  ]
+ },
+ {
+  "script": "gowdy-extremes/gowdy_extremes.py",
+  "exit": 0,
+  "seconds": 6.8,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "gowdy-rate-recovery/gowdy_rate_recovery.py",
+  "exit": 0,
+  "seconds": 7.4,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "gowdy-source-remainder/gowdy_source_remainder.py",
+  "exit": 0,
+  "seconds": 12.8,
+  "output_equal": "yes"
+ },
+ {
+  "script": "groebner-basis-one/groebner_basis_one.py",
+  "exit": 0,
+  "seconds": 0.3,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "groebner-basis-one-additions/groebner_certificate.py",
+  "exit": 0,
+  "seconds": 0.4,
+  "output_equal": "yes"
+ },
+ {
+  "script": "kasner-mass-reading/kasner_reading.py",
+  "exit": 0,
+  "seconds": 3.5,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "mass-wave-row/mass_wave_row.py",
+  "exit": 0,
+  "seconds": 41.7,
+  "output_equal": "yes"
+ },
+ {
+  "script": "mass-wave-source/mass_wave_source.py",
+  "exit": 0,
+  "seconds": 0.7,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "matched-kerr-gradients/gradient_match.py",
+  "exit": 0,
+  "seconds": 0.3,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "minor-determinant/ricci_minor.py",
+  "exit": 0,
+  "seconds": 0.4,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "regularity-tensor/regularity_tensor.py",
+  "exit": 0,
+  "seconds": 3.4,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "robinson-trautman-control/robinson_trautman_control.py",
+  "exit": 0,
+  "seconds": 6.1,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "robinson-trautman-wave/first_order_extreme.py",
+  "exit": 0,
+  "seconds": 1.7,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "sky-shear-difference/sky_shear_difference.py",
+  "exit": 0,
+  "seconds": 0.5,
+  "output_equal": "yes"
+ },
+ {
+  "script": "teukolsky-route-differences/teukolsky_routes.py",
+  "exit": 0,
+  "seconds": 0.2,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "trial-reading-twist/trial_twist.py",
+  "exit": 0,
+  "seconds": 1.1,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ },
+ {
+  "script": "wave-sources-spin-and-wave/wave_sources_spin_and_wave.py",
+  "exit": 0,
+  "seconds": 30.8,
+  "output_equal": "yes"
+ },
+ {
+  "script": "wave-trace-rate/wave_rate.py",
+  "exit": 0,
+  "seconds": 3.4,
+  "output_equal": "no",
+  "equal_without_version_and_time_fields": true,
+  "fields_removed": [
+   "python"
+  ]
+ }
+]

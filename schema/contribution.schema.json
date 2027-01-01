@@ -1,0 +1,323 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Contribution card",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(proposed|contribution)-[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "kind": {
+      "enum": [
+        "reconstruction",
+        "correction",
+        "counterexample",
+        "answer-to-open-question",
+        "new-application",
+        "prior-work-pointer"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "held_fixed": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "citation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "doi_or_arxiv": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "premise",
+              "credit",
+              "context"
+            ]
+          }
+        },
+        "required": [
+          "citation",
+          "doi_or_arxiv",
+          "role"
+        ]
+      }
+    },
+    "argument": {
+      "type": "string",
+      "minLength": 1
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "script": {
+          "type": "string",
+          "pattern": ".*\\.py$"
+        },
+        "command": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2
+        },
+        "expected_record": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runtime_minutes_max": {
+          "type": "number",
+          "minimum": 0
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*==[A-Za-z0-9][A-Za-z0-9.+!-]*$"
+          }
+        },
+        "compare_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "script",
+        "command",
+        "expected_record",
+        "runtime_minutes_max",
+        "dependencies"
+      ]
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2
+          },
+          "expected": {
+            "enum": [
+              "FAIL"
+            ]
+          },
+          "reason_it_must_fail": {
+            "type": "string",
+            "minLength": 1
+          },
+          "exit": {
+            "type": "integer"
+          },
+          "differs_in": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "description",
+          "command",
+          "expected",
+          "reason_it_must_fail",
+          "exit",
+          "differs_in"
+        ]
+      },
+      "minItems": 1
+    },
+    "limits": {
+      "type": "string",
+      "minLength": 1
+    },
+    "falsifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ai_use": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "used": {
+          "type": "boolean"
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "what_for": {
+          "type": "string"
+        },
+        "verified_how": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "used",
+        "tools",
+        "what_for"
+      ]
+    },
+    "contributor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name_or_handle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orcid": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+        },
+        "credit_line": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "name_or_handle",
+        "credit_line"
+      ]
+    },
+    "licence_agreement": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "status": {
+            "enum": [
+              "stated"
+            ]
+          },
+          "evidence": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "status",
+          "evidence"
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "title",
+    "statement",
+    "hypotheses",
+    "held_fixed",
+    "targets",
+    "sources",
+    "argument",
+    "check",
+    "controls",
+    "limits",
+    "falsifier",
+    "ai_use",
+    "contributor",
+    "licence_agreement"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "prior-work-pointer"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "else": {
+        "properties": {
+          "hypotheses": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "answer-to-open-question"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "targets": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

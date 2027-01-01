@@ -1,0 +1,82 @@
+{
+ "abstract": {
+  "tex": "We investigate the emergence of algebraic speciality and its associated differential structures from an unrestricted physical description of vacuum curvature: the calibrated tidal response of light launched in arbitrary directions. Rather than selecting principal null directions or an adapted frame at the outset, we recover these structures from the sky and examine what differential information their selection retains, conceals or constrains. We propose a differential classification of speciality across event, region and transition, distinguishing exact determination, visibility and stable recovery. The unrestricted tidal sky and its first two affine derivatives resolve, each with the lower orders fixed, the \\(5\\), \\(12\\) and \\(21\\) independent complex vacuum curvature components at successive orders. On a regular type-I chart, the bending and shear of the curvature-selected frame account for the four complex first-order components left free by the scalar-invariant gradients, while one duality half of their exterior derivative remains free at second order. This freedom is realized, from a regular analytic seed, by local analytic vacuum metrics and is fully detectable through the strain of a curvature-built vector, but invisible to the local ordered extreme-wave operators. Analytic vacuum families with identical Weyl curvature at corresponding marked events exhibit different rates of optical recovery. We establish a quantitative regional converse of Goldberg--Sachs, distinguish the differential conditions underlying hidden symmetry and extreme-wave propagation, and identify a failure of stable reconstruction of the logarithmic gradient of the isolated curvature amplitude from single-event principal-ray readings through a merger. Under stated conditions,  calibrated ray fields on a registered array of neighbouring events restore controlled recovery of this gradient, with an uncertainty of at most the order of the square root of the reading error. Positive regional constancy of a curvature scalar and a signed repeated-ray derivative select local Kerr within the established vacuum type-D normal forms.",
+  "line_start": 61,
+  "line_end": 61,
+  "pdf_page": 1
+ },
+ "six_steps_lead_in": {
+  "tex": "The methodology follows six steps:",
+  "line_start": 79,
+  "line_end": 79,
+  "pdf_page": 6
+ },
+ "six_steps": [
+  {
+   "tex": "Begin with the complete calibrated description and its differential information (Section~\\ref{sec:firstsky}).",
+   "line_start": 81,
+   "line_end": 81,
+   "pdf_page": 6
+  },
+  {
+   "tex": "Recover the distinguished geometrical structures from that description (Section~\\ref{sec:freedom}).",
+   "line_start": 82,
+   "line_end": 82,
+   "pdf_page": 6
+  },
+  {
+   "tex": "Identify the information retained and concealed by particular selections (Section~\\ref{sec:freedom}).",
+   "line_start": 83,
+   "line_end": 83,
+   "pdf_page": 6
+  },
+  {
+   "tex": "Characterize the independent variations compatible with the field equations (Section~\\ref{sec:freedom}).",
+   "line_start": 84,
+   "line_end": 84,
+   "pdf_page": 6
+  },
+  {
+   "tex": "Compare their visibility across different geometrical constructions (Section~\\ref{sec:visibility}).",
+   "line_start": 85,
+   "line_end": 85,
+   "pdf_page": 6
+  },
+  {
+   "tex": "Investigate exact determination and stable recovery, establishing quantitative bounds and constructing admissible counterexamples where appropriate (Section~\\ref{sec:stations}).",
+   "line_start": 86,
+   "line_end": 86,
+   "pdf_page": 6
+  }
+ ],
+ "passage_from_generality_to_speciality": {
+  "tex": "\\paragraph{The passage from generality to speciality.} The central purpose of this methodology is not merely to recover the remarkable properties of special geometries from a more general description, but to investigate the differential structure of the passage between them.\n\nUnder their respective hypotheses, the classical geometrical statements and perturbation equations are recovered, and quantities established independently in the literature are identified within the unrestricted description (Table~\\ref{tab:five}).\n\nThe principal opportunity, however, lies in the passage towards these special structures. Quantities that vanish at a special endpoint can govern the approach to it. Structures that coexist in the limiting geometry can have different conditions of emergence. Information absent from a classical equation can remain present in the geometry and become relevant at higher perturbative orders. Relationships that are indistinguishable once the conditions of speciality have been imposed can be investigated before those conditions hold.\n\nRather than treating the passage from generality to speciality solely as a limiting procedure, we regard it as a domain of investigation in its own right.\n\nThe investigations presented here constitute an initial application of this methodology.",
+  "line_start": 90,
+  "line_end": 98,
+  "pdf_page": 6
+ },
+ "differential_classification_of_speciality": {
+  "tex": "\\paragraph{A differential classification of speciality.} To investigate these questions systematically, we organize geometrical properties according to the information required to establish them: an event, where the curvature and its derivatives are given at one point; a region, where identities persist throughout an open set; or a transition, where registered geometries and their differential behaviour can be compared along a family.\n\nWithin each domain, we distinguish three questions:\n\\begin{itemize}\\setlength{\\itemsep}{0pt}\n\\item \\emph{Determination:} what information uniquely determines a geometrical quantity?\n\\item \\emph{Visibility:} which independent variations does a particular reading detect?\n\\item \\emph{Stable recovery:} how reliably can the quantity be recovered from that reading?\n\\end{itemize}\n\nSelecting principal directions can conceal information without constraining the geometry. Requiring their multiplicity to persist throughout a region can exclude variations that remain admissible at an individual event. An exact reconstruction can become unstable along a transition, and a differential quantity can disappear from one equation through cancellation while remaining detectable through another.\n\nPetrov multiplicity is determined at an event \\cite{petrov,penrose60}. Goldberg--Sachs \\cite{sachs,gs}, the Walker--Penrose integral \\cite{walker}, the decoupled extreme-curvature equations \\cite{teuk72,teuk,sw74,typeii} and the recognition of Kerr require regional information.",
+  "line_start": 100,
+  "line_end": 111,
+  "pdf_page": 7
+ },
+ "classification_environment": {
+  "tex": "\\label{fw:cells}\nWe propose to organize the properties of vacuum speciality by the data that decide them. An \\emph{event} supplies a value of the curvature and its derivatives. A \\emph{region} supplies a vacuum field satisfying identities at every point of an open set. A \\emph{transition} supplies a family on which frames, observations and errors can be compared as directions merge.",
+  "line_start": 253,
+  "line_end": 254,
+  "pdf_page": 14
+ },
+ "closing_motto": {
+  "tex": "Leave no spin coefficient behind.",
+  "line_start": 1406,
+  "line_end": 1406,
+  "pdf_page": 55
+ },
+ "method_does_not_depend": {
+  "tex": "The method does not depend on the cases treated: applied to another established equation or construction, the same six steps ask what it retains, what it conceals, and what a neighbouring description still sees.",
+  "line_start": 159,
+  "line_end": 159,
+  "pdf_page": 10
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "computed": {
+  "lower_difference_lhs_minus_rhs": "0",
+  "upper_H0_minus_T0D_on_u": "(Delta(u)*Psi0*lam + 4*Psi0*alpha*nu*u - Psi0*deltabar(u)*nu - 4*Psi0*gamma_*lam*u + Psi0*lam*mu*u - Psi0*nu*pi_*u)/Psi2",
+  "upper_difference_lhs_minus_rhs": "0"
+ },
+ "manuscript": {
+  "lower": "H_4 - L_4/2 = (Psi_4/Psi_2)[kappa(delta+4beta-tau) - sigma(D+4epsilon-rho)] + (3/2) b.b",
+  "lower_difference_lhs_minus_rhs": "0",
+  "upper": "H_0 - L_0/2 = (Psi_0/Psi_2)[lambda(Delta+mu-4gamma) - nu(deltabar+pi-4alpha)] + (3/2) b.b",
+  "upper_difference_lhs_minus_rhs": "0"
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES",
+ "verdicts": {
+  "lower": "AGREES",
+  "upper": "AGREES"
+ }
+}

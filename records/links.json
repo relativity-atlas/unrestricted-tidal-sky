@@ -1,0 +1,68 @@
+{
+ "links": [
+  {
+   "card": "uts-proposition-22",
+   "script": "bridge-families",
+   "basis": "The folder's README names the proposition by its title and quotes its initial data.",
+   "supports": "The printed event data of the two families at the marked point and the leading terms of bending and shear of the four principal rays, computed exactly from the time-symmetric initial data and compared with the printed values and orders.",
+   "leaves_open": "The script computes at the marked point from the stated initial data; what the proposition concludes from these values is the paper's argument.",
+   "kind": "calculation of printed values"
+  },
+  {
+   "card": "uts-proposition-27",
+   "script": "bianchi-ix",
+   "basis": "The folder's README names the subsection of the proposition; the proposition prints the numbers the script recomputes.",
+   "supports": "Every printed quantity of the proposition at its stated base point of the diagonal Bianchi IX system: the rank and the variations it lists, and the two determinants.",
+   "leaves_open": "The script recomputes the printed values at the one base point; what the proposition concludes from them is the paper's argument.",
+   "kind": "calculation of printed values"
+  },
+  {
+   "card": "uts-proposition-8",
+   "script": "accelerating-witnesses",
+   "basis": "The folder's README quotes the passage on the two events with radii 1 and 2 that the proposition uses; the proposition prints the gradient difference the script recomputes.",
+   "supports": "That the two metrics are vacuum, and the printed values at the two marked events, among them the difference of the logarithmic curvature gradients and the expansion differences.",
+   "leaves_open": "The script computes at the two marked events; the families at positive opening and the conclusion drawn from the values are the paper's argument.",
+   "kind": "calculation of printed values"
+  },
+  {
+   "card": "uts-proposition-18",
+   "script": "accelerating-witnesses",
+   "basis": "The folder's README names the proposition's displayed equation for the mass reading among the formulas it evaluates.",
+   "supports": "The proposition's displayed mass formula, evaluated at two events of an accelerating vacuum and compared with two other ways of computing the same reading.",
+   "leaves_open": "Two events only: an evaluation of the formula, not a check of the proposition.",
+   "kind": "worked example"
+  },
+  {
+   "card": "uts-proposition-12",
+   "script": "accelerating-witnesses",
+   "basis": "The folder's README names the proposition's displayed tetrad-free mass formula among the formulas it evaluates.",
+   "supports": "The proposition's displayed mass formula, evaluated at two events of an accelerating vacuum and compared with two other ways of computing the same reading.",
+   "leaves_open": "Two events only: an evaluation of the formula, not a check of the proposition.",
+   "kind": "worked example"
+  },
+  {
+   "card": "uts-proposition-7",
+   "script": "accelerating-witnesses",
+   "basis": "The folder's README names the proposition's displayed screen equation among the identities it checks.",
+   "supports": "The proposition's displayed screen equation and the longitudinal equation it cites, checked at two events of an accelerating vacuum.",
+   "leaves_open": "Two events only: a check of the equations there, not of the proposition.",
+   "kind": "worked example"
+  },
+  {
+   "card": "uts-theorem-17",
+   "script": "gowdy-source-remainder",
+   "basis": "Directly after the theorem the paper says that exact polarized Gowdy waves attain the order of its bound, and points to the appendix in which this calculation's passage stands.",
+   "supports": "The source at the marked event of the polarized Gowdy family, formed exactly as the paper's elimination prescribes, and its remainder beyond the leading term, compared with the printed value for two values of the exponent.",
+   "leaves_open": "The calculation gives the exact source at one marked event for two values of the exponent. That exact polarized Gowdy waves attain the order of the bound is the paper's statement; the bound itself is the theorem's proof.",
+   "kind": "counterexample or witness"
+  },
+  {
+   "card": "uts-theorem-2",
+   "script": "minor-determinant",
+   "basis": "The appendix that proves the theorem's realization statement uses the rank of the Ricci system and cites the appendix passage whose certificate this calculation checks.",
+   "supports": "The rank of the linear Ricci system in the symmetric transverse frame, the three two-forms in its kernel, and the exact determinant of the printed minor.",
+   "leaves_open": "The rank is one ingredient of the proof. The count of free components and the realization by local vacuum fields are the paper's argument.",
+   "kind": "check of an identity"
+  }
+ ]
+}

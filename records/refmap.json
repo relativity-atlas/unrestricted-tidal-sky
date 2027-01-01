@@ -1,0 +1,1411 @@
+{
+ "uts": {
+  "labels": {
+   "app:accelerating-control": {
+    "kind": "section",
+    "number": "G.2",
+    "confirmed_pdf_page": 87
+   },
+   "app:carter-coefficients": {
+    "kind": "section",
+    "number": "E.1",
+    "confirmed_pdf_page": 73
+   },
+   "app:chiral": {
+    "kind": "section",
+    "number": "G",
+    "confirmed_pdf_page": 87
+   },
+   "app:chiral-contraction": {
+    "kind": "section",
+    "number": "G.1",
+    "confirmed_pdf_page": 87
+   },
+   "app:class": {
+    "kind": "section",
+    "number": "E",
+    "confirmed_pdf_page": 72
+   },
+   "app:diff-comparisons": {
+    "kind": "section",
+    "number": "J.3",
+    "confirmed_pdf_page": 101
+   },
+   "app:fourrays": {
+    "kind": "section",
+    "number": "F",
+    "confirmed_pdf_page": 78
+   },
+   "app:free-curl": {
+    "kind": "section",
+    "number": "A.4",
+    "confirmed_pdf_page": 59
+   },
+   "app:germs": {
+    "kind": "section",
+    "number": "H",
+    "confirmed_pdf_page": 90
+   },
+   "app:invariant-jets": {
+    "kind": "section",
+    "number": "H.1",
+    "confirmed_pdf_page": 90
+   },
+   "app:inverse-data": {
+    "kind": "section",
+    "number": "F.3",
+    "confirmed_pdf_page": 82
+   },
+   "app:kerr-calculation": {
+    "kind": "section",
+    "number": "E.2",
+    "confirmed_pdf_page": 75
+   },
+   "app:matrix": {
+    "kind": "section",
+    "number": "J.2",
+    "confirmed_pdf_page": 101
+   },
+   "app:matter": {
+    "kind": "section",
+    "number": "I",
+    "confirmed_pdf_page": 94
+   },
+   "app:observations": {
+    "kind": "section",
+    "number": "D",
+    "confirmed_pdf_page": 71
+   },
+   "app:observations-B": {
+    "kind": "section",
+    "number": "C",
+    "confirmed_pdf_page": 66
+   },
+   "app:optical-recovery": {
+    "kind": "section",
+    "number": "A.3",
+    "confirmed_pdf_page": 58
+   },
+   "app:rank-certificate": {
+    "kind": "section",
+    "number": "A.1",
+    "confirmed_pdf_page": 57
+   },
+   "app:rank-change": {
+    "kind": "section",
+    "number": "H.3",
+    "confirmed_pdf_page": 92
+   },
+   "app:rate": {
+    "kind": "section",
+    "number": "A",
+    "confirmed_pdf_page": 57
+   },
+   "app:realization": {
+    "kind": "section",
+    "number": "H.2",
+    "confirmed_pdf_page": 91
+   },
+   "app:regional-estimate": {
+    "kind": "section",
+    "number": "A.5",
+    "confirmed_pdf_page": 59
+   },
+   "app:sky-acquisition": {
+    "kind": "section",
+    "number": "L",
+    "confirmed_pdf_page": 108
+   },
+   "app:sky-axes": {
+    "kind": "section",
+    "number": "A.2",
+    "confirmed_pdf_page": 58
+   },
+   "app:sky-calibration": {
+    "kind": "section",
+    "number": "L.1",
+    "confirmed_pdf_page": 108
+   },
+   "app:sky-development": {
+    "kind": "section",
+    "number": "M.5",
+    "confirmed_pdf_page": 115
+   },
+   "app:sky-eliminate": {
+    "kind": "section",
+    "number": "M.1",
+    "confirmed_pdf_page": 110
+   },
+   "app:sky-energy": {
+    "kind": "section",
+    "number": "M.4",
+    "confirmed_pdf_page": 114
+   },
+   "app:sky-gowdy": {
+    "kind": "section",
+    "number": "M.3",
+    "confirmed_pdf_page": 112
+   },
+   "app:sky-rate": {
+    "kind": "section",
+    "number": "M.2",
+    "confirmed_pdf_page": 112
+   },
+   "app:sky-shear-calc": {
+    "kind": "section",
+    "number": "A.6",
+    "confirmed_pdf_page": 64
+   },
+   "app:sky-visibility": {
+    "kind": "section",
+    "number": "L.2",
+    "confirmed_pdf_page": 108
+   },
+   "app:sky-wave": {
+    "kind": "section",
+    "number": "M",
+    "confirmed_pdf_page": 110
+   },
+   "app:station-data": {
+    "kind": "section",
+    "number": "F.4",
+    "confirmed_pdf_page": 85
+   },
+   "app:status": {
+    "kind": "section",
+    "number": "J",
+    "confirmed_pdf_page": 97
+   },
+   "app:symmetry-calculation": {
+    "kind": "section",
+    "number": "G.3",
+    "confirmed_pdf_page": 88
+   },
+   "app:turn": {
+    "kind": "section",
+    "number": "B",
+    "confirmed_pdf_page": 64
+   },
+   "app:type-I-divergence": {
+    "kind": "section",
+    "number": "G.4",
+    "confirmed_pdf_page": 89
+   },
+   "app:wave-calculation": {
+    "kind": "section",
+    "number": "K",
+    "confirmed_pdf_page": 102
+   },
+   "app:wave-curl": {
+    "kind": "section",
+    "number": "K.5",
+    "confirmed_pdf_page": 104
+   },
+   "app:wave-derivation": {
+    "kind": "section",
+    "number": "K.6",
+    "confirmed_pdf_page": 105
+   },
+   "app:wave-gowdy": {
+    "kind": "section",
+    "number": "K.8",
+    "confirmed_pdf_page": 107
+   },
+   "app:wave-operators": {
+    "kind": "section",
+    "number": "K.2",
+    "confirmed_pdf_page": 103
+   },
+   "app:wave-orders": {
+    "kind": "section",
+    "number": "K.4",
+    "confirmed_pdf_page": 103
+   },
+   "app:wave-projection": {
+    "kind": "section",
+    "number": "K.1",
+    "confirmed_pdf_page": 102
+   },
+   "app:wave-rank": {
+    "kind": "section",
+    "number": "K.3",
+    "confirmed_pdf_page": 103
+   },
+   "app:wave-sources": {
+    "kind": "section",
+    "number": "K.7",
+    "confirmed_pdf_page": 106
+   },
+   "app:witness-guide": {
+    "kind": "section",
+    "number": "J.1",
+    "confirmed_pdf_page": 100
+   },
+   "cor:clusters": {
+    "kind": "corollary",
+    "number": "6",
+    "confirmed_pdf_page": 28
+   },
+   "eq:F": {
+    "kind": "equation",
+    "number": "5",
+    "confirmed_pdf_page": 20
+   },
+   "eq:KNintegral": {
+    "kind": "equation",
+    "number": "41",
+    "confirmed_pdf_page": 95
+   },
+   "eq:X": {
+    "kind": "equation",
+    "number": "8",
+    "confirmed_pdf_page": 25
+   },
+   "eq:absolute": {
+    "kind": "equation",
+    "number": "27",
+    "confirmed_pdf_page": 66
+   },
+   "eq:axisbracket": {
+    "kind": "equation",
+    "number": "30",
+    "confirmed_pdf_page": 80
+   },
+   "eq:b": {
+    "kind": "equation",
+    "number": "4",
+    "confirmed_pdf_page": 19
+   },
+   "eq:backdahl": {
+    "kind": "equation",
+    "number": "28",
+    "confirmed_pdf_page": 77
+   },
+   "eq:carter": {
+    "kind": "equation",
+    "number": "39",
+    "confirmed_pdf_page": 95
+   },
+   "eq:chiral": {
+    "kind": "equation",
+    "number": "16",
+    "confirmed_pdf_page": 36
+   },
+   "eq:components": {
+    "kind": "equation",
+    "number": "11",
+    "confirmed_pdf_page": 30
+   },
+   "eq:coulombcorrect": {
+    "kind": "equation",
+    "number": "40",
+    "confirmed_pdf_page": 95
+   },
+   "eq:covector-curl": {
+    "kind": "equation",
+    "number": "25",
+    "confirmed_pdf_page": 59
+   },
+   "eq:covector-reading": {
+    "kind": "equation",
+    "number": "35",
+    "confirmed_pdf_page": 89
+   },
+   "eq:covector-slope": {
+    "kind": "equation",
+    "number": "14",
+    "confirmed_pdf_page": 35
+   },
+   "eq:example": {
+    "kind": "equation",
+    "number": "3",
+    "confirmed_pdf_page": 19
+   },
+   "eq:fullgrad": {
+    "kind": "equation",
+    "number": "33",
+    "confirmed_pdf_page": 82
+   },
+   "eq:generic-divergence": {
+    "kind": "equation",
+    "number": "36",
+    "confirmed_pdf_page": 89
+   },
+   "eq:generic-mass-balance": {
+    "kind": "equation",
+    "number": "37",
+    "confirmed_pdf_page": 90
+   },
+   "eq:germ-wave": {
+    "kind": "equation",
+    "number": "38",
+    "confirmed_pdf_page": 94
+   },
+   "eq:hierarchy": {
+    "kind": "equation",
+    "number": "6",
+    "confirmed_pdf_page": 21
+   },
+   "eq:isolated": {
+    "kind": "equation",
+    "number": "7",
+    "confirmed_pdf_page": 24
+   },
+   "eq:long": {
+    "kind": "equation",
+    "number": "10",
+    "confirmed_pdf_page": 29
+   },
+   "eq:mass": {
+    "kind": "equation",
+    "number": "17",
+    "confirmed_pdf_page": 36
+   },
+   "eq:one-shear": {
+    "kind": "equation",
+    "number": "29",
+    "confirmed_pdf_page": 79
+   },
+   "eq:openings": {
+    "kind": "equation",
+    "number": "24",
+    "confirmed_pdf_page": 58
+   },
+   "eq:optmass": {
+    "kind": "equation",
+    "number": "21",
+    "confirmed_pdf_page": 48
+   },
+   "eq:product": {
+    "kind": "equation",
+    "number": "26",
+    "confirmed_pdf_page": 66
+   },
+   "eq:ray": {
+    "kind": "equation",
+    "number": "22",
+    "confirmed_pdf_page": 49
+   },
+   "eq:realized-strain": {
+    "kind": "equation",
+    "number": "18",
+    "confirmed_pdf_page": 38
+   },
+   "eq:recovery": {
+    "kind": "equation",
+    "number": "9",
+    "confirmed_pdf_page": 27
+   },
+   "eq:screen": {
+    "kind": "equation",
+    "number": "12",
+    "confirmed_pdf_page": 30
+   },
+   "eq:shear": {
+    "kind": "equation",
+    "number": "31",
+    "confirmed_pdf_page": 82
+   },
+   "eq:sky-bound": {
+    "kind": "equation",
+    "number": "51",
+    "confirmed_pdf_page": 112
+   },
+   "eq:sky-charge": {
+    "kind": "equation",
+    "number": "15",
+    "confirmed_pdf_page": 36
+   },
+   "eq:sky-energy": {
+    "kind": "equation",
+    "number": "54",
+    "confirmed_pdf_page": 114
+   },
+   "eq:sky-launch": {
+    "kind": "equation",
+    "number": "52",
+    "confirmed_pdf_page": 113
+   },
+   "eq:sky-source": {
+    "kind": "equation",
+    "number": "50",
+    "confirmed_pdf_page": 112
+   },
+   "eq:sky-start": {
+    "kind": "equation",
+    "number": "1",
+    "confirmed_pdf_page": 11
+   },
+   "eq:sky-stationary": {
+    "kind": "equation",
+    "number": "20",
+    "confirmed_pdf_page": 43
+   },
+   "eq:sky-witness": {
+    "kind": "equation",
+    "number": "53",
+    "confirmed_pdf_page": 114
+   },
+   "eq:stable-recovery": {
+    "kind": "equation",
+    "number": "2",
+    "confirmed_pdf_page": 15
+   },
+   "eq:station": {
+    "kind": "equation",
+    "number": "13",
+    "confirmed_pdf_page": 31
+   },
+   "eq:transport": {
+    "kind": "equation",
+    "number": "32",
+    "confirmed_pdf_page": 82
+   },
+   "eq:transport-defect": {
+    "kind": "equation",
+    "number": "34",
+    "confirmed_pdf_page": 88
+   },
+   "eq:twoforms": {
+    "kind": "equation",
+    "number": "23",
+    "confirmed_pdf_page": 57
+   },
+   "eq:wave-dV": {
+    "kind": "equation",
+    "number": "45",
+    "confirmed_pdf_page": 104
+   },
+   "eq:wave-fibre": {
+    "kind": "equation",
+    "number": "46",
+    "confirmed_pdf_page": 105
+   },
+   "eq:wave-rank": {
+    "kind": "equation",
+    "number": "42",
+    "confirmed_pdf_page": 103
+   },
+   "eq:wave-recursion": {
+    "kind": "equation",
+    "number": "44",
+    "confirmed_pdf_page": 104
+   },
+   "eq:waveII": {
+    "kind": "equation",
+    "number": "43",
+    "confirmed_pdf_page": 103
+   },
+   "eq:waveV": {
+    "kind": "equation",
+    "number": "19",
+    "confirmed_pdf_page": 40
+   },
+   "fig:bridge": {
+    "kind": "figure",
+    "number": "5",
+    "confirmed_pdf_page": 28
+   },
+   "fig:charge": {
+    "kind": "figure",
+    "number": "7",
+    "confirmed_pdf_page": 37
+   },
+   "fig:freedom": {
+    "kind": "figure",
+    "number": "3",
+    "confirmed_pdf_page": 21
+   },
+   "fig:hierarchy": {
+    "kind": "figure",
+    "number": "11",
+    "confirmed_pdf_page": 46
+   },
+   "fig:kerr-test": {
+    "kind": "figure",
+    "number": "12",
+    "confirmed_pdf_page": 51
+   },
+   "fig:matched": {
+    "kind": "figure",
+    "number": "6",
+    "confirmed_pdf_page": 32
+   },
+   "fig:merger": {
+    "kind": "figure",
+    "number": "4",
+    "confirmed_pdf_page": 26
+   },
+   "fig:path": {
+    "kind": "figure",
+    "number": "2",
+    "confirmed_pdf_page": 18
+   },
+   "fig:sky-sharpness": {
+    "kind": "figure",
+    "number": "10",
+    "confirmed_pdf_page": 44
+   },
+   "fig:skyflow": {
+    "kind": "figure",
+    "number": "1",
+    "confirmed_pdf_page": 12
+   },
+   "fig:strain": {
+    "kind": "figure",
+    "number": "8",
+    "confirmed_pdf_page": 39
+   },
+   "fig:tilted": {
+    "kind": "figure",
+    "number": "13",
+    "confirmed_pdf_page": 109
+   },
+   "fig:wave-sides": {
+    "kind": "figure",
+    "number": "9",
+    "confirmed_pdf_page": 42
+   },
+   "fw:cells": {
+    "kind": "framework",
+    "number": "1",
+    "confirmed_pdf_page": 14
+   },
+   "lem:array": {
+    "kind": "lemma",
+    "number": "F.2",
+    "confirmed_pdf_page": 86
+   },
+   "lem:lipschitz": {
+    "kind": "lemma",
+    "number": "F.1",
+    "confirmed_pdf_page": 84
+   },
+   "lem:realization": {
+    "kind": "lemma",
+    "number": "C.1",
+    "confirmed_pdf_page": 67
+   },
+   "lower": {
+    "kind": "equation",
+    "number": "48",
+    "confirmed_pdf_page": 105
+   },
+   "prop:absolute": {
+    "kind": "proposition",
+    "number": "23",
+    "confirmed_pdf_page": 66
+   },
+   "prop:atlas": {
+    "kind": "proposition",
+    "number": "21",
+    "confirmed_pdf_page": 52
+   },
+   "prop:bianchi-ix": {
+    "kind": "proposition",
+    "number": "27",
+    "confirmed_pdf_page": 115
+   },
+   "prop:bridge": {
+    "kind": "proposition",
+    "number": "22",
+    "confirmed_pdf_page": 53
+   },
+   "prop:charge": {
+    "kind": "proposition",
+    "number": "11",
+    "confirmed_pdf_page": 36
+   },
+   "prop:dense-stations": {
+    "kind": "proposition",
+    "number": "25",
+    "confirmed_pdf_page": 72
+   },
+   "prop:extremes": {
+    "kind": "proposition",
+    "number": "14",
+    "confirmed_pdf_page": 40
+   },
+   "prop:kerrmass": {
+    "kind": "proposition",
+    "number": "18",
+    "confirmed_pdf_page": 48
+   },
+   "prop:mass": {
+    "kind": "proposition",
+    "number": "12",
+    "confirmed_pdf_page": 36
+   },
+   "prop:nomod": {
+    "kind": "proposition",
+    "number": "8",
+    "confirmed_pdf_page": 31
+   },
+   "prop:projection": {
+    "kind": "proposition",
+    "number": "15",
+    "confirmed_pdf_page": 40
+   },
+   "prop:protect": {
+    "kind": "proposition",
+    "number": "16",
+    "confirmed_pdf_page": 41
+   },
+   "prop:readout": {
+    "kind": "proposition",
+    "number": "19",
+    "confirmed_pdf_page": 49
+   },
+   "prop:record-inverse": {
+    "kind": "proposition",
+    "number": "26",
+    "confirmed_pdf_page": 84
+   },
+   "prop:root": {
+    "kind": "proposition",
+    "number": "3",
+    "confirmed_pdf_page": 24
+   },
+   "prop:screen": {
+    "kind": "proposition",
+    "number": "7",
+    "confirmed_pdf_page": 30
+   },
+   "prop:sky": {
+    "kind": "proposition",
+    "number": "1",
+    "confirmed_pdf_page": 13
+   },
+   "prop:spinor": {
+    "kind": "proposition",
+    "number": "10",
+    "confirmed_pdf_page": 35
+   },
+   "prop:stations": {
+    "kind": "proposition",
+    "number": "9",
+    "confirmed_pdf_page": 33
+   },
+   "prop:uniq": {
+    "kind": "proposition",
+    "number": "24",
+    "confirmed_pdf_page": 71
+   },
+   "rel": {
+    "kind": "equation",
+    "number": "49",
+    "confirmed_pdf_page": 106
+   },
+   "sec:alternative-read": {
+    "kind": "section",
+    "number": "B.1",
+    "confirmed_pdf_page": 65
+   },
+   "sec:antecedents": {
+    "kind": "section",
+    "number": "E.3",
+    "confirmed_pdf_page": 76
+   },
+   "sec:balance": {
+    "kind": "section",
+    "number": "7",
+    "confirmed_pdf_page": 34
+   },
+   "sec:beyond": {
+    "kind": "section",
+    "number": "E.4",
+    "confirmed_pdf_page": 77
+   },
+   "sec:beyond-linear": {
+    "kind": "section",
+    "number": "8.5",
+    "confirmed_pdf_page": 45
+   },
+   "sec:conclusion": {
+    "kind": "section",
+    "number": "11",
+    "confirmed_pdf_page": 54
+   },
+   "sec:connection": {
+    "kind": "section",
+    "number": "4.1",
+    "confirmed_pdf_page": 19
+   },
+   "sec:criteria": {
+    "kind": "section",
+    "number": "3.1",
+    "confirmed_pdf_page": 15
+   },
+   "sec:criterion": {
+    "kind": "section",
+    "number": "9.3",
+    "confirmed_pdf_page": 49
+   },
+   "sec:crossread": {
+    "kind": "section",
+    "number": "6.1",
+    "confirmed_pdf_page": 29
+   },
+   "sec:defect": {
+    "kind": "section",
+    "number": "7.1",
+    "confirmed_pdf_page": 34
+   },
+   "sec:determinant": {
+    "kind": "section",
+    "number": "8.1",
+    "confirmed_pdf_page": 40
+   },
+   "sec:firstsky": {
+    "kind": "section",
+    "number": "2",
+    "confirmed_pdf_page": 11
+   },
+   "sec:framework": {
+    "kind": "section",
+    "number": "3",
+    "confirmed_pdf_page": 14
+   },
+   "sec:freedom": {
+    "kind": "section",
+    "number": "4",
+    "confirmed_pdf_page": 18
+   },
+   "sec:freedom-investigation": {
+    "kind": "section",
+    "number": "4.3",
+    "confirmed_pdf_page": 22
+   },
+   "sec:instrument": {
+    "kind": "section",
+    "number": "3.2",
+    "confirmed_pdf_page": 15
+   },
+   "sec:intro": {
+    "kind": "section",
+    "number": "1",
+    "confirmed_pdf_page": 6
+   },
+   "sec:investigation": {
+    "kind": "section",
+    "number": "2.2",
+    "confirmed_pdf_page": 14
+   },
+   "sec:kerr": {
+    "kind": "section",
+    "number": "9",
+    "confirmed_pdf_page": 47
+   },
+   "sec:kerr-evaluation": {
+    "kind": "section",
+    "number": "9.1",
+    "confirmed_pdf_page": 47
+   },
+   "sec:merger": {
+    "kind": "section",
+    "number": "5",
+    "confirmed_pdf_page": 23
+   },
+   "sec:optmass": {
+    "kind": "section",
+    "number": "9.2",
+    "confirmed_pdf_page": 48
+   },
+   "sec:protect": {
+    "kind": "section",
+    "number": "8.2",
+    "confirmed_pdf_page": 41
+   },
+   "sec:qgs": {
+    "kind": "section",
+    "number": "5.5",
+    "confirmed_pdf_page": 27
+   },
+   "sec:qgsforward": {
+    "kind": "section",
+    "number": "5.4",
+    "confirmed_pdf_page": 25
+   },
+   "sec:realscreen": {
+    "kind": "section",
+    "number": "6.1",
+    "confirmed_pdf_page": 29
+   },
+   "sec:regional-inverse": {
+    "kind": "section",
+    "number": "6.3",
+    "confirmed_pdf_page": 32
+   },
+   "sec:ricci-fix": {
+    "kind": "section",
+    "number": "4.2",
+    "confirmed_pdf_page": 20
+   },
+   "sec:root": {
+    "kind": "section",
+    "number": "5.2",
+    "confirmed_pdf_page": 24
+   },
+   "sec:scope": {
+    "kind": "section",
+    "number": "10",
+    "confirmed_pdf_page": 51
+   },
+   "sec:sky": {
+    "kind": "section",
+    "number": "5.1",
+    "confirmed_pdf_page": 23
+   },
+   "sec:sky-shear": {
+    "kind": "section",
+    "number": "5.3",
+    "confirmed_pdf_page": 25
+   },
+   "sec:sky-wave": {
+    "kind": "section",
+    "number": "8.4",
+    "confirmed_pdf_page": 43
+   },
+   "sec:stations": {
+    "kind": "section",
+    "number": "6.4",
+    "confirmed_pdf_page": 33
+   },
+   "sec:survives": {
+    "kind": "section",
+    "number": "6",
+    "confirmed_pdf_page": 29
+   },
+   "sec:twoevents": {
+    "kind": "section",
+    "number": "6.2",
+    "confirmed_pdf_page": 30
+   },
+   "sec:typeI-strain": {
+    "kind": "section",
+    "number": "7.2",
+    "confirmed_pdf_page": 38
+   },
+   "sec:visibility": {
+    "kind": "section",
+    "number": "8.3",
+    "confirmed_pdf_page": 41
+   },
+   "sec:waves": {
+    "kind": "section",
+    "number": "8",
+    "confirmed_pdf_page": 39
+   },
+   "tab:cells": {
+    "kind": "table",
+    "number": "10",
+    "confirmed_pdf_page": 99
+   },
+   "tab:covector-roles": {
+    "kind": "table",
+    "number": "4",
+    "confirmed_pdf_page": 22
+   },
+   "tab:diff-comparisons": {
+    "kind": "table",
+    "number": "12",
+    "confirmed_pdf_page": 102
+   },
+   "tab:five": {
+    "kind": "table",
+    "number": "8",
+    "confirmed_pdf_page": 98
+   },
+   "tab:investigations": {
+    "kind": "table",
+    "number": "7",
+    "confirmed_pdf_page": 97
+   },
+   "tab:landmarks": {
+    "kind": "table",
+    "number": "2",
+    "confirmed_pdf_page": 16
+   },
+   "tab:map": {
+    "kind": "table",
+    "number": "3",
+    "confirmed_pdf_page": 17
+   },
+   "tab:matrix": {
+    "kind": "table",
+    "number": "6",
+    "confirmed_pdf_page": 52
+   },
+   "tab:notation": {
+    "kind": "table",
+    "number": "1",
+    "confirmed_pdf_page": 11
+   },
+   "tab:optical-status": {
+    "kind": "table",
+    "number": "9",
+    "confirmed_pdf_page": 98
+   },
+   "tab:visibility": {
+    "kind": "table",
+    "number": "5",
+    "confirmed_pdf_page": 42
+   },
+   "tab:witness-guide": {
+    "kind": "table",
+    "number": "11",
+    "confirmed_pdf_page": 100
+   },
+   "thm:free": {
+    "kind": "theorem",
+    "number": "2",
+    "confirmed_pdf_page": 21
+   },
+   "thm:kerr": {
+    "kind": "theorem",
+    "number": "20",
+    "confirmed_pdf_page": 50
+   },
+   "thm:rate": {
+    "kind": "theorem",
+    "number": "4",
+    "confirmed_pdf_page": 26
+   },
+   "thm:regional": {
+    "kind": "theorem",
+    "number": "5",
+    "confirmed_pdf_page": 28
+   },
+   "thm:source": {
+    "kind": "theorem",
+    "number": "17",
+    "confirmed_pdf_page": 44
+   },
+   "thm:strain": {
+    "kind": "theorem",
+    "number": "13",
+    "confirmed_pdf_page": 38
+   },
+   "upper": {
+    "kind": "equation",
+    "number": "47",
+    "confirmed_pdf_page": 105
+   }
+  },
+  "bib": {
+   "petrov": "1",
+   "penrose60": "2",
+   "sachs": "3",
+   "gs": "4",
+   "walker": "5",
+   "teuk72": "6",
+   "teuk": "7",
+   "sw74": "8",
+   "typeii": "9",
+   "skyjets": "10",
+   "edgar1979": "11",
+   "nero11": "12",
+   "nero": "13",
+   "bonanos96": "14",
+   "letter": "15",
+   "bvk": "16",
+   "bvk10": "17",
+   "bvk11": "18",
+   "penrose93": "19",
+   "penrose95": "20",
+   "bini": "21",
+   "ab": "22",
+   "hs73b": "23",
+   "pr2": "24",
+   "dkm": "25",
+   "dkmintegration": "26",
+   "karlhede": "27",
+   "stephani": "28",
+   "fs2004": "29",
+   "araneda18": "30",
+   "cbbp04": "31",
+   "skysplit": "32",
+   "fs": "33",
+   "mars99": "34",
+   "mars00": "35",
+   "rnl21": "36",
+   "gw25": "37",
+   "pv03": "38",
+   "cp01": "39",
+   "ks66": "40",
+   "np1962": "41",
+   "owensky": "42",
+   "pr1": "43",
+   "kerr1963": "44",
+   "qk": "45",
+   "edgar": "46",
+   "carter": "47",
+   "backdahl": "48",
+   "gpvk": "49",
+   "cfk": "50",
+   "cvk": "51",
+   "fgw19": "52",
+   "cf21": "53",
+   "cl99": "54",
+   "ghz20": "55",
+   "penrose63": "56",
+   "friedrich13": "57",
+   "fs14": "58",
+   "paetz17": "59",
+   "aab16": "60",
+   "tod20": "61",
+   "nbbbp05": "62",
+   "supp": "63",
+   "fs03": "64",
+   "npids": "65",
+   "ghp": "66",
+   "gp": "67",
+   "folland": "68",
+   "jetmetric": "69",
+   "dm00": "70",
+   "kruglikov": "71",
+   "gasqui": "72",
+   "kinthesis": "73",
+   "kin": "74",
+   "ntu": "75",
+   "al15": "76",
+   "cmetric": "77",
+   "fms": "78",
+   "dmv": "79",
+   "bh": "80",
+   "spm": "81",
+   "green": "82",
+   "shadrin": "83",
+   "ks22": "84"
+  },
+  "bib_confirmed": {
+   "petrov": true,
+   "penrose60": true,
+   "sachs": true,
+   "gs": true,
+   "walker": true,
+   "teuk72": true,
+   "teuk": true,
+   "sw74": true,
+   "typeii": true,
+   "skyjets": true,
+   "edgar1979": true,
+   "nero11": true,
+   "nero": true,
+   "bonanos96": true,
+   "letter": true,
+   "bvk": true,
+   "bvk10": true,
+   "bvk11": true,
+   "penrose93": true,
+   "penrose95": true,
+   "bini": true,
+   "ab": true,
+   "hs73b": true,
+   "pr2": true,
+   "dkm": true,
+   "dkmintegration": true,
+   "karlhede": true,
+   "stephani": true,
+   "fs2004": true,
+   "araneda18": true,
+   "cbbp04": true,
+   "skysplit": true,
+   "fs": true,
+   "mars99": true,
+   "mars00": true,
+   "rnl21": true,
+   "gw25": true,
+   "pv03": true,
+   "cp01": true,
+   "ks66": true,
+   "np1962": true,
+   "owensky": true,
+   "pr1": true,
+   "kerr1963": true,
+   "qk": true,
+   "edgar": true,
+   "carter": true,
+   "backdahl": true,
+   "gpvk": true,
+   "cfk": true,
+   "cvk": true,
+   "fgw19": true,
+   "cf21": true,
+   "cl99": true,
+   "ghz20": true,
+   "penrose63": true,
+   "friedrich13": true,
+   "fs14": true,
+   "paetz17": true,
+   "aab16": true,
+   "tod20": true,
+   "nbbbp05": true,
+   "supp": true,
+   "fs03": true,
+   "npids": true,
+   "ghp": true,
+   "gp": true,
+   "folland": true,
+   "jetmetric": true,
+   "dm00": true,
+   "kruglikov": true,
+   "gasqui": true,
+   "kinthesis": true,
+   "kin": true,
+   "ntu": true,
+   "al15": true,
+   "cmetric": true,
+   "fms": true,
+   "dmv": true,
+   "bh": true,
+   "spm": true,
+   "green": true,
+   "shadrin": true,
+   "ks22": true
+  }
+ },
+ "letter": {
+  "labels": {
+   "app:proof": {
+    "kind": "section",
+    "number": "A",
+    "confirmed_pdf_page": 6
+   },
+   "cor:fails": {
+    "kind": "corollary",
+    "number": "1",
+    "confirmed_pdf_page": 3
+   },
+   "cor:onejet": {
+    "kind": "corollary",
+    "number": "2",
+    "confirmed_pdf_page": 5
+   },
+   "eq:Gphi": {
+    "kind": "equation",
+    "number": "8",
+    "confirmed_pdf_page": 4
+   },
+   "eq:SX3": {
+    "kind": "equation",
+    "number": "10",
+    "confirmed_pdf_page": 4
+   },
+   "eq:ac": {
+    "kind": "equation",
+    "number": "12",
+    "confirmed_pdf_page": 5
+   },
+   "eq:cubic": {
+    "kind": "equation",
+    "number": "5",
+    "confirmed_pdf_page": 4
+   },
+   "eq:dict": {
+    "kind": "equation",
+    "number": "7",
+    "confirmed_pdf_page": 4
+   },
+   "eq:o1": {
+    "kind": "equation",
+    "number": "2",
+    "confirmed_pdf_page": 2
+   },
+   "eq:o2": {
+    "kind": "equation",
+    "number": "3",
+    "confirmed_pdf_page": 2
+   },
+   "eq:o3": {
+    "kind": "equation",
+    "number": "4",
+    "confirmed_pdf_page": 2
+   },
+   "eq:ot": {
+    "kind": "equation",
+    "number": "11",
+    "confirmed_pdf_page": 5
+   },
+   "eq:sf-D2": {
+    "kind": "equation",
+    "number": null,
+    "confirmed_pdf_page": null
+   },
+   "eq:sf-D3": {
+    "kind": "equation",
+    "number": null,
+    "confirmed_pdf_page": null
+   },
+   "eq:sf-Psi": {
+    "kind": "equation",
+    "number": null,
+    "confirmed_pdf_page": null
+   },
+   "eq:sf-constr": {
+    "kind": "equation",
+    "number": null,
+    "confirmed_pdf_page": null
+   },
+   "eq:sf-gm": {
+    "kind": "equation",
+    "number": null,
+    "confirmed_pdf_page": null
+   },
+   "eq:sum": {
+    "kind": "equation",
+    "number": "9",
+    "confirmed_pdf_page": 4
+   },
+   "eq:tsp": {
+    "kind": "equation",
+    "number": "1",
+    "confirmed_pdf_page": 2
+   },
+   "eq:zeta": {
+    "kind": "equation",
+    "number": "6",
+    "confirmed_pdf_page": 4
+   },
+   "prop:boundary": {
+    "kind": "proposition",
+    "number": "2",
+    "confirmed_pdf_page": 5
+   },
+   "prop:wit": {
+    "kind": "proposition",
+    "number": "1",
+    "confirmed_pdf_page": 3
+   },
+   "rem:zv": {
+    "kind": "remark",
+    "number": "1",
+    "confirmed_pdf_page": 2
+   },
+   "sec:bdry": {
+    "kind": "section",
+    "number": "VII",
+    "confirmed_pdf_page": 5
+   },
+   "sec:concl": {
+    "kind": "section",
+    "number": "VIII",
+    "confirmed_pdf_page": 5
+   },
+   "sec:intro": {
+    "kind": "section",
+    "number": "I",
+    "confirmed_pdf_page": 1
+   },
+   "sec:set": {
+    "kind": "section",
+    "number": "II",
+    "confirmed_pdf_page": 2
+   },
+   "sec:sym": {
+    "kind": "section",
+    "number": "VI",
+    "confirmed_pdf_page": 4
+   },
+   "sec:thm": {
+    "kind": "section",
+    "number": "III",
+    "confirmed_pdf_page": 3
+   },
+   "sec:verify": {
+    "kind": "section",
+    "number": "IX",
+    "confirmed_pdf_page": 6
+   },
+   "sec:why": {
+    "kind": "section",
+    "number": "V",
+    "confirmed_pdf_page": 4
+   },
+   "sec:wit": {
+    "kind": "section",
+    "number": "IV",
+    "confirmed_pdf_page": 3
+   },
+   "thm:main": {
+    "kind": "theorem",
+    "number": "1",
+    "confirmed_pdf_page": 3
+   }
+  },
+  "bib": {
+   "PR2": "1",
+   "Karlhede1980": "2",
+   "Stephani": "3",
+   "ColeyHervikPelavas": "4",
+   "Nerozzi": "5",
+   "Campanelli09": "6",
+   "Rosato21": "7",
+   "Bonanos89": "8",
+   "Brans77": "9",
+   "Edgar79": "10",
+   "Edgar86": "11",
+   "Bonanos91": "12",
+   "FerrandoSaez03": "13",
+   "FerrandoSaez06": "14",
+   "FerrandoSaez07": "15",
+   "FerrandoSaez10": "16",
+   "Bonanos96": "17",
+   "SM": "18",
+   "Bonanos97": "19",
+   "BCG3": "20",
+   "PR1": "21",
+   "BrillLindquist": "22",
+   "Zipoy": "23",
+   "Voorhees": "24",
+   "Bonanos89b": "25",
+   "BeetleBBN05": "26",
+   "Kruglikov": "27",
+   "AndersonTorre": "28",
+   "BradleyKarlhede": "29",
+   "SaezMengualFerrando23": "30",
+   "EllisMacCallum": "31",
+   "ElbrachtTidalSky": "32",
+   "AnderssonAraneda": "33",
+   "Araneda18": "34",
+   "deposit": "35"
+  },
+  "bib_confirmed": {
+   "PR2": true,
+   "Karlhede1980": true,
+   "Stephani": true,
+   "ColeyHervikPelavas": true,
+   "Nerozzi": true,
+   "Campanelli09": true,
+   "Rosato21": true,
+   "Bonanos89": true,
+   "Brans77": true,
+   "Edgar79": true,
+   "Edgar86": true,
+   "Bonanos91": true,
+   "FerrandoSaez03": true,
+   "FerrandoSaez06": true,
+   "FerrandoSaez07": true,
+   "FerrandoSaez10": true,
+   "Bonanos96": true,
+   "SM": true,
+   "Bonanos97": true,
+   "BCG3": true,
+   "PR1": true,
+   "BrillLindquist": true,
+   "Zipoy": true,
+   "Voorhees": true,
+   "Bonanos89b": true,
+   "BeetleBBN05": true,
+   "Kruglikov": true,
+   "AndersonTorre": true,
+   "BradleyKarlhede": true,
+   "SaezMengualFerrando23": true,
+   "EllisMacCallum": true,
+   "ElbrachtTidalSky": true,
+   "AnderssonAraneda": true,
+   "Araneda18": true,
+   "deposit": true
+  }
+ }
+}

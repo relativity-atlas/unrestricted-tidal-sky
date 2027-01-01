@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "records/witnesses.json: the witnesses and counterexamples of the two papers, and every place that uses them",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "w[0-9]{2,}"},
+          "name": {"type": "string", "minLength": 1},
+          "papers": {"type": "array", "minItems": 1, "items": {"type": "string", "enum": ["uts", "letter"]}},
+          "what_it_is": {"type": "string", "minLength": 1},
+          "exact": {"type": "string"},
+          "calculations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "where": {"type": "string", "enum": ["repository", "letter-deposit"]},
+                "path": {"type": "string", "minLength": 1}
+              },
+              "required": ["where", "path"]
+            }
+          },
+          "uses": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "paper": {"type": "string", "enum": ["uts", "letter"]},
+                "line": {"type": "integer", "minimum": 1},
+                "place": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "section": {"type": "string", "minLength": 1},
+                    "appendix": {"type": "boolean"},
+                    "subsection": {"type": "string", "minLength": 1}
+                  },
+                  "required": ["section", "appendix"]
+                },
+                "quote_tex": {"type": "string", "minLength": 1},
+                "in_plain_words": {"type": "string", "minLength": 1},
+                "results": {"type": "array", "items": {"type": "string", "minLength": 1}}
+              },
+              "required": ["paper", "line", "place", "quote_tex", "results"]
+            }
+          }
+        },
+        "required": ["id", "name", "papers", "what_it_is", "exact", "calculations", "uses"]
+      }
+    }
+  },
+  "required": ["entries"]
+}

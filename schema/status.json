@@ -1,0 +1,77 @@
+{
+  "statuses": [
+    {
+      "id": "stated",
+      "definition": "The card is well-formed: it passes the schema and the rules of the validator, and nothing more is claimed.",
+      "evidence_required": [],
+      "evidence_file": "the card itself"
+    },
+    {
+      "id": "checked-as-disclosed",
+      "definition": "Checked by the methods that the paper's own disclosure describes. This status applies only to results of a paper that prints such a disclosure, and it says no more than that disclosure says.",
+      "evidence_required": [
+        "paper",
+        "section",
+        "pdf_page",
+        "quote"
+      ],
+      "evidence_file": "the paper, the page of its disclosure, and the disclosure's sentence on checking, quoted"
+    },
+    {
+      "id": "replayed",
+      "definition": "The check and every control of the card were run by the maintainer, in isolation, at a named commit, with the check reproducing its expected record and every control failing in the way its card says (exit code, complete record, the named fields changed).",
+      "evidence_required": [
+        "record_path",
+        "commit",
+        "scope"
+      ],
+      "evidence_file": "the replay record"
+    },
+    {
+      "id": "formally-checked",
+      "definition": "A named statement is machine-proved; the card says which premises are not formalized.",
+      "evidence_required": [
+        "file",
+        "theorem",
+        "premises_not_formalized"
+      ],
+      "evidence_file": "the proof file"
+    },
+    {
+      "id": "second-engine",
+      "definition": "The result of the check was reproduced by an independently written check.",
+      "evidence_required": [
+        "script",
+        "record_path"
+      ],
+      "evidence_file": "the second script and its record"
+    },
+    {
+      "id": "read-by-human",
+      "definition": "A named reader read the card on a stated date, within the scope given in one sentence.",
+      "evidence_required": [
+        "reader",
+        "date",
+        "scope"
+      ],
+      "evidence_file": "the card's status entry"
+    },
+    {
+      "id": "disputed",
+      "definition": "An objection to the card is open under the named issue.",
+      "evidence_required": [
+        "issue_id"
+      ],
+      "evidence_file": "the open issue"
+    },
+    {
+      "id": "withdrawn",
+      "definition": "The card no longer stands, for the stated reason; the successor card is named, or \"none\".",
+      "evidence_required": [
+        "reason",
+        "successor_id"
+      ],
+      "evidence_file": "the card's status entry"
+    }
+  ]
+}

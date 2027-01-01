@@ -1,0 +1,8 @@
+# Python caches and local build output
+__pycache__/
+*.pyc
+.DS_Store
+/build-report/
+# The site is generated; the build writes its reports beside it
+/site/
+/site-build-report/

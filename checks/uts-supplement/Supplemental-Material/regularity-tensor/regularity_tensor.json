@@ -1,0 +1,16 @@
+{
+ "computed": {
+  "coefficient_k_in_Qee_equals_k_times_bracket": "3*(a**2 + b**2)",
+  "display_holds": true,
+  "eps_0123_orthonormal": "-1",
+  "star_U_equals_i_m_wedge_mbar": true,
+  "weyl_sign_s": "-1"
+ },
+ "manuscript": {
+  "Q(e,e)": "3|Psi_2|^2 [U(e) (x) (*_F U)(e) + (*_F U)(e) (x) U(e)]",
+  "coefficient_k": "3*(a**2 + b**2)"
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

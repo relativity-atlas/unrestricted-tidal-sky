@@ -1,0 +1,2090 @@
+{
+ "results": [
+  {
+   "id": "letter-theorem-1",
+   "programs": [
+    {
+     "file": "witnesses/engine/ti1/ti1_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 149,
+      "quote": "Theorem~\\ref{thm:main} rests on one exact witness, the 4-jet of the vacuum development of three-center BL data~\\cite{BrillLindquist}; the ZV and Bianchi witnesses serve the gradient and symmetry obstructions of Secs.~\\ref{sec:wit} and~\\ref{sec:sym}, not the theorem."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 4,
+       "quote": "Exact part (Q(i), engine = byte copy of the sealed f14 jet engine): the metric 4-jet at the point, Nerozzi's S (eq. 49, rank 8),"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 5,
+       "quote": "its full curl dS, I, J, dI, dJ; the 4-forms dS^dS, the 3-forms S^dS, S^dI^dJ, S^dS^dI, S^dS^dJ; and, through the dictionary"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 6,
+       "quote": "S~ = G(zeta) b + d phi(zeta), G = (3+zeta^2)/zeta, the exact db = zeta*omega with omega in Q(i)[u]/(P), u = zeta^2,"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_jetcert.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 149,
+      "quote": "Theorem~\\ref{thm:main} rests on one exact witness, the 4-jet of the vacuum development of three-center BL data~\\cite{BrillLindquist}; the ZV and Bianchi witnesses serve the gradient and symmetry obstructions of Secs.~\\ref{sec:wit} and~\\ref{sec:sym}, not the theorem."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 3,
+       "quote": "Truncated multivariate jets over Q(i) (gmpy2 rationals). Given a 4D metric as jets in house signature (+,-,-,-)"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 5,
+       "quote": "the signs of R_abcd, J, S_a, dS as documented in NOTES.md), the engine computes: g^{-1}, Christoffels, Riemann,"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 8,
+       "quote": "Box C* computation in Wolfram), div D*, the 64x8 defining system of eq. 49, its exact elimination, implicit derivatives"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 9,
+       "quote": "A du = db - dA u in every active direction, S_a, dS_ab, closed form 52a (control only), and the 3-form S^dS."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 149,
+      "quote": "Theorem~\\ref{thm:main} rests on one exact witness, the 4-jet of the vacuum development of three-center BL data~\\cite{BrillLindquist}; the ZV and Bianchi witnesses serve the gradient and symmetry obstructions of Secs.~\\ref{sec:wit} and~\\ref{sec:sym}, not the theorem."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 1,
+       "quote": "\"\"\"TI1 common helpers."
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 3,
+       "quote": "that refuses to overwrite, exact form algebra over Q(i) (the copied f14 engine's Q class), and helpers for Q(i)[u]/(P).\"\"\""
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/reproduce_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 149,
+      "quote": "Theorem~\\ref{thm:main} rests on one exact witness, the 4-jet of the vacuum development of three-center BL data~\\cite{BrillLindquist}; the ZV and Bianchi witnesses serve the gradient and symmetry obstructions of Secs.~\\ref{sec:wit} and~\\ref{sec:sym}, not the theorem."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 3,
+       "quote": "accepts, run the engine, and compare every value with the recorded one (witness_compare.py).  Standard library only; the engine"
+      },
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 4,
+       "quote": "itself needs Python >= 3.13 with gmpy2, mpmath and sympy (versions printed in each record's env block)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/witness_compare.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 149,
+      "quote": "Theorem~\\ref{thm:main} rests on one exact witness, the 4-jet of the vacuum development of three-center BL data~\\cite{BrillLindquist}; the ZV and Bianchi witnesses serve the gradient and symmetry obstructions of Secs.~\\ref{sec:wit} and~\\ref{sec:sym}, not the theorem."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/witness_compare.py",
+       "line": 1,
+       "quote": "\"\"\"witness_compare.py - compare a reproduced witness record with the recorded one, leaf by leaf (Python standard library only)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-p.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-p.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-p (Brill-Lindquist data, point p = origin) and compare every value with the record.  One command: sh reproduce-bl-p.sh"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-pprime.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-pprime.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-pprime (Brill-Lindquist data, point p' = (8/3, 4, 0)) and compare every value with the record.  One command: sh reproduce-bl-pprime.sh"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/branch-certificates/certs.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 149,
+      "quote": "Theorem~\\ref{thm:main} rests on one exact witness, the 4-jet of the vacuum development of three-center BL data~\\cite{BrillLindquist}; the ZV and Bianchi witnesses serve the gradient and symmetry obstructions of Secs.~\\ref{sec:wit} and~\\ref{sec:sym}, not the theorem."
+     },
+     "computes": [
+      {
+       "file": "README.md",
+       "line": 22,
+       "quote": "`branch-certificates/` (the modular certificates for the three branches)"
+      },
+      {
+       "file": "revision-checks/branch-certificates/certs.py",
+       "line": 134,
+       "quote": "The table below gives reductions of the exact data modulo two primes. "
+      },
+      {
+       "file": "revision-checks/branch-certificates/certs.py",
+       "line": 135,
+       "quote": "The cubic $P$ has no root in the residue field at either point, so it is irreducible over $\\mathbb{Q}(i)$, and the four-form $db\\wedge db$ reduces to a nonzero polynomial of degree at most two, so it does not vanish at any root of $P$."
+      }
+     ]
+    }
+   ],
+   "formal_steps": [
+    {
+     "declaration": "GSWeyl.LT13.D1_open",
+     "file": "GSWeyl/LT13/Proofs.lean",
+     "line": 295,
+     "statement_file": "GSWeyl/LT13/Statements.lean",
+     "statement_line": 267,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 54,
+      "quote": "Theorem 1(i) (analytic dichotomy: identity-theorem core) (Letter l.114; SM l.212)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT13.D1_mfd",
+     "file": "GSWeyl/LT13/ProofsD1M.lean",
+     "line": 19,
+     "statement_file": "GSWeyl/LT13/StatementsD1M.lean",
+     "statement_line": 24,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 63,
+      "quote": "Theorem 1(i) (analytic dichotomy: identity-theorem core, manifold version) (Letter l.114; SM l.212)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT13.D2",
+     "file": "GSWeyl/LT13/Proofs.lean",
+     "line": 302,
+     "statement_file": "GSWeyl/LT13/Statements.lean",
+     "statement_line": 277,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 56,
+      "quote": "Theorem 1(iii) (density step) (Letter l.120; SM l.212)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT13.D3",
+     "file": "GSWeyl/LT13/Proofs.lean",
+     "line": 306,
+     "statement_file": "GSWeyl/LT13/Statements.lean",
+     "statement_line": 284,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 57,
+      "quote": "Theorem 1(iii) (density step) (Letter l.120; SM l.212)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "not_formalised": [
+    {
+     "source": "Letter",
+     "file": "Scalar-potential-obstructions.tex",
+     "line": 318,
+     "quote": "Not in Lean: the principal theorem end to end, and the jet realization, which is Ref.~\\cite{Kruglikov}."
+    },
+    {
+     "source": "Letter",
+     "file": "Scalar-potential-obstructions.tex",
+     "line": 333,
+     "quote": "the principal theorem is not formalized end to end in Lean. The author directed their use, reviewed the results and the text, and takes full responsibility for the manuscript."
+    },
+    {
+     "source": "Letter",
+     "file": "Scalar-potential-obstructions.tex",
+     "line": 381,
+     "quote": "In the Lean statement of the density step the parameter space is an open connected subset of a real vector space, and the analyticity of the two functions, their nonvanishing somewhere and the image of the continuous map are hypotheses."
+    },
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 139,
+     "quote": "| Theorem 1(ii) (exact vacuum realization: three-center Brill-Lindquist data) | an exact computation in Q(i) plus the analytic development; no Lean statement |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 140,
+     "quote": "| Theorem 1(iii) (genericity), except the density skeleton D2/D3 | the jet-surjectivity theorem (Kruglikov), the realization of jets by metrics and the parametrization of compatible jets are cited input |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 34,
+     "quote": "- **The jet surjectivity and the realization.** The theorem that every compatible jet is realized (Kruglikov) and the realization of jets by vacuum metrics are cited inputs; only the density skeleton of the argument is in Lean."
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 39,
+     "quote": "Not in Lean at all: Theorem 1(ii),"
+    }
+   ]
+  },
+  {
+   "id": "letter-proposition-1",
+   "programs": [
+    {
+     "file": "witnesses/engine/ti1/ti1_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 4,
+       "quote": "Exact part (Q(i), engine = byte copy of the sealed f14 jet engine): the metric 4-jet at the point, Nerozzi's S (eq. 49, rank 8),"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 5,
+       "quote": "its full curl dS, I, J, dI, dJ; the 4-forms dS^dS, the 3-forms S^dS, S^dI^dJ, S^dS^dI, S^dS^dJ; and, through the dictionary"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 6,
+       "quote": "S~ = G(zeta) b + d phi(zeta), G = (3+zeta^2)/zeta, the exact db = zeta*omega with omega in Q(i)[u]/(P), u = zeta^2,"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_jetcert.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 3,
+       "quote": "Truncated multivariate jets over Q(i) (gmpy2 rationals). Given a 4D metric as jets in house signature (+,-,-,-)"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 5,
+       "quote": "the signs of R_abcd, J, S_a, dS as documented in NOTES.md), the engine computes: g^{-1}, Christoffels, Riemann,"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 8,
+       "quote": "Box C* computation in Wolfram), div D*, the 64x8 defining system of eq. 49, its exact elimination, implicit derivatives"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 9,
+       "quote": "A du = db - dA u in every active direction, S_a, dS_ab, closed form 52a (control only), and the 3-form S^dS."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 1,
+       "quote": "\"\"\"TI1 common helpers."
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 3,
+       "quote": "that refuses to overwrite, exact form algebra over Q(i) (the copied f14 engine's Q class), and helpers for Q(i)[u]/(P).\"\"\""
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/reproduce_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 3,
+       "quote": "accepts, run the engine, and compare every value with the recorded one (witness_compare.py).  Standard library only; the engine"
+      },
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 4,
+       "quote": "itself needs Python >= 3.13 with gmpy2, mpmath and sympy (versions printed in each record's env block)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/witness_compare.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/witness_compare.py",
+       "line": 1,
+       "quote": "\"\"\"witness_compare.py - compare a reproduced witness record with the recorded one, leaf by leaf (Python standard library only)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-p.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-p.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-p (Brill-Lindquist data, point p = origin) and compare every value with the record.  One command: sh reproduce-bl-p.sh"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-pprime.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-pprime.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-pprime (Brill-Lindquist data, point p' = (8/3, 4, 0)) and compare every value with the record.  One command: sh reproduce-bl-pprime.sh"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/branch-certificates/certs.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "README.md",
+       "line": 22,
+       "quote": "`branch-certificates/` (the modular certificates for the three branches)"
+      },
+      {
+       "file": "revision-checks/branch-certificates/certs.py",
+       "line": 134,
+       "quote": "The table below gives reductions of the exact data modulo two primes. "
+      },
+      {
+       "file": "revision-checks/branch-certificates/certs.py",
+       "line": 135,
+       "quote": "The cubic $P$ has no root in the residue field at either point, so it is irreducible over $\\mathbb{Q}(i)$, and the four-form $db\\wedge db$ reduces to a nonzero polynomial of degree at most two, so it does not vanish at any root of $P$."
+      }
+     ]
+    }
+   ],
+   "formal_steps": [
+    {
+     "declaration": "GSWeyl.LT12.L1_alt",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 23,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 66,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 20,
+      "quote": "Proposition 1(b) (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L1_ext",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 33,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 73,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 21,
+      "quote": "Proposition 1(b) (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L1_coord",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 49,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 80,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 22,
+      "quote": "Proposition 1(b) (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L1_diff",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 54,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 86,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 23,
+      "quote": "Proposition 1(b) (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L2_reduction",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 78,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 101,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 25,
+      "quote": "Proposition 1(c) (identity only) (Letter l.140; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L2_pointwise",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 69,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 111,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 26,
+      "quote": "Proposition 1(c) (identity only) (Letter l.140; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.frob_pointwise",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 102,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 120,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 27,
+      "quote": "Proposition 1(a) (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.frob_diff",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 108,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 125,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 28,
+      "quote": "Proposition 1(a) (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.frob_integrating_factor",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 114,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 130,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 29,
+      "quote": "Proposition 1(a) (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_SdS_nonzero",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 135,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 182,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 30,
+      "quote": "Proposition 1(a), at the point p only (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_dSdS_nonzero",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 142,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 186,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 31,
+      "quote": "Proposition 1(b), at the point p only (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_SdS_consistency",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 145,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 190,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 32,
+      "quote": "Proposition 1(a), at the point p only (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_dSdS_consistency",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 150,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 195,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 33,
+      "quote": "Proposition 1(b), at the point p only (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_dmuS_nonzero",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 164,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 199,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 34,
+      "quote": "Proposition 1(a), at the point p only (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_no_integrating_factor",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 178,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 205,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 35,
+      "quote": "Proposition 1(a), at the point p only (Letter l.138; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT12.L3_not_pullback",
+     "file": "GSWeyl/LT12/Proofs.lean",
+     "line": 187,
+     "statement_file": "GSWeyl/LT12/Statements.lean",
+     "statement_line": 212,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 36,
+      "quote": "Proposition 1(b), at the point p only (Letter l.139; SM l.137)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "not_formalised": [
+    {
+     "source": "pack",
+     "file": "README.md",
+     "line": 73,
+     "quote": "- The jet-to-component step (a metric 4-jet to the witness numbers) is not in Lean. It is an exact rational computation by the engine in `witnesses/engine/`; the Lean files check the algebra around it."
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 33,
+     "quote": "- **The witness values.** The numbers at the Brill-Lindquist points, the Zipoy-Voorhees point and the other witnesses are exact rational (Gaussian-rational) computations done outside Lean. Lean certifies that the recorded numbers at the point `p` are nonzero and that the stated wedge formulas applied to the recorded fields reproduce the recorded wedge values; it does not recompute them from the metric 4-jet. Likewise the nonvanishing of `db ∧ db` for the actual `b` of the Letter stays an exact computation."
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 35,
+     "quote": "- **The analytic setting.** Differential statements are made in an abstract commutative ring of functions with four derivations and an evaluation at a point. That germs of smooth or holomorphic functions form such a ring, the chain rules and the symmetry of second derivatives are hypotheses of the Lean theorems, not proved in Lean."
+    },
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 141,
+     "quote": "| Proposition 1(a), 1(b) at the second point p' | witness values are exact computations; Lean certifies the values at p only |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 142,
+     "quote": "| Proposition 1(c) (nonvanishing of dS-tilde wedge dS-tilde and db wedge db) | exact computation in Q(i) and Q(i)[u]/(P); Lean has only the reduction identity (L2_reduction, L2_pointwise) |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 39,
+     "quote": "Not in Lean at all: Theorem 1(ii), Proposition 1 at the second point `p'`, the nonvanishing parts of Proposition 1(c)"
+    }
+   ]
+  },
+  {
+   "id": "letter-corollary-1",
+   "programs": [
+    {
+     "file": "witnesses/engine/ti1/ti1_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 4,
+       "quote": "Exact part (Q(i), engine = byte copy of the sealed f14 jet engine): the metric 4-jet at the point, Nerozzi's S (eq. 49, rank 8),"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 5,
+       "quote": "its full curl dS, I, J, dI, dJ; the 4-forms dS^dS, the 3-forms S^dS, S^dI^dJ, S^dS^dI, S^dS^dJ; and, through the dictionary"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 6,
+       "quote": "S~ = G(zeta) b + d phi(zeta), G = (3+zeta^2)/zeta, the exact db = zeta*omega with omega in Q(i)[u]/(P), u = zeta^2,"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_jetcert.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 3,
+       "quote": "Truncated multivariate jets over Q(i) (gmpy2 rationals). Given a 4D metric as jets in house signature (+,-,-,-)"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 5,
+       "quote": "the signs of R_abcd, J, S_a, dS as documented in NOTES.md), the engine computes: g^{-1}, Christoffels, Riemann,"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 8,
+       "quote": "Box C* computation in Wolfram), div D*, the 64x8 defining system of eq. 49, its exact elimination, implicit derivatives"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 9,
+       "quote": "A du = db - dA u in every active direction, S_a, dS_ab, closed form 52a (control only), and the 3-form S^dS."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 1,
+       "quote": "\"\"\"TI1 common helpers."
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 3,
+       "quote": "that refuses to overwrite, exact form algebra over Q(i) (the copied f14 engine's Q class), and helpers for Q(i)[u]/(P).\"\"\""
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/reproduce_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 3,
+       "quote": "accepts, run the engine, and compare every value with the recorded one (witness_compare.py).  Standard library only; the engine"
+      },
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 4,
+       "quote": "itself needs Python >= 3.13 with gmpy2, mpmath and sympy (versions printed in each record's env block)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/witness_compare.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/witness_compare.py",
+       "line": 1,
+       "quote": "\"\"\"witness_compare.py - compare a reproduced witness record with the recorded one, leaf by leaf (Python standard library only)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-p.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Theorem~\\ref{thm:main} follows: (i) from the identity theorem for real-analytic forms (Sec.~\\ref{sec:why}), (ii) from (i) and Proposition~\\ref{prop:wit} on the vacuum development of the BL data, whose 4-jets at $p$ and $p'$ are those of the witness, and (iii) from Proposition~\\ref{prop:wit} by the density mechanism of Sec.~\\ref{sec:why}; Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-p.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-p (Brill-Lindquist data, point p = origin) and compare every value with the record.  One command: sh reproduce-bl-p.sh"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-pprime.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Theorem~\\ref{thm:main} follows: (i) from the identity theorem for real-analytic forms (Sec.~\\ref{sec:why}), (ii) from (i) and Proposition~\\ref{prop:wit} on the vacuum development of the BL data, whose 4-jets at $p$ and $p'$ are those of the witness, and (iii) from Proposition~\\ref{prop:wit} by the density mechanism of Sec.~\\ref{sec:why}; Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-pprime.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-pprime (Brill-Lindquist data, point p' = (8/3, 4, 0)) and compare every value with the record.  One command: sh reproduce-bl-pprime.sh"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-zv.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 177,
+      "quote": "\\paragraph*{Witness 1: ZV. Failure of a gradient potential (Corollary~\\ref{cor:fails}, Proposition~\\ref{prop:boundary}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-zv.sh",
+       "line": 2,
+       "quote": "# Reproduce witness zv (Zipoy-Voorhees, delta = 3, point (r, cos theta) = (5, 3/5)) and compare every value with the record.  One command: sh reproduce-zv.sh"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/branch-certificates/certs.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 162,
+      "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+     },
+     "computes": [
+      {
+       "file": "README.md",
+       "line": 22,
+       "quote": "`branch-certificates/` (the modular certificates for the three branches)"
+      },
+      {
+       "file": "revision-checks/branch-certificates/certs.py",
+       "line": 134,
+       "quote": "The table below gives reductions of the exact data modulo two primes. "
+      },
+      {
+       "file": "revision-checks/branch-certificates/certs.py",
+       "line": 135,
+       "quote": "The cubic $P$ has no root in the residue field at either point, so it is irreducible over $\\mathbb{Q}(i)$, and the four-form $db\\wedge db$ reduces to a nonzero polynomial of degree at most two, so it does not vanish at any root of $P$."
+      }
+     ]
+    }
+   ],
+   "formal_steps": [],
+   "not_formalised": [
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 145,
+     "quote": "| Corollary 1 (generic exclusions) | no Lean statement (a corollary of Theorem 1) |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 147,
+     "quote": "| the Darboux class statement, the transfer to S-tilde and b (except its integrating-factor step, `GSWeyl.LT15`), the symmetry-invisibility section | no Lean statement (the integrating-factor step of the transfer to b is Part 5) |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 39,
+     "quote": "Not in Lean at all: Theorem 1(ii), Proposition 1 at the second point `p'`, the nonvanishing parts of Proposition 1(c), Proposition 2, Remark 1, Corollary 1,"
+    }
+   ],
+   "formal_steps_of_the_argument": {
+    "note": "The package states that Corollary 1 has no Lean statement of its own (DICTIONARY.md, line 145); these declarations are steps its argument uses.",
+    "quote": {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 145,
+     "quote": "| Corollary 1 (generic exclusions) | no Lean statement (a corollary of Theorem 1) |"
+    },
+    "steps": [
+     {
+      "declaration": "GSWeyl.LT15.w11_self",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 24,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 32,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.leibniz",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 29,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 36,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.wedge_sq",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 35,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 41,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.wedge_sq_grad",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 40,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 45,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.mid_identity",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 46,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 52,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.sq_lemma_nounit",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 57,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 64,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.sq_lemma",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 72,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 58,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.corollary",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 76,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 70,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.odd_sq_abstract",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 150,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 94,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.ext_wedge_sq",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 158,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 98,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext",
+       "Quot.sound"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.abstract_sq",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 164,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 104,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext"
+      ]
+     },
+     {
+      "declaration": "GSWeyl.LT15.abstract_cor",
+      "file": "GSWeyl/LT15/Proofs.lean",
+      "line": 173,
+      "statement_file": "GSWeyl/LT15/Statements.lean",
+      "statement_line": 109,
+      "tie": {
+       "source": "Letter",
+       "file": "Scalar-potential-obstructions.tex",
+       "line": 162,
+       "quote": "Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below."
+      },
+      "axioms": [
+       "propext"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "letter-proposition-2",
+   "programs": [
+    {
+     "file": "witnesses/engine/ti1/ti1_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 272,
+      "quote": "The Zipoy--Voorhees witness of Sec.~\\ref{sec:wit} is real-analytic and lies in the class of Proposition~\\ref{prop:boundary}, with $dI\\wedge dJ\\ne0$ at the point $(r,x)=(5,3/5)$."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 4,
+       "quote": "Exact part (Q(i), engine = byte copy of the sealed f14 jet engine): the metric 4-jet at the point, Nerozzi's S (eq. 49, rank 8),"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 5,
+       "quote": "its full curl dS, I, J, dI, dJ; the 4-forms dS^dS, the 3-forms S^dS, S^dI^dJ, S^dS^dI, S^dS^dJ; and, through the dictionary"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 6,
+       "quote": "S~ = G(zeta) b + d phi(zeta), G = (3+zeta^2)/zeta, the exact db = zeta*omega with omega in Q(i)[u]/(P), u = zeta^2,"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_jetcert.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 272,
+      "quote": "The Zipoy--Voorhees witness of Sec.~\\ref{sec:wit} is real-analytic and lies in the class of Proposition~\\ref{prop:boundary}, with $dI\\wedge dJ\\ne0$ at the point $(r,x)=(5,3/5)$."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 3,
+       "quote": "Truncated multivariate jets over Q(i) (gmpy2 rationals). Given a 4D metric as jets in house signature (+,-,-,-)"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 5,
+       "quote": "the signs of R_abcd, J, S_a, dS as documented in NOTES.md), the engine computes: g^{-1}, Christoffels, Riemann,"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 8,
+       "quote": "Box C* computation in Wolfram), div D*, the 64x8 defining system of eq. 49, its exact elimination, implicit derivatives"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 9,
+       "quote": "A du = db - dA u in every active direction, S_a, dS_ab, closed form 52a (control only), and the 3-form S^dS."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 272,
+      "quote": "The Zipoy--Voorhees witness of Sec.~\\ref{sec:wit} is real-analytic and lies in the class of Proposition~\\ref{prop:boundary}, with $dI\\wedge dJ\\ne0$ at the point $(r,x)=(5,3/5)$."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 1,
+       "quote": "\"\"\"TI1 common helpers."
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 3,
+       "quote": "that refuses to overwrite, exact form algebra over Q(i) (the copied f14 engine's Q class), and helpers for Q(i)[u]/(P).\"\"\""
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/reproduce_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 272,
+      "quote": "The Zipoy--Voorhees witness of Sec.~\\ref{sec:wit} is real-analytic and lies in the class of Proposition~\\ref{prop:boundary}, with $dI\\wedge dJ\\ne0$ at the point $(r,x)=(5,3/5)$."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 3,
+       "quote": "accepts, run the engine, and compare every value with the recorded one (witness_compare.py).  Standard library only; the engine"
+      },
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 4,
+       "quote": "itself needs Python >= 3.13 with gmpy2, mpmath and sympy (versions printed in each record's env block)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/witness_compare.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 272,
+      "quote": "The Zipoy--Voorhees witness of Sec.~\\ref{sec:wit} is real-analytic and lies in the class of Proposition~\\ref{prop:boundary}, with $dI\\wedge dJ\\ne0$ at the point $(r,x)=(5,3/5)$."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/witness_compare.py",
+       "line": 1,
+       "quote": "\"\"\"witness_compare.py - compare a reproduced witness record with the recorded one, leaf by leaf (Python standard library only)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-zv.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 177,
+      "quote": "\\paragraph*{Witness 1: ZV. Failure of a gradient potential (Corollary~\\ref{cor:fails}, Proposition~\\ref{prop:boundary}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-zv.sh",
+       "line": 2,
+       "quote": "# Reproduce witness zv (Zipoy-Voorhees, delta = 3, point (r, cos theta) = (5, 3/5)) and compare every value with the record.  One command: sh reproduce-zv.sh"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti6/ti6_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 283,
+      "quote": "The hypothesis $dI\\wedge dJ\\ne0$ in Proposition~\\ref{prop:boundary}(c) cannot be dropped, as the vacuum of Sec.~\\ref{sec:sym} shows."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti6/ti6_witness.py",
+       "line": 3,
+       "quote": "vih  <tag> <n> <m> <w0> <D>   Ellis-MacCallum Bianchi VI_h vacuum, Stephani et al. 2003 eq. (13.57)"
+      },
+      {
+       "file": "witnesses/engine/ti6/ti6_witness.py",
+       "line": 6,
+       "quote": "For each case: exact metric jets (copied f14 engine ti6_jetcert.py over Q(i)) at a point p, Ricci = 0 on jets, I, J, Delta, rank of"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti6/ti6_jetcert.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 283,
+      "quote": "The hypothesis $dI\\wedge dJ\\ne0$ in Proposition~\\ref{prop:boundary}(c) cannot be dropped, as the vacuum of Sec.~\\ref{sec:sym} shows."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti6/ti6_jetcert.py",
+       "line": 3,
+       "quote": "Truncated multivariate jets over Q(i) (gmpy2 rationals). Given a 4D metric as jets in house signature (+,-,-,-)"
+      },
+      {
+       "file": "witnesses/engine/ti6/ti6_jetcert.py",
+       "line": 5,
+       "quote": "the signs of R_abcd, J, S_a, dS as documented in NOTES.md), the engine computes: g^{-1}, Christoffels, Riemann,"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti6/ti6_common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 283,
+      "quote": "The hypothesis $dI\\wedge dJ\\ne0$ in Proposition~\\ref{prop:boundary}(c) cannot be dropped, as the vacuum of Sec.~\\ref{sec:sym} shows."
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti6/ti6_common.py",
+       "line": 1,
+       "quote": "\"\"\"TI6 common helpers."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/run_ti6_stage.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 283,
+      "quote": "The hypothesis $dI\\wedge dJ\\ne0$ in Proposition~\\ref{prop:boundary}(c) cannot be dropped, as the vacuum of Sec.~\\ref{sec:sym} shows."
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/run_ti6_stage.py",
+       "line": 2,
+       "quote": "Runs the byte copy of ti6_witness.py unchanged, inside a staged directory tree."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-vih-a.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 283,
+      "quote": "The hypothesis $dI\\wedge dJ\\ne0$ in Proposition~\\ref{prop:boundary}(c) cannot be dropped, as the vacuum of Sec.~\\ref{sec:sym} shows."
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-vih-a.sh",
+       "line": 2,
+       "quote": "# Reproduce witness vih-a (Bianchi VI_h vacuum, member a: n = -1/4, m = 7/4, w0 = 3, D = 1) and compare every value with the record.  One command: sh reproduce-vih-a.sh"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/part_c.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 305,
+      "quote": "The class of Proposition~\\ref{prop:boundary} is not the whole locus on which the obstruction forms vanish: on a diagonal vacuum Bianchi IX germ they vanish identically, while its Killing algebra $\\mathfrak{su}(2)$ has no abelian two-dimensional subalgebra \\cite[Sec.~6]{SM}."
+     },
+     "computes": [
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/part_c.py",
+       "line": 1,
+       "quote": "\"\"\"PART C: diagonal vacuum Bianchi IX germ."
+      },
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/part_c.py",
+       "line": 2,
+       "quote": "Metric g = dt^2 - sum_i a_i(t)^2 (w^i)^2 on SU(2), d w^i = -N w^j ^ w^k (cyclic), N = 1/7,"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/engine_frame.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 305,
+      "quote": "The class of Proposition~\\ref{prop:boundary} is not the whole locus on which the obstruction forms vanish: on a diagonal vacuum Bianchi IX germ they vanish identically, while its Killing algebra $\\mathfrak{su}(2)$ has no abelian two-dimensional subalgebra \\cite[Sec.~6]{SM}."
+     },
+     "computes": [
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/engine_frame.py",
+       "line": 1,
+       "quote": "\"\"\"Engine F (own code): spatially homogeneous metrics in an"
+      },
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/engine_frame.py",
+       "line": 2,
+       "quote": "invariant frame (e_0 = d/dt, E_1, E_2, E_3 left-invariant, [d/dt, E_i] = 0,"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/engine2_dual.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 305,
+      "quote": "The class of Proposition~\\ref{prop:boundary} is not the whole locus on which the obstruction forms vanish: on a diagonal vacuum Bianchi IX germ they vanish identically, while its Killing algebra $\\mathfrak{su}(2)$ has no abelian two-dimensional subalgebra \\cite[Sec.~6]{SM}."
+     },
+     "computes": [
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/engine2_dual.py",
+       "line": 1,
+       "quote": "\"\"\"Engine 2 (written independently of jet.py):"
+      },
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/engine2_dual.py",
+       "line": 2,
+       "quote": "exact I, J and their first derivatives along one coordinate direction, at one point,"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/jet.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 305,
+      "quote": "The class of Proposition~\\ref{prop:boundary} is not the whole locus on which the obstruction forms vanish: on a diagonal vacuum Bianchi IX germ they vanish identically, while its Killing algebra $\\mathfrak{su}(2)$ has no abelian two-dimensional subalgebra \\cite[Sec.~6]{SM}."
+     },
+     "computes": [
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/jet.py",
+       "line": 1,
+       "quote": "\"\"\"Independent exact jet engine. Truncated multivariate Taylor"
+      },
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/jet.py",
+       "line": 3,
+       "quote": "Computes, from the 4-jet of a metric at a point: Christoffels, Riemann, Ricci,"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 305,
+      "quote": "The class of Proposition~\\ref{prop:boundary} is not the whole locus on which the obstruction forms vanish: on a diagonal vacuum Bianchi IX germ they vanish identically, while its Killing algebra $\\mathfrak{su}(2)$ has no abelian two-dimensional subalgebra \\cite[Sec.~6]{SM}."
+     },
+     "computes": [
+      {
+       "file": "revision-checks/zipoy-voorhees-and-bianchi-ix/common.py",
+       "line": 1,
+       "quote": "\"\"\"shared helpers (record writing, environment, hashes).\"\"\""
+      }
+     ]
+    }
+   ],
+   "formal_steps": [],
+   "not_formalised": [
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 143,
+     "quote": "| Proposition 2 (positive boundaries) | no Lean statement |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 39,
+     "quote": "Not in Lean at all: Theorem 1(ii), Proposition 1 at the second point `p'`, the nonvanishing parts of Proposition 1(c), Proposition 2,"
+    }
+   ]
+  },
+  {
+   "id": "letter-corollary-2",
+   "programs": [
+    {
+     "file": "witnesses/engine/ti1/ti1_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 4,
+       "quote": "Exact part (Q(i), engine = byte copy of the sealed f14 jet engine): the metric 4-jet at the point, Nerozzi's S (eq. 49, rank 8),"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 5,
+       "quote": "its full curl dS, I, J, dI, dJ; the 4-forms dS^dS, the 3-forms S^dS, S^dI^dJ, S^dS^dI, S^dS^dJ; and, through the dictionary"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_witness.py",
+       "line": 6,
+       "quote": "S~ = G(zeta) b + d phi(zeta), G = (3+zeta^2)/zeta, the exact db = zeta*omega with omega in Q(i)[u]/(P), u = zeta^2,"
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_jetcert.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 3,
+       "quote": "Truncated multivariate jets over Q(i) (gmpy2 rationals). Given a 4D metric as jets in house signature (+,-,-,-)"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 5,
+       "quote": "the signs of R_abcd, J, S_a, dS as documented in NOTES.md), the engine computes: g^{-1}, Christoffels, Riemann,"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 8,
+       "quote": "Box C* computation in Wolfram), div D*, the 64x8 defining system of eq. 49, its exact elimination, implicit derivatives"
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_jetcert.py",
+       "line": 9,
+       "quote": "A du = db - dA u in every active direction, S_a, dS_ab, closed form 52a (control only), and the 3-form S^dS."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/engine/ti1/ti1_common.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 1,
+       "quote": "\"\"\"TI1 common helpers."
+      },
+      {
+       "file": "witnesses/engine/ti1/ti1_common.py",
+       "line": 3,
+       "quote": "that refuses to overwrite, exact form algebra over Q(i) (the copied f14 engine's Q class), and helpers for Q(i)[u]/(P).\"\"\""
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/reproduce_witness.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 3,
+       "quote": "accepts, run the engine, and compare every value with the recorded one (witness_compare.py).  Standard library only; the engine"
+      },
+      {
+       "file": "witnesses/tools/reproduce_witness.py",
+       "line": 4,
+       "quote": "itself needs Python >= 3.13 with gmpy2, mpmath and sympy (versions printed in each record's env block)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/tools/witness_compare.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/tools/witness_compare.py",
+       "line": 1,
+       "quote": "\"\"\"witness_compare.py - compare a reproduced witness record with the recorded one, leaf by leaf (Python standard library only)."
+      }
+     ]
+    },
+    {
+     "file": "witnesses/reproduce-bl-p.sh",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 181,
+      "quote": "\\paragraph*{Witness 2: BL. Generic differential obstruction (Theorem~\\ref{thm:main}, Proposition~\\ref{prop:wit}, Corollary~\\ref{cor:onejet}).}"
+     },
+     "computes": [
+      {
+       "file": "witnesses/reproduce-bl-p.sh",
+       "line": 2,
+       "quote": "# Reproduce witness bl-p (Brill-Lindquist data, point p = origin) and compare every value with the record.  One command: sh reproduce-bl-p.sh"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/corollary-2/cor2_orbit.py",
+     "tie": {
+      "source": "pack",
+      "file": "README.md",
+      "line": 22,
+      "quote": "`corollary-2/` (the polarization and orbit computations in the proof of the universal-rule statement)"
+     },
+     "computes": [
+      {
+       "file": "revision-checks/corollary-2/cor2_orbit.py",
+       "line": 2,
+       "quote": "\"\"\"check (c): at a type-I Weyl spinor (Delta = I^3-27J^2 != 0)"
+      },
+      {
+       "file": "revision-checks/corollary-2/cor2_orbit.py",
+       "line": 3,
+       "quote": "the complex SL(2,C)-orbit tangent in Sym^4 C^2 (dim 5) has dimension 3 and its"
+      },
+      {
+       "file": "revision-checks/corollary-2/cor2_orbit.py",
+       "line": 4,
+       "quote": "annihilator (the holomorphic orbit conormal, dim 2) is spanned by dI, dJ."
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/corollary-2/cor2_polarization.py",
+     "tie": {
+      "source": "pack",
+      "file": "README.md",
+      "line": 22,
+      "quote": "`corollary-2/` (the polarization and orbit computations in the proof of the universal-rule statement)"
+     },
+     "computes": [
+      {
+       "file": "revision-checks/corollary-2/cor2_polarization.py",
+       "line": 2,
+       "quote": "\"\"\"check (a): the polarization / injectivity step of the"
+      },
+      {
+       "file": "revision-checks/corollary-2/cor2_polarization.py",
+       "line": 3,
+       "quote": "repair of Corollary 2."
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/corollary-2/cor2_common.py",
+     "tie": {
+      "source": "pack",
+      "file": "README.md",
+      "line": 22,
+      "quote": "`corollary-2/` (the polarization and orbit computations in the proof of the universal-rule statement)"
+     },
+     "computes": [
+      {
+       "file": "revision-checks/corollary-2/cor2_common.py",
+       "line": 1,
+       "quote": "\"\"\"Shared helpers: record writing and a second,"
+      },
+      {
+       "file": "revision-checks/corollary-2/cor2_common.py",
+       "line": 2,
+       "quote": "independent exact rank engine over Q(i) (pure Python Fractions, no sympy).\"\"\""
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/rank-four/route1.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 292,
+      "quote": "Any such rule places $S_N$ in the span of $dI$, $dJ$, $d\\bar I$, $d\\bar J$ \\cite[Sec.~5]{SM}; at the origin this span has rank two and does not contain $S_N$; a rule exists where the four are independent.",
+      "position": "the sentence directly after Corollary 2, which gives its argument"
+     },
+     "computes": [
+      {
+       "file": "revision-checks/rank-four/route1.py",
+       "line": 4,
+       "quote": "Question: at a type-I point of a vacuum spacetime, can dI, dJ, conj dI, conj dJ"
+      },
+      {
+       "file": "revision-checks/rank-four/route1.py",
+       "line": 5,
+       "quote": "be linearly independent (complex rank 4 of the 4x4 matrix M)?"
+      }
+     ]
+    },
+    {
+     "file": "revision-checks/rank-four/route2.py",
+     "tie": {
+      "source": "Letter",
+      "file": "Scalar-potential-obstructions.tex",
+      "line": 292,
+      "quote": "Any such rule places $S_N$ in the span of $dI$, $dJ$, $d\\bar I$, $d\\bar J$ \\cite[Sec.~5]{SM}; at the origin this span has rank two and does not contain $S_N$; a rule exists where the four are independent.",
+      "position": "the sentence directly after Corollary 2, which gives its argument"
+     },
+     "computes": [
+      {
+       "file": "revision-checks/rank-four/route2.py",
+       "line": 2,
+       "quote": "\"\"\"Route 2: tensor-level recomputation of the 4x4 matrix M."
+      },
+      {
+       "file": "revision-checks/rank-four/route2.py",
+       "line": 4,
+       "quote": "Shares no function with route1.py."
+      }
+     ]
+    }
+   ],
+   "formal_steps": [
+    {
+     "declaration": "GSWeyl.LT14.T1_tensor",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 318,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 78,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 72,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T1_coeff",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 251,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 87,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 73,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T1_lin",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 274,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 95,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 74,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T2_abs",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 67,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 106,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 75,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T2_grad",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 93,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 113,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 76,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T2_kill",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 89,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 119,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 77,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T2_indep",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 120,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 123,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 78,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T2_conc",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 167,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 128,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 79,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T2_nonvac",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 183,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 133,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 80,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T3_span",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 21,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 139,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 81,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T3_pull",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 42,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 145,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 82,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T3_real",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 54,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 153,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 83,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T3_end",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 231,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 161,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 84,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    },
+    {
+     "declaration": "GSWeyl.LT14.T3_nonvac",
+     "file": "GSWeyl/LT14/Proofs.lean",
+     "line": 204,
+     "statement_file": "GSWeyl/LT14/Statements.lean",
+     "statement_line": 169,
+     "tie": {
+      "source": "pack",
+      "file": "lean/DICTIONARY.md",
+      "line": 85,
+      "quote": "Corollary 2 (the algebraic core of its proof) (Letter l.268; SM l.284)"
+     },
+     "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+     ]
+    }
+   ],
+   "not_formalised": [
+    {
+     "source": "pack",
+     "file": "lean/DICTIONARY.md",
+     "line": 146,
+     "quote": "| Corollary 2 (no one-jet rule) | only the algebraic core of its proof is in Lean (Part 4, `GSWeyl.LT14`); the exact rank statement at the Brill-Lindquist origin, the reduction of a universal rule to the form S = K . T + L . conj T and the invariance argument are outside Lean |"
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 36,
+     "quote": "- **The rank statement of Corollary 2 and the reduction of a rule.** The real rank two of `dI, dJ, conj dI, conj dJ` at the Brill-Lindquist origin is an exact computation outside Lean; the chain rule and the reduction of a general rule to `K·T + L·conj T` are hypotheses or outside Lean (`GSWeyl.LT14`)."
+    },
+    {
+     "source": "pack",
+     "file": "lean/README.md",
+     "line": 24,
+     "quote": "The chain rules, the invariance argument, the reduction of a general rule to the form `K·T + L·conj T` and the exact rank statement at the Brill-Lindquist origin are **not** in Lean."
+    }
+   ]
+  }
+ ]
+}

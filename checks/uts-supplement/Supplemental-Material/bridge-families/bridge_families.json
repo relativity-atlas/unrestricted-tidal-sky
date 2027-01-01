@@ -1,0 +1,469 @@
+{
+ "conventions": {
+  "frame": "U = unit normal of the slice (the canonical observer), Z = e_3 = +z eigenvector (isolated eigenvalue), l = (U + Z)/sqrt2, n = (U - Z)/sqrt2, m = (e_1 + i e_2)/sqrt2 with e_1, e_2 the x, y eigenvectors",
+  "frame l'": "l' = l + zbar m + z mbar + |z|^2 n, m' = m + z n, z = +-i tau (near pair; far pair in the frame (n, l, mbar, m)); bending g(m', nabla_l' l'), shear g(m', nabla_m' l'); l' = ((1 + tau^2)/sqrt2) L",
+  "rays": "L = U + u-hat, u-hat = (0, +-sin th, +-cos th), cos th = (1 - tau^2)/(1 + tau^2); screen leg m_L = (e_1 + i b)/sqrt2 orthogonal to U and u-hat; bending = |g(m_L, nabla_L L)|, shear = |g(m_L, nabla_{m_L} L)|; largest over the four rays; leading term in tau",
+  "signature": "(+---), l.n = 1, m.mbar = -1; NP kappa = g(m, nabla_l l), sigma = g(m, nabla_m l), lambda = -g(mbar, nabla_mbar n), nu = -g(mbar, nabla_n n); b = (lambda, -sigma, nu, -kappa) on (l, n, m, mbar)",
+  "slice": "C(U,e_i,U,e_j) = -Ric(h)_ij, C(e_i,e_j,e_k,e_l) = -Riem(h)_ijkl, magnetic part zero; nabla_U C = 0 at p because curl E = 0 at p",
+  "weyl_sign": "Psi_2 = -C(l,m,mbar,n) (Riemann R^a_bcd = d_c G^a_db - ...), i.e. Psi_2 = -M/r^3 on Schwarzschild"
+ },
+ "mutate": null,
+ "python": "3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]",
+ "results": {
+  "data": {
+   "Psi_0": {
+    "computed": "-epsilon/4",
+    "paper_lines": "Prop. 22, event data of the pair",
+    "printed": "-epsilon/4",
+    "verdict": "AGREES"
+   },
+   "Psi_1": {
+    "computed": "0",
+    "paper_lines": "Prop. 22, event data of the pair",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "Psi_2": {
+    "computed": "-1/32",
+    "paper_lines": "Prop. 22, event data of the pair",
+    "printed": "-1/32",
+    "verdict": "AGREES"
+   },
+   "Psi_3": {
+    "computed": "0",
+    "paper_lines": "Prop. 22, event data of the pair",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "Psi_4": {
+    "computed": "-epsilon/4",
+    "paper_lines": "Prop. 22, event data of the pair",
+    "printed": "-epsilon/4",
+    "verdict": "AGREES"
+   },
+   "R(h) at p": {
+    "computed": "0",
+    "paper_lines": "Prop. 22 (Sec. 10)",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "Schwarzschild at epsilon = 0": {
+    "computed": "-1/32",
+    "paper_lines": "Prop. 22 (calibration)",
+    "printed": "-1/32",
+    "verdict": "AGREES"
+   },
+   "Weyl traceless (sign check)": {
+    "computed": "0",
+    "paper_lines": "route check",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "cos th in tau": {
+    "computed": "0",
+    "paper_lines": "route check",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "curl E at p": {
+    "computed": "0",
+    "paper_lines": "route check",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "div E at p": {
+    "computed": "0",
+    "paper_lines": "route check",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "epsilon(tau)": {
+    "computed": "(tau**2 + z**2)*(tau**2*z**2 + 1)/tau**2",
+    "paper_lines": "Prop. 22, event data of the pair; App. A.3",
+    "printed": "tau**2*z**2 + z**4 + 1 + z**2/tau**2",
+    "verdict": "AGREES"
+   },
+   "near root branch": {
+    "computed": "-1/9",
+    "paper_lines": "App. A.3 (at tau = 1/3)",
+    "printed": "-1/9",
+    "verdict": "AGREES"
+   },
+   "root -I*tau": {
+    "computed": "0",
+    "paper_lines": "not printed (brief)",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "root -I/tau": {
+    "computed": "0",
+    "paper_lines": "not printed (brief)",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "root I*tau": {
+    "computed": "0",
+    "paper_lines": "not printed (brief)",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "root I/tau": {
+    "computed": "0",
+    "paper_lines": "not printed (brief)",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "same Weyl tensor for both d": {
+    "computed": "0",
+    "paper_lines": "Prop. 22; Sec. 10, text after Prop. 22",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "u harmonic (Hamiltonian constraint with K = 0)": {
+    "computed": "0",
+    "paper_lines": "Prop. 22 (Sec. 10)",
+    "printed": "0",
+    "verdict": "AGREES"
+   },
+   "zeta": {
+    "computed": "8*epsilon",
+    "paper_lines": "Prop. 22, event data of the pair; Sec. 5.4, table",
+    "printed": "8*epsilon",
+    "verdict": "AGREES"
+   },
+   "zeta = (l1 - l2)/l3": {
+    "computed": "0",
+    "paper_lines": "route check",
+    "printed": "0",
+    "verdict": "AGREES"
+   }
+  },
+  "families": {
+   "d=epsilon": {
+    "X(l)": {
+     "computed": "sqrt(2)*epsilon*(256*epsilon**2 + 9)/(6*(8*epsilon - 3)*(8*epsilon + 3))",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "sqrt(2)*epsilon*(256*epsilon**2 + 9)/(384*epsilon**2 - 54)",
+     "verdict": "AGREES"
+    },
+    "X(m), X(mbar)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "X(n) = -X(l)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "all four bending moduli equal": true,
+    "all four shear moduli equal": true,
+    "b = (lambda, -lambda, 0, 0)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, event-data table and the text after it",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "bending(L)/bending(l') -> 2": {
+     "computed": "2",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "2",
+     "verdict": "AGREES"
+    },
+    "dzeta(l)": {
+     "computed": "sqrt(2)*epsilon/2",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "sqrt(2)*epsilon/2",
+     "verdict": "AGREES"
+    },
+    "dzeta(m), dzeta(mbar)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "dzeta(n) = -dzeta(l)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "l' frame bending": {
+     "computed": "sqrt(2)*tau/32",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "sqrt(2)*tau/32",
+     "verdict": "AGREES"
+    },
+    "l' frame shear": {
+     "computed": "5*sqrt(2)*tau**2/32",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "5*sqrt(2)*tau**2/32",
+     "verdict": "AGREES"
+    },
+    "lambda": {
+     "computed": "3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "3*sqrt(2)*epsilon/(128*epsilon**2 - 18)",
+     "verdict": "AGREES"
+    },
+    "largest bending": {
+     "computed": "sqrt(2)*tau/16",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "sqrt(2)*tau/16",
+     "verdict": "AGREES"
+    },
+    "order of largest bending in |zeta|": {
+     "computed": "1/2",
+     "paper_lines": "Sec. 5.4, table; Prop. 22; App. J.3, Table 12",
+     "printed": "1/2",
+     "verdict": "AGREES"
+    },
+    "order of shear in |zeta|": {
+     "computed": "1",
+     "paper_lines": "Sec. 5.4, table; Prop. 22",
+     "printed": "1",
+     "verdict": "AGREES"
+    },
+    "order of |X| in |zeta|": {
+     "computed": "1",
+     "paper_lines": "Sec. 5.4, table; Prop. 22",
+     "printed": "1",
+     "verdict": "AGREES"
+    },
+    "per ray": {
+     "u-hat = (0, + sin th, + cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "sqrt(2)*tau/16",
+      "leading |bending|, frame l'": "sqrt(2)*tau/32",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "3*tau**2/8",
+      "leading |shear|, frame l', m' = m + z n": "5*sqrt(2)*tau**2/32",
+      "principal": true,
+      "z": "I*tau"
+     },
+     "u-hat = (0, + sin th, - cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "-1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "sqrt(2)*tau/16",
+      "leading |bending|, frame l'": "sqrt(2)*tau/32",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "3*tau**2/8",
+      "leading |shear|, frame l', m' = m + z n": "5*sqrt(2)*tau**2/32",
+      "principal": true,
+      "z": "-I*tau"
+     },
+     "u-hat = (0, - sin th, + cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "sqrt(2)*tau/16",
+      "leading |bending|, frame l'": "sqrt(2)*tau/32",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "3*tau**2/8",
+      "leading |shear|, frame l', m' = m + z n": "5*sqrt(2)*tau**2/32",
+      "principal": true,
+      "z": "-I*tau"
+     },
+     "u-hat = (0, - sin th, - cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "-1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "sqrt(2)*tau/16",
+      "leading |bending|, frame l'": "sqrt(2)*tau/32",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "3*tau**2/8",
+      "leading |shear|, frame l', m' = m + z n": "5*sqrt(2)*tau**2/32",
+      "principal": true,
+      "z": "I*tau"
+     }
+    },
+    "shear modulus": {
+     "computed": "3*tau**2/8",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "3*tau**2/8",
+     "verdict": "AGREES"
+    }
+   },
+   "d=epsilon^2": {
+    "X(l)": {
+     "computed": "sqrt(2)*epsilon**2*(256*epsilon**2 + 9)/(6*(8*epsilon - 3)*(8*epsilon + 3))",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "sqrt(2)*epsilon**2*(256*epsilon**2 + 9)/(384*epsilon**2 - 54)",
+     "verdict": "AGREES"
+    },
+    "X(m), X(mbar)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "X(n) = -X(l)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "all four bending moduli equal": true,
+    "all four shear moduli equal": true,
+    "b = (lambda, -lambda, 0, 0)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, event-data table and the text after it",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "bending(L)/bending(l') -> 2": {
+     "computed": "2",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "2",
+     "verdict": "AGREES"
+    },
+    "dzeta(l)": {
+     "computed": "sqrt(2)*epsilon**2/2",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "sqrt(2)*epsilon**2/2",
+     "verdict": "AGREES"
+    },
+    "dzeta(m), dzeta(mbar)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "dzeta(n) = -dzeta(l)": {
+     "computed": "0",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "0",
+     "verdict": "AGREES"
+    },
+    "l' frame bending": {
+     "computed": "3*sqrt(2)*tau**3/128",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "3*sqrt(2)*tau**3/128",
+     "verdict": "AGREES"
+    },
+    "l' frame shear": {
+     "computed": "15*sqrt(2)*tau**4/128",
+     "paper_lines": "Prop. 22, text after the event-data table",
+     "printed": "15*sqrt(2)*tau**4/128",
+     "verdict": "AGREES"
+    },
+    "lambda": {
+     "computed": "3*sqrt(2)*epsilon**2/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "3*sqrt(2)*epsilon**2/(128*epsilon**2 - 18)",
+     "verdict": "AGREES"
+    },
+    "largest bending": {
+     "computed": "3*sqrt(2)*tau**3/64",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "3*sqrt(2)*tau**3/64",
+     "verdict": "AGREES"
+    },
+    "order of largest bending in |zeta|": {
+     "computed": "3/2",
+     "paper_lines": "Sec. 5.4, table; Prop. 22; App. J.3, Table 12",
+     "printed": "3/2",
+     "verdict": "AGREES"
+    },
+    "order of shear in |zeta|": {
+     "computed": "2",
+     "paper_lines": "Sec. 5.4, table; Prop. 22",
+     "printed": "2",
+     "verdict": "AGREES"
+    },
+    "order of |X| in |zeta|": {
+     "computed": "2",
+     "paper_lines": "Sec. 5.4, table; Prop. 22",
+     "printed": "2",
+     "verdict": "AGREES"
+    },
+    "per ray": {
+     "u-hat = (0, + sin th, + cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "3*sqrt(2)*tau**3/64",
+      "leading |bending|, frame l'": "3*sqrt(2)*tau**3/128",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "9*tau**4/32",
+      "leading |shear|, frame l', m' = m + z n": "15*sqrt(2)*tau**4/128",
+      "principal": true,
+      "z": "I*tau"
+     },
+     "u-hat = (0, + sin th, - cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "-1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "3*sqrt(2)*tau**3/64",
+      "leading |bending|, frame l'": "3*sqrt(2)*tau**3/128",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "9*tau**4/32",
+      "leading |shear|, frame l', m' = m + z n": "15*sqrt(2)*tau**4/128",
+      "principal": true,
+      "z": "-I*tau"
+     },
+     "u-hat = (0, - sin th, + cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "3*sqrt(2)*tau**3/64",
+      "leading |bending|, frame l'": "3*sqrt(2)*tau**3/128",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "9*tau**4/32",
+      "leading |shear|, frame l', m' = m + z n": "15*sqrt(2)*tau**4/128",
+      "principal": true,
+      "z": "-I*tau"
+     },
+     "u-hat = (0, - sin th, - cos th)": {
+      "bending(l') / (-+X/(4z)) as tau -> 0": "-1",
+      "frame ray l'(z) is this ray": true,
+      "leading |bending|, L = U + u-hat": "3*sqrt(2)*tau**3/64",
+      "leading |bending|, frame l'": "3*sqrt(2)*tau**3/128",
+      "leading |shear|, L = U + u-hat, screen orthogonal to U": "9*tau**4/32",
+      "leading |shear|, frame l', m' = m + z n": "15*sqrt(2)*tau**4/128",
+      "principal": true,
+      "z": "I*tau"
+     }
+    },
+    "shear modulus": {
+     "computed": "9*tau**4/32",
+     "paper_lines": "Prop. 22, event-data table",
+     "printed": "9*tau**4/32",
+     "verdict": "AGREES"
+    }
+   }
+  },
+  "frame variants, d = epsilon (not gated)": {
+   "m = (e_1 + i e_2)/sqrt2, Z = +e_3 (outward)": {
+    "Psi_0": "-epsilon/4",
+    "X(l)": "sqrt(2)*epsilon*(256*epsilon**2 + 9)/(6*(8*epsilon - 3)*(8*epsilon + 3))",
+    "dzeta(l)": "sqrt(2)*epsilon/2",
+    "eps(l,n,m,mbar) = I eps(U,e1,e2,e3)": true,
+    "lambda": "3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "sigma": "3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "zeta": "8*epsilon"
+   },
+   "m = (e_1 + i e_2)/sqrt2, Z = -e_3 (inward)": {
+    "Psi_0": "-epsilon/4",
+    "X(l)": "-sqrt(2)*epsilon*(256*epsilon**2 + 9)/(6*(8*epsilon - 3)*(8*epsilon + 3))",
+    "dzeta(l)": "-sqrt(2)*epsilon/2",
+    "eps(l,n,m,mbar) = -I eps(U,e1,e2,e3)": true,
+    "lambda": "-3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "sigma": "-3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "zeta": "8*epsilon"
+   },
+   "m = (e_2 + i e_1)/sqrt2, Z = +e_3 (outward)": {
+    "Psi_0": "epsilon/4",
+    "X(l)": "-sqrt(2)*epsilon*(256*epsilon**2 + 9)/(6*(8*epsilon - 3)*(8*epsilon + 3))",
+    "dzeta(l)": "-sqrt(2)*epsilon/2",
+    "eps(l,n,m,mbar) = -I eps(U,e1,e2,e3)": true,
+    "lambda": "-3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "sigma": "-3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "zeta": "-8*epsilon"
+   },
+   "m = (e_2 + i e_1)/sqrt2, Z = -e_3 (inward)": {
+    "Psi_0": "epsilon/4",
+    "X(l)": "sqrt(2)*epsilon*(256*epsilon**2 + 9)/(6*(8*epsilon - 3)*(8*epsilon + 3))",
+    "dzeta(l)": "sqrt(2)*epsilon/2",
+    "eps(l,n,m,mbar) = I eps(U,e1,e2,e3)": true,
+    "lambda": "3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "sigma": "3*sqrt(2)*epsilon/(2*(8*epsilon - 3)*(8*epsilon + 3))",
+    "zeta": "-8*epsilon"
+   }
+  }
+ },
+ "run_time_seconds": 5.6,
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

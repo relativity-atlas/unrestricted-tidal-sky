@@ -1,0 +1,29 @@
+{
+ "computed": {
+  "kerr": {
+   "grad Im w squared": "-3/257",
+   "grad Re w squared": "-132/257",
+   "mixed product": "0",
+   "w": "4 + I/4"
+  },
+  "plane_exchanged": {
+   "grad Im w squared": "-3/257",
+   "grad Re w squared": "-132/257",
+   "mixed product": "0",
+   "w": "4 + I/4"
+  },
+  "plane_exchanged_event": {
+   "p": "-4",
+   "r": "1/4"
+  }
+ },
+ "manuscript": {
+  "grad Im w squared": "-3/257",
+  "grad Re w squared": "-132/257",
+  "mixed product": "0",
+  "w": "4 + I/4"
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

@@ -1,0 +1,18 @@
+{
+ "computed": {
+  "J": "a**2/M**(4/3)",
+  "K": "(-a**2*lambda_Lambda + 1)/M**(2/3)",
+  "K_matches_stated": true,
+  "k_C_eps_C": {
+   "epsilon_C": "-a**2*lambda_Lambda + 1",
+   "k_C": "a**2"
+  }
+ },
+ "manuscript": {
+  "J": "a**2/M**(4/3)",
+  "K": "(-a**2*lambda_Lambda + 1)/M**(2/3)"
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

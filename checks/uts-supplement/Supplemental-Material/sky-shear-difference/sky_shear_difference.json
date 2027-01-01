@@ -1,0 +1,32 @@
+{
+ "computed": {
+  "P_z_prime_at_ray": "2*e*(1 - e**2)",
+  "checks": {
+   "dyad_normalized_o_prime_iota_prime": true,
+   "four_on_axis_slopes_agree": true,
+   "ray_is_a_simple_root_in_new_coordinate": true,
+   "routes_A_B_agree_P": true,
+   "routes_A_B_agree_T": true
+  },
+  "limit_e_to_0": "-1/2",
+  "shear_difference_route_A": "1/(2*(e**2 - 1)*(e**2 + 1)**2)",
+  "shear_difference_route_B": "1/(2*(e**2 + 1)*(e**4 - 1))",
+  "shear_first_sky": "0",
+  "shear_second_sky": "1/(2*(e**2 - 1)*(e**2 + 1)**2)"
+ },
+ "inputs": {
+  "P": "(-e**2 + z**2)*(-e**2*z**2 + 1)",
+  "T'_first": "0",
+  "T'_second": "e*(-z + zbar)",
+  "mutate": false,
+  "new_dyad": "o' = (o + e iota)/sqrt(1+e^2), iota' = (iota - e o)/sqrt(1+e^2)",
+  "ray": "z = e"
+ },
+ "manuscript": {
+  "limit_e_to_0": "-1/2",
+  "shear_difference": "-1/(2*(1 - e**2)*(1 + e**2)**2)"
+ },
+ "python": "3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

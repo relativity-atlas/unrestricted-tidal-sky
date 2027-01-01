@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open question (one cell)",
+  "$comment": "A cell without an id is addressed as <domain>-<question>, lower case, hyphenated.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "guiding_question": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "finding": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "positive": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "obstruction": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "open_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pdf_page": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "domain",
+    "question",
+    "open_question",
+    "pdf_page"
+  ]
+}

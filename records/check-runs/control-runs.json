@@ -1,0 +1,72 @@
+{
+ "source": "run of 2026-12-31 from a clean copy of this repository",
+ "date": "2026-12-31",
+ "runs": [
+  {
+   "script": "accelerating-witnesses/accelerating_witnesses.py",
+   "option": [
+    "--mutate",
+    "orientation_plus_i"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "bridge-families/bridge_families.py",
+   "option": [
+    "--mutate",
+    "unit_energy_off"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "central-wave-trace-rate/central_wave_rate.py",
+   "option": [
+    "--mutate"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "first-variation-witness/first_variation_witness.py",
+   "option": [
+    "--mutate"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "gowdy-source-remainder/gowdy_source_remainder.py",
+   "option": [
+    "--mutate"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "groebner-basis-one-additions/groebner_certificate.py",
+   "option": [
+    "--perturb"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "mass-wave-row/mass_wave_row.py",
+   "option": [
+    "--mutate"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  },
+  {
+   "script": "sky-shear-difference/sky_shear_difference.py",
+   "option": [
+    "--mutate"
+   ],
+   "exit": 1,
+   "failed_as_meant": true
+  }
+ ]
+}

@@ -1,0 +1,2099 @@
+{
+ "entries": [
+  {
+   "id": "w01",
+   "name": "Zipoy–Voorhees vacuum (δ = 3, m = 1)",
+   "papers": [
+    "letter"
+   ],
+   "what_it_is": "The static axisymmetric vacuum evaluated at (r,x)=(5,3/5), specified as \"The metric of Refs.~\\cite{Zipoy,Voorhees}, Eq.~(20.11) of Ref.~\\cite{Stephani}, with $\\delta=3$, $m=1$ and $x=\\cos\\theta$, is a static axisymmetric vacuum\".",
+   "exact": "\"is a static axisymmetric vacuum\"; \"Our witnesses are two closed-form vacua\"",
+   "calculations": [
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/WITNESS-zv.md"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/records/ti1_witness_zv.json"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/reproduce-zv.sh"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/engine/ti1"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "letter",
+     "line": 178,
+     "place": {
+      "section": "Exact vacuum witnesses and curvature branches",
+      "appendix": false
+     },
+     "quote_tex": "The metric of Refs.~\\cite{Zipoy,Voorhees}, Eq.~(20.11) of Ref.~\\cite{Stephani}, with $\\delta=3$, $m=1$ and $x=\\cos\\theta$, is a static axisymmetric vacuum in which $S_N$ is not a gradient: at $(r,x)=(5,3/5)$ its exterior derivative is nonzero (\\cite[Sec.~15]{SM}).",
+     "results": [
+      "letter-corollary-1",
+      "letter-proposition-2"
+     ],
+     "in_plain_words": "At (r,x)=(5,3/5) the exterior derivative of S_N is nonzero, so S_N is not a gradient."
+    },
+    {
+     "paper": "letter",
+     "line": 179,
+     "place": {
+      "section": "Exact vacuum witnesses and curvature branches",
+      "appendix": false
+     },
+     "quote_tex": "Nevertheless, under the hypotheses of Proposition~\\ref{prop:boundary}, $S_N$ can be represented using the differentials of the two Weyl invariants alone: failure of a gradient potential does not imply the necessity of a third scalar function.",
+     "results": [
+      "letter-corollary-1",
+      "letter-proposition-2"
+     ]
+    },
+    {
+     "paper": "letter",
+     "line": 273,
+     "place": {
+      "section": "Classes with a scalar description",
+      "appendix": false
+     },
+     "quote_tex": "There $(dS_N)_{rx}\\ne0$, by the exact value in \\cite[Sec.~15]{SM}, so $S_N$ is not a gradient: inside the class no third function is needed, since under the hypotheses of (c) $S_N$ has the form (\\ref{eq:ac}), and yet $S_N$ is not a gradient.",
+     "results": [
+      "letter-proposition-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w02",
+   "name": "Brill–Lindquist three-centre data and their vacuum development",
+   "papers": [
+    "letter"
+   ],
+   "what_it_is": "The development of three-centre time-symmetric Brill-Lindquist data, used at the origin p and at p', specified as \"The witness is the real-analytic vacuum development, in Gaussian normal coordinates (Cauchy--Kowalevski), of the time-symmetric BL data on $\\mathbb R^3$ minus the centers $c_1=(1,0,0)$, $c_2=(0,2,0)$ and $c_3=(0,0,3)$, each of bare mass $\\pv{BLmass}{2}$ \\cite[Sec.~3.1]{SM}; $p$ is the origin of the initial slice and $p'=(8/3,4,0)$ a second point on it.\".",
+   "exact": "\"The witness is the real-analytic vacuum development, in Gaussian normal coordinates (Cauchy--Kowalevski)\"; \"the exact 4-jet of the vacuum development of three-center Brill--Lindquist (BL) data\"",
+   "calculations": [
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/WITNESS-bl-p.md"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/WITNESS-bl-pprime.md"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/records/ti1_witness_bl.json"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/records/ti1_witness_bl2.json"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/reproduce-bl-p.sh"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/reproduce-bl-pprime.sh"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/engine/ti1"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "revision-checks/class-d"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "revision-checks/corollary-2"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "letter",
+     "line": 161,
+     "place": {
+      "section": "Generic obstructions to scalar completion",
+      "appendix": false
+     },
+     "quote_tex": "The values of $\\Omega_1$ and $\\Omega_2$ at $p$ and $p'$ are exact nonzero elements of $\\mathbb Q(i)$, and for $b$ the value of $\\Omega_3$ is nonzero at every root of the cubic $P(u)=0$ of Eq.~(\\ref{eq:cubic}), irreducible over $\\mathbb Q(i)$, that is on every branch.",
+     "results": [
+      "letter-proposition-1"
+     ],
+     "in_plain_words": "The first two obstruction forms are exact nonzero elements of Q(i) at p and p', and for b the third is nonzero at every root of the cubic."
+    },
+    {
+     "paper": "letter",
+     "line": 183,
+     "place": {
+      "section": "Exact vacuum witnesses and curvature branches",
+      "appendix": false
+     },
+     "quote_tex": "At both points $\\Omega_1$ and $\\Omega_2$ are nonzero, exactly in $\\mathbb Q(i)$: near $p$ and $p'$ this excludes every integrating factor and every representation (\\ref{eq:tsp}); it supplies the nonzero values the argument of Sec.~\\ref{sec:why} needs.",
+     "results": [
+      "letter-theorem-1",
+      "letter-proposition-1",
+      "letter-corollary-1"
+     ],
+     "in_plain_words": "Near p and p' the nonzero forms exclude every integrating factor and every representation of the paper's three-scalar form."
+    },
+    {
+     "paper": "letter",
+     "line": 184,
+     "place": {
+      "section": "Exact vacuum witnesses and curvature branches",
+      "appendix": false
+     },
+     "quote_tex": "At $p$, $(d\\tilde S\\wedge d\\tilde S)_{0123}=-\\,(176591381632145098\\allowbreak 14125/\\allowbreak 724651599938492374\\allowbreak 16324)\\,i$ in the Gaussian normal coordinates $(t,x,y,z)$; the values of the other forms at $p$ and $p'$ are in \\cite[Sec.~15]{SM}.",
+     "results": [
+      "letter-proposition-1"
+     ],
+     "in_plain_words": "The value of one component of the wedge of dS-tilde with itself at p is given as an exact imaginary rational."
+    },
+    {
+     "paper": "letter",
+     "line": 199,
+     "place": {
+      "section": "Exact vacuum witnesses and curvature branches",
+      "appendix": false
+     },
+     "quote_tex": "By the Bianchi equations of Ref.~\\cite[Eq.~(5)]{Edgar86}, its three connection one-forms are linearly independent at a regular point exactly where $b\\wedge dI\\wedge dJ\\ne0$, equivalently $S_N\\wedge dI\\wedge dJ\\ne0$; this form is nonzero at the BL points \\cite[Sec.~10]{SM}, so the generic germ lies in class D of that classification.",
+     "results": [],
+     "in_plain_words": "The form b wedge dI wedge dJ is nonzero at the BL points, so the generic germ lies in class D of the cited classification."
+    },
+    {
+     "paper": "letter",
+     "line": 308,
+     "place": {
+      "section": "Conclusion and outlook",
+      "appendix": false
+     },
+     "quote_tex": "$\\Omega_3=F\\wedge F+(db)^+\\wedge(db)^+$ with $F=(db)^-$, and both terms are nonzero at the two Brill--Lindquist points \\cite[Sec.~4]{SM}.",
+     "results": [],
+     "in_plain_words": "Both terms of the third obstruction form are nonzero at the two Brill-Lindquist points."
+    },
+    {
+     "paper": "letter",
+     "line": 292,
+     "place": {
+      "section": "Classes with a scalar description",
+      "appendix": false
+     },
+     "quote_tex": "Any such rule places $S_N$ in the span of $dI$, $dJ$, $d\\bar I$, $d\\bar J$ \\cite[Sec.~5]{SM}; at the origin this span has rank two and does not contain $S_N$; a rule exists where the four are independent.",
+     "results": [
+      "letter-corollary-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "name": "Bianchi VI_h vacuum",
+   "papers": [
+    "letter"
+   ],
+   "what_it_is": "The type-I Bianchi VI_h vacuum specified as \"The Bianchi VI$_h$ vacuum, Eq.~(13.57) of Ref.~\\cite{Stephani}, first given in Ref.~\\cite{EllisMacCallum}, with the parameters $n=-1/4$, $m=7/4$ and $D=1$, is type I.\".",
+   "exact": "\"Our witnesses are two closed-form vacua, Zipoy--Voorhees (ZV) and a Bianchi VI$_h$ vacuum,\"",
+   "calculations": [
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/WITNESS-vih-a.md"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/records/ti6_k2_vih_a_r2.json"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/reproduce-vih-a.sh"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "witnesses/engine/ti6"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "letter",
+     "line": 239,
+     "place": {
+      "section": "Obstruction from Killing symmetry",
+      "appendix": false
+     },
+     "quote_tex": "Hence $S_N$ is not of the form (\\ref{eq:sum}) at this point, for any finitely many natural scalars and any coefficients, and no such expression holds on a class of vacua containing this one.",
+     "results": [
+      "letter-proposition-2"
+     ],
+     "in_plain_words": "S_N is not of the natural-scalar sum form at the point, for finitely many natural scalars and any coefficients, and no such expression holds on a class of vacua containing it."
+    },
+    {
+     "paper": "letter",
+     "line": 242,
+     "place": {
+      "section": "Obstruction from Killing symmetry",
+      "appendix": false
+     },
+     "quote_tex": "The symmetry obstruction and differential non-integrability are therefore independent mechanisms.",
+     "results": [],
+     "in_plain_words": "The symmetry obstruction and differential non-integrability are independent mechanisms."
+    },
+    {
+     "paper": "letter",
+     "line": 284,
+     "place": {
+      "section": "Classes with a scalar description",
+      "appendix": false
+     },
+     "quote_tex": "That vacuum is real-analytic, has an abelian two-parameter isometry group acting orthogonally transitively with spacelike orbits, and $dI\\wedge dJ=0$, yet $S_N$ lies outside the span of $dI$ and $dJ$, because $S_N(X_3)\\ne0$ while $dI(X_3)=dJ(X_3)=0$ for its Killing field $X_3$.",
+     "results": [
+      "letter-proposition-2"
+     ],
+     "in_plain_words": "The vacuum has an orthogonally transitive abelian two-parameter group and dI wedge dJ=0, yet S_N lies outside the span of dI and dJ."
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "name": "diagonal vacuum Bianchi IX",
+   "papers": [
+    "letter",
+    "uts"
+   ],
+   "what_it_is": "Homogeneous diagonal Bianchi IX vacuum: specific initial data in the Tidal Sky paper and a germ in the scalar-potential paper, specified as \"Use $(n_1,n_2,n_3,h_1,h_2,h_3)$ with $n_i=a_i/(a_ja_k)$ and $h_i=\\dot a_i/a_i$ for the diagonal scale factors $a_i$, base point $x_0=(1,2,3,1,-2,0)$ and $v=(-1455,720,579,-364,2611,1149)$\"; \"on a diagonal vacuum Bianchi IX germ they vanish identically\".",
+   "exact": "\"The implicit function theorem gives actual nearby vacuum data with matching registered extremes and first rates everywhere on their slices\"; \"Exact vacuum counterexample\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/bianchi-ix"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "revision-checks/zipoy-voorhees-and-bianchi-ix/part_c.py"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "revision-checks/zipoy-voorhees-and-bianchi-ix/PART-C.json"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "revision-checks/zipoy-voorhees-and-bianchi-ix"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1130,
+     "place": {
+      "section": "What does an extreme curvature perturbation see?",
+      "appendix": false,
+      "subsection": "Beyond the linear perturbative limit"
+     },
+     "quote_tex": "provides an exact counterexample already within diagonal vacuum Bianchi~IX: nearby homogeneous vacuum data can have identical registered extreme fields and first normal rates across their initial slices, yet different accelerations.",
+     "results": [],
+     "in_plain_words": "Nearby homogeneous vacuum data can have identical registered extreme fields and first normal rates across their initial slices, yet different accelerations."
+    },
+    {
+     "paper": "uts",
+     "line": 2873,
+     "place": {
+      "section": "Wave-source recovery and limitations of extreme-only evolution",
+      "appendix": true,
+      "subsection": "Limitations of extreme-only development"
+     },
+     "quote_tex": "Conversely $\\det D(Y,\\Real I)=15495/4$ there, so one additional real reading closes the homogeneous local system (Supplemental Material \\cite{supp}).",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2878,
+     "place": {
+      "section": "Wave-source recovery and limitations of extreme-only evolution",
+      "appendix": true,
+      "subsection": "Limitations of extreme-only development"
+     },
+     "quote_tex": "The matched-slice comparison establishes that the registered extremes and their first normal rates need not determine their subsequent accelerations, even when those data are supplied over a complete homogeneous vacuum initial slice.",
+     "results": [
+      "uts-proposition-27"
+     ],
+     "in_plain_words": "The registered extremes and their first normal rates need not determine their subsequent accelerations, even on a complete homogeneous vacuum initial slice."
+    },
+    {
+     "paper": "letter",
+     "line": 305,
+     "place": {
+      "section": "Conclusion and outlook",
+      "appendix": false
+     },
+     "quote_tex": "The class of Proposition~\\ref{prop:boundary} is not the whole locus on which the obstruction forms vanish: on a diagonal vacuum Bianchi IX germ they vanish identically, while its Killing algebra $\\mathfrak{su}(2)$ has no abelian two-dimensional subalgebra \\cite[Sec.~6]{SM}.",
+     "results": [
+      "letter-proposition-2"
+     ],
+     "in_plain_words": "The obstruction forms vanish identically on the germ although its Killing algebra su(2) has no abelian two-dimensional subalgebra."
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "name": "Kasner vacuum with exponents (−2, 3, 6)/7",
+   "papers": [
+    "letter",
+    "uts"
+   ],
+   "what_it_is": "The type-I Kasner vacuum used in both papers, specified as \"Use exponents \\((-2,3,6)/7\\), proper time \\(t\\), unit spatial axes \\(e_{\\hat i}\\) and comoving observer\"; \"for instance with exponents $(-2/7,3/7,6/7)$\".",
+   "exact": "\"Exact solutions\"; \"the 4-jet of a Kasner vacuum at $t=1$\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/kasner-mass-reading"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "records/kx1_kasner.json"
+    },
+    {
+     "where": "letter-deposit",
+     "path": "records/fs1_kasner_t1.json"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2225,
+     "place": {
+      "section": "Curvature-selected symmetry, strain and the mass--twist relation",
+      "appendix": true,
+      "subsection": "The type-I divergence, strain and the extended mass--twist relation"
+     },
+     "quote_tex": "The real one-form $Z^\\flat$ is a function of $t$ times $\\dd x^1$, so its twist vanishes. Yet $\\Kerr=-34t^{-2/3}/(81k)$ varies, as allowed by \\eqref{eq:generic-mass-balance} (Supplemental Material \\cite{supp}).",
+     "results": [],
+     "in_plain_words": "The twist of the real one-form vanishes, yet the mass reading varies."
+    },
+    {
+     "paper": "uts",
+     "line": 2504,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "Kasner also gives a direct check on the reconstruction itself.",
+     "results": [
+      "uts-proposition-21"
+     ],
+     "in_plain_words": "It gives a direct check on the reconstruction."
+    },
+    {
+     "paper": "uts",
+     "line": 2512,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "The discriminant vanishes in the last two examples. Counting rays separates them. There is one double ray in II, two in D.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2514,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "The two transverse Kasner rulers stretch at different rates. Their half-difference gives \\(b(U)=-5/(14t)\\). In a principal Kerr frame both repeated congruences have zero shear and transverse acceleration.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2516,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "Both amplitudes scale as \\(t^{-2}\\), with \\(\\zeta=-5\\). Inserting their logarithmic slopes and the measured \\(b(U)\\) in the two Bianchi equations gives \\(A(U)=-1/(14t)\\), \\(C(U)=3/(7t)\\). Sec.~\\ref{sec:freedom} reconstructs the other slots by the same equations.",
+     "results": [],
+     "in_plain_words": "The two Bianchi equations give A(U)=-1/(14t) and C(U)=3/(7t) from the measured data."
+    },
+    {
+     "paper": "uts",
+     "line": 2535,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Checks for the differential atlas"
+     },
+     "quote_tex": "In the Kasner frame of Table~\\ref{tab:witness-guide}, \\(b=-5\\,\\dd t/(14t)\\) gives \\(b\\cdot b=25/(196t^2)\\). On the real sheet \\(w=-(49/3)^{1/3}t^{2/3}\\), the scalar \\(2/w-(\\partial_t w)^2\\) is a negative multiple of \\(t^{-2/3}\\).",
+     "results": [
+      "uts-proposition-21"
+     ],
+     "in_plain_words": "In this frame b.b=25/(196 t^2), and on the real sheet the stated scalar is a negative multiple of t^(-2/3)."
+    },
+    {
+     "paper": "letter",
+     "line": 358,
+     "place": {
+      "section": "Proof of Theorem~\\ref{thm:main}",
+      "appendix": true
+     },
+     "quote_tex": "In the Krull topology the statement fails: each obstruction depends on the 4-jet only, so its nonvanishing set is open and closed. The analytic vacuum germs sharing the 4-jet of a Kasner vacuum at $t=1$, for instance with exponents $(-2/7,3/7,6/7)$, form a nonempty open set on which all obstructions vanish.",
+     "results": [
+      "letter-theorem-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "name": "type-D Kasner metric and its Kasner neighbours",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The neighbouring Kasner metrics about the type-D member, cited from the literature as \"Near the type-D Kasner metric the principal null directions of neighbouring Kasner metrics behave in this way: they admit no Taylor expansion in the perturbation parameter and split at order one half \\cite{cbbp04}\".",
+   "exact": "",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 939,
+     "place": {
+      "section": "What does an extreme curvature perturbation see?",
+      "appendix": false
+     },
+     "quote_tex": "Near the type-D Kasner metric the principal null directions of neighbouring Kasner metrics behave in this way: they admit no Taylor expansion in the perturbation parameter and split at order one half \\cite{cbbp04}.",
+     "results": [
+      "uts-proposition-14"
+     ],
+     "in_plain_words": "The principal null directions of neighbouring Kasner metrics admit no Taylor expansion in the perturbation parameter and split at order one half."
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "name": "Kerr, positive mass",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The Kerr solution on the positive-mass branch (including its parameter variations), specified as \"In the Kerr solution \\cite{kerr1963}, the real and imaginary parts of $w$ separate radial and angular variation. On the positive-mass branch, with $a$ the angular momentum per unit mass\".",
+   "exact": "\"For exact Kerr the field $\\dd\\Kerr$ is zero.\"; \"Exact solutions\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/first-variation-witness"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/robinson-trautman-control"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/matched-kerr-gradients"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1147,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "The cancellation on Kerr"
+     },
+     "quote_tex": "In the Kerr solution \\cite{kerr1963}, the real and imaginary parts of $w$ separate radial and angular variation. On the positive-mass branch, with $a$ the angular momentum per unit mass, the Boyer--Lindquist expression is […]",
+     "results": [],
+     "in_plain_words": "The real and imaginary parts of w separate radial and angular variation."
+    },
+    {
+     "paper": "uts",
+     "line": 1174,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "The cancellation on Kerr"
+     },
+     "quote_tex": "Rotation leaves the Kerr reading constant, whereas other changes of the geometry can introduce spatial variation without changing the Petrov type or removing the aligned Killing spinor.",
+     "results": [
+      "uts-theorem-20",
+      "uts-proposition-21",
+      "uts-proposition-19"
+     ],
+     "in_plain_words": "Rotation leaves the Kerr reading constant, while other changes of geometry can introduce spatial variation."
+    },
+    {
+     "paper": "uts",
+     "line": 1325,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The C-metric passes the ray test alone, the throat and the plane-exchanged vacuum pass the mass test alone, and Kerr passes both; equal entries do not imply local isometry.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1828,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The mass scalar on Kerr and on neighbouring type-D families"
+     },
+     "quote_tex": "On this sheet $Z$ is, up to sign, $M^{-1/3}$ times the stationary Killing field. For $a=0$ the same cancellation follows from $w=r/M^{1/3}$ and $g^{rr}=-(1-2M/r)$.",
+     "results": [],
+     "in_plain_words": "On this sheet Z is, up to sign, M^(-1/3) times the stationary Killing field."
+    },
+    {
+     "paper": "uts",
+     "line": 1849,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "Comparison with curvature and spinor mass invariants"
+     },
+     "quote_tex": "Variations of mass within Kerr change the constant value of $\\Kerr$, while variations of spin leave that value fixed; both give zero variation of $\\dd\\Kerr$.",
+     "results": [],
+     "in_plain_words": "Mass variations change the constant reading and spin variations leave it fixed; both give zero variation of its differential."
+    },
+    {
+     "paper": "uts",
+     "line": 1860,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "Comparison with curvature and spinor mass invariants"
+     },
+     "quote_tex": "On real-generator Kerr, both give precisely the same constant after normalization.",
+     "results": [],
+     "in_plain_words": "On real-generator Kerr both constants agree after normalization."
+    },
+    {
+     "paper": "uts",
+     "line": 1877,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "NUT charge and acceleration"
+     },
+     "quote_tex": "This provides a check at the equator, where $\\Imag w$ vanishes and its differential carries the entire spin reading.",
+     "results": [],
+     "in_plain_words": "At the equator Im w vanishes and its differential carries the entire spin reading."
+    },
+    {
+     "paper": "uts",
+     "line": 1985,
+     "place": {
+      "section": "Regional optical reconstruction at finite opening",
+      "appendix": true,
+      "subsection": "Recovering the bracket without dividing by a closing angle"
+     },
+     "quote_tex": "The Kerr-parameter family $a^2\\mapsto 9/25+\\tau/8$ gives zero on the same computation.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2512,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "The discriminant vanishes in the last two examples. Counting rays separates them. There is one double ray in II, two in D.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2514,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "The two transverse Kasner rulers stretch at different rates. Their half-difference gives \\(b(U)=-5/(14t)\\). In a principal Kerr frame both repeated congruences have zero shear and transverse acceleration.",
+     "results": [],
+     "in_plain_words": "In a principal frame both repeated congruences have zero shear and transverse acceleration."
+    },
+    {
+     "paper": "uts",
+     "line": 2522,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "On II one optical row survives while the determinant vanishes. The repeated ray protects one linear extreme equation. On D both rows vanish and both extremes decouple (Sec.~\\ref{sec:waves}).",
+     "results": [],
+     "in_plain_words": "On type D both optical rows vanish and both extremes decouple, unlike strict type II."
+    },
+    {
+     "paper": "uts",
+     "line": 2524,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "Both admit an aligned Killing spinor. The Kerr reading is constant on a patch. Acceleration produces a spatially varying dipole (App.~\\ref{app:chiral}).",
+     "results": [],
+     "in_plain_words": "It admits an aligned Killing spinor and its reading is constant on a patch."
+    },
+    {
+     "paper": "uts",
+     "line": 2526,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "On the matched sheet both give \\(\\mathcal K=M^{-2/3}\\). A repeated ray with nonzero radial motion gives a positive sign in Kerr. Both throat rays annihilate \\(w\\).",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 1235,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "A regional mass and a directional test"
+     },
+     "quote_tex": "The comparison can be made more restrictive still. At two matched Kerr and plane-exchanged events, the values of $\\Real w,\\Imag w$ and all three inner products of their gradients can agree (Appendix~\\ref{app:carter-coefficients}).\n\nWhat differs is the relationship of those gradients to the principal geometry. The repeated direction distinguishes which gradient lies in the Lorentzian principal plane.",
+     "results": [
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "At two matched Kerr and plane-exchanged events Re w, Im w and all three inner products of their gradients can agree."
+    },
+    {
+     "paper": "uts",
+     "line": 1781,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The two-coordinate family and its principal planes"
+     },
+     "quote_tex": "At $w=4+i/4$ the two curvature coordinates and all three scalar products of their gradients agree with those at a matched Kerr event: with $M=1$, $a^2=1/4$, $r=4$ and $\\cos\\theta=-1/2$ on Kerr, both geometries have $w=4+i/4$, squared gradients $-132/257$ of $\\Real w$ and $-3/257$ of $\\Imag w$, and zero mixed product.",
+     "results": [
+      "uts-theorem-20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "name": "Kerr, negative mass",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "Kerr with M<0 on the real cube-root sheet, specified as \"For $M<0$, the real cube root gives the same computation\".",
+   "exact": "",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1162,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "The cancellation on Kerr"
+     },
+     "quote_tex": "For $M<0$, the real cube root gives the same computation with $M^{2/3}=|M|^{2/3}$, so $\\Kerr=|M|^{-2/3}$.",
+     "results": [],
+     "in_plain_words": "The real cube root gives the same computation, so the reading is |M|^(-2/3)."
+    },
+    {
+     "paper": "uts",
+     "line": 1267,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "A regional mass and a directional test"
+     },
+     "quote_tex": "Negative-mass Kerr therefore passes both tests on this sheet. The read-out gives the magnitude of the mass parameter, not its sign.",
+     "results": [
+      "uts-theorem-20",
+      "uts-proposition-19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "name": "NUT deformation of rotating Kerr (Kerr-NUT chart)",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The first-order NUT deformation within vacuum type D, specified in the two-coordinate chart as \"In the two-coordinate chart with $P(p)=k+2n_{\\!N}p-\\varepsilon p^2$, $Q(r)=k-2m_0r+\\varepsilon r^2$ and $\\Psi_2=-(m_0+in_{\\!N})/(r+ip)^3$, on the Kerr-connected branch\".",
+   "exact": "",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1187,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "The cancellation on Kerr"
+     },
+     "quote_tex": "For rotating Kerr this deformation produces a spatially varying first-order reading on a generic patch. It is the real part of the NUT variation given by Aksteiner and B\\\"ackdahl \\cite[Eqs.~(24b), (29) of the preprint]{ab}.",
+     "results": [],
+     "in_plain_words": "For rotating Kerr the deformation produces a spatially varying first-order reading on a generic patch."
+    },
+    {
+     "paper": "uts",
+     "line": 1854,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "Comparison with curvature and spinor mass invariants"
+     },
+     "quote_tex": "Its variation across the region gives a differential signal while algebraic speciality persists.",
+     "results": [],
+     "in_plain_words": "The variation of the NUT response across the region gives a differential signal while algebraic speciality persists."
+    },
+    {
+     "paper": "uts",
+     "line": 1868,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "NUT charge and acceleration"
+     },
+     "quote_tex": "This yields the NUT response in Appendix~\\ref{sec:antecedents}. It is an algebraic consequence of the published parameter readings in the matched normalization.",
+     "results": [],
+     "in_plain_words": "The NUT response is an algebraic consequence of the published parameter readings in the matched normalization."
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "name": "vacuum family through Kerr (a = 3/5, M = 13/20)",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The family obtained from jet data at one event, specified as \"A real-analytic vacuum family through open Kerr with $a=3/5$, $M=13/20$, for which this first-order combination is nonzero, exists\".",
+   "exact": "\"It is obtained by a Cauchy--Kowalevski realization of its jet data at one event \\cite{folland}, is given there only by those jet data and has no closed form.\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/first-variation-witness"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1972,
+     "place": {
+      "section": "Regional optical reconstruction at finite opening",
+      "appendix": true,
+      "subsection": "Recovering the bracket without dividing by a closing angle"
+     },
+     "quote_tex": "Omitting the shear terms changes the first-order magnitude reading exactly when the signed combination on the right is nonzero.",
+     "results": [],
+     "in_plain_words": "Omitting the shear terms changes the first-order magnitude reading exactly when the stated signed combination is nonzero."
+    },
+    {
+     "paper": "uts",
+     "line": 1972,
+     "place": {
+      "section": "Regional optical reconstruction at finite opening",
+      "appendix": true,
+      "subsection": "Recovering the bracket without dividing by a closing angle"
+     },
+     "quote_tex": "A real-analytic vacuum family through open Kerr with $a=3/5$, $M=13/20$, for which this first-order combination is nonzero, exists. It is obtained by a Cauchy--Kowalevski realization of its jet data at one event \\cite{folland}, is given there only by those jet data and has no closed form.",
+     "results": [],
+     "in_plain_words": "A real-analytic vacuum family with a nonzero first-order combination exists."
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "name": "Schwarzschild",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "Ordinary Schwarzschild, named in the paper as \"This includes ordinary Schwarzschild.\".",
+   "exact": "",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1666,
+     "place": {
+      "section": "Screen reconstruction and its geometric domains",
+      "appendix": true,
+      "subsection": "The real-screen calculation and the absolute curvature scale"
+     },
+     "quote_tex": "On an open $\\tau=\\pi=0$ stratum with $\\mu\\ne0$, the undivided equation gives $\\Psi_2=-\\rho(\\mu+\\bar\\mu)-\\Delta(\\rho\\mu)/\\mu$. This includes ordinary Schwarzschild. An isolated zero of $B$ supplies no such neighbourhood identity.",
+     "results": [
+      "uts-proposition-23"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1668,
+     "place": {
+      "section": "Screen reconstruction and its geometric domains",
+      "appendix": true,
+      "subsection": "The real-screen calculation and the absolute curvature scale"
+     },
+     "quote_tex": "On an open $\\tau=\\pi=0$ stratum with $\\mu\\ne0$ the undivided equation gives $\\Psi_2=-\\rho(\\mu+\\bar\\mu)-\\Delta(\\rho\\mu)/\\mu$; this includes ordinary Schwarzschild.",
+     "results": [
+      "uts-proposition-23"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1781,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The two-coordinate family and its principal planes"
+     },
+     "quote_tex": "In the extreme Kerr throat $w=M^{2/3}(1-i\\cos\\theta)$ gives zero on both repeated rays. A test requiring two independent gradients would also exclude Schwarzschild.",
+     "results": [
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "A test requiring two independent gradients would also exclude Schwarzschild."
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "name": "extreme Kerr throat",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The near-horizon throat of extreme Kerr, introduced as \"The extreme Kerr throat is the near-horizon limit of the extreme Kerr solution, a nonsingular vacuum solution with symmetry group $SL(2,\\mathbb R)\\times U(1)$ \\cite{bh}. With $a=M$, $r=M+\\lambda\\rho$, $t=T/\\lambda$, $\\phi=\\Phi+T/(2M\\lambda)$ and $\\lambda\\to0$ the limit is\"; \"\\[\n \\dd s^2=(1+\\cos^2\\theta)\\Big[\\frac{\\rho^2\\dd T^2}{4M^2}-\\frac{M^2\\dd\\rho^2}{\\rho^2}-M^2\\dd\\theta^2\\Big]\n   -\\frac{4M^2\\sin^2\\theta}{1+\\cos^2\\theta}\\Big(\\dd\\Phi+\\frac{\\rho\\,\\dd T}{2M^2}\\Big)^2 .\n\\]\".",
+   "exact": "\"It is Ricci-flat and of type~D with $\\Psi_2=-1/(M^2(1\\mp i\\cos\\theta)^3)$ in its principal tetrad\"",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1231,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "A regional mass and a directional test"
+     },
+     "quote_tex": "The extreme Kerr throat has the same $\\Kerr$ as its parent on the matched sheet. In the throat, $w$ depends only on latitude, so both repeated rays annihilate it.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1332,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The extreme Kerr throat and the plane-exchanged vacuum demonstrate that positive regional constancy alone does not select Kerr.",
+     "results": [
+      "uts-proposition-21",
+      "uts-theorem-20"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1325,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The C-metric passes the ray test alone, the throat and the plane-exchanged vacuum pass the mass test alone, and Kerr passes both; equal entries do not imply local isometry.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1781,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The two-coordinate family and its principal planes"
+     },
+     "quote_tex": "In the extreme Kerr throat $w=M^{2/3}(1-i\\cos\\theta)$ gives zero on both repeated rays. A test requiring two independent gradients would also exclude Schwarzschild.",
+     "results": [
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "w=M^(2/3)(1-i cos theta) gives zero on both repeated rays."
+    },
+    {
+     "paper": "uts",
+     "line": 2526,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "On the matched sheet both give \\(\\mathcal K=M^{-2/3}\\). A repeated ray with nonzero radial motion gives a positive sign in Kerr. Both throat rays annihilate \\(w\\).",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2545,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Checks for the differential atlas"
+     },
+     "quote_tex": "On the matched sheet $w=M^{2/3}(1\\mp i\\cos\\theta)$ one has $2/w-g^{-1}(\\dd w,\\dd w)=M^{-2/3}\\big(1\\pm2i\\cos\\theta/(1+\\cos^2\\theta)\\big)$, so $\\Kerr=M^{-2/3}$ for either orientation; $w$ depends on $\\theta$ alone and both repeated rays annihilate it.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "name": "plane-exchanged type-D vacuum",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The non-accelerating Plebanski-Demianski member with K=1, specified as \"For the plane-exchanged example let $m_0=0$, $n_0=1$, $c=i$, $\\varepsilon=-1$, and $k_0=1/4$. It is a member of the non-accelerating vacuum Pleba\\'nski--Demia\\'nski family\".",
+   "exact": "\"It is a member of the non-accelerating vacuum Pleba\\'nski--Demia\\'nski family\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/matched-kerr-gradients"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1233,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "A regional mass and a directional test"
+     },
+     "quote_tex": "A second vacuum example has $\\Kerr=1$ and $w=-p+ir$, with $p$ angular and $r$ radial. A repeated ray with radial motion changes only $\\Imag w$ there. On Kerr, the corresponding ray changes only $\\Real w$.",
+     "results": [
+      "uts-proposition-21"
+     ],
+     "in_plain_words": "A repeated ray with radial motion changes only Im w, whereas on Kerr the corresponding ray changes only Re w."
+    },
+    {
+     "paper": "uts",
+     "line": 1332,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The extreme Kerr throat and the plane-exchanged vacuum demonstrate that positive regional constancy alone does not select Kerr.",
+     "results": [
+      "uts-proposition-21",
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "Positive regional constancy alone does not select Kerr."
+    },
+    {
+     "paper": "uts",
+     "line": 1779,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The two-coordinate family and its principal planes"
+     },
+     "quote_tex": "Both signs of real $c^2$ are still possible, as the competitor explicitly shows.",
+     "results": [
+      "uts-proposition-21",
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "Both signs of real c^2 remain possible, as this competitor shows."
+    },
+    {
+     "paper": "uts",
+     "line": 1235,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "A regional mass and a directional test"
+     },
+     "quote_tex": "The comparison can be made more restrictive still. At two matched Kerr and plane-exchanged events, the values of $\\Real w,\\Imag w$ and all three inner products of their gradients can agree (Appendix~\\ref{app:carter-coefficients}).\n\nWhat differs is the relationship of those gradients to the principal geometry. The repeated direction distinguishes which gradient lies in the Lorentzian principal plane.",
+     "results": [
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "At two matched Kerr and plane-exchanged events Re w, Im w and all three inner products of their gradients can agree."
+    },
+    {
+     "paper": "uts",
+     "line": 1325,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The C-metric passes the ray test alone, the throat and the plane-exchanged vacuum pass the mass test alone, and Kerr passes both; equal entries do not imply local isometry.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1781,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The two-coordinate family and its principal planes"
+     },
+     "quote_tex": "At $w=4+i/4$ the two curvature coordinates and all three scalar products of their gradients agree with those at a matched Kerr event: with $M=1$, $a^2=1/4$, $r=4$ and $\\cos\\theta=-1/2$ on Kerr, both geometries have $w=4+i/4$, squared gradients $-132/257$ of $\\Real w$ and $-3/257$ of $\\Imag w$, and zero mixed product.",
+     "results": [
+      "uts-theorem-20"
+     ],
+     "in_plain_words": "At w=4+i/4 it agrees with a matched Kerr event in the two curvature coordinates and the three gradient products."
+    },
+    {
+     "paper": "uts",
+     "line": 2545,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Checks for the differential atlas"
+     },
+     "quote_tex": "The plane-exchanged vacuum has \\(\\mathcal K=1\\) throughout. There \\(w=-p+ir\\) and \\(k(p)=0\\), giving \\(-[k(r)]^2<0\\) on the chosen ray. On matched Kerr the square is positive. Rescaling the real ray preserves its sign.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "name": "static vacuum C-metric (accelerating)",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The static accelerating vacuum, introduced as \"static vacuum C-metric in signature \\(+---\\) \\cite[Eqs.~(5)--(8)]{cmetric}. Set \\(A=A_{\\rm acc}\\) in this calculation, \\(\\Omega=1+Arx\\), \\(f=(1-2M/r)(1-A^2r^2)\\) and \\(G=(1-x^2)(1+2MAx)\\)\"; \"The nonzero diagonal components of \\(\\Omega^2g\\) in the order \\(t,r,x,\\phi\\) are \\(f,-1/f,-r^2/G,-r^2G\\)\".",
+   "exact": "\"Exact solutions\"",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1180,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "The cancellation on Kerr"
+     },
+     "quote_tex": "Acceleration is therefore visible in the spatial variation of the reading, even though the algebraic and hidden-symmetry conditions of vacuum type~D persist.",
+     "results": [],
+     "in_plain_words": "Acceleration is visible in the spatial variation of the reading although the algebraic and hidden-symmetry conditions of type D persist."
+    },
+    {
+     "paper": "uts",
+     "line": 1325,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The C-metric passes the ray test alone, the throat and the plane-exchanged vacuum pass the mass test alone, and Kerr passes both; equal entries do not imply local isometry.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1332,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The C-metric demonstrates that the curvature mass reading need not be constant even when the aligned Killing spinor exists.",
+     "results": [
+      "uts-proposition-21"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1469,
+     "place": {
+      "section": "Connection freedom and the optical rate",
+      "appendix": true,
+      "subsection": "Exterior differentiation and the free half-curl"
+     },
+     "quote_tex": "On exact D, \\(\\dd A=0\\) identically, even in the accelerating vacuum example of Appendix~\\ref{app:chiral}, where \\(\\Kerr\\) varies.",
+     "results": [],
+     "in_plain_words": "The accelerating vacuum example of the appendix has dA=0 identically while K varies."
+    },
+    {
+     "paper": "uts",
+     "line": 2144,
+     "place": {
+      "section": "Curvature-selected symmetry, strain and the mass--twist relation",
+      "appendix": true,
+      "subsection": "Accelerating-vacuum control"
+     },
+     "quote_tex": "Acceleration is visible at first order away from the angular node and \\(r=3M\\). At the equator the linear change of the value disappears while its transverse derivative can persist.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2146,
+     "place": {
+      "section": "Curvature-selected symmetry, strain and the mass--twist relation",
+      "appendix": true,
+      "subsection": "Accelerating-vacuum control"
+     },
+     "quote_tex": "For an independent check, write \\(x=\\cos\\theta\\) and use the static vacuum C-metric in signature \\(+---\\) \\cite[Eqs.~(5)--(8)]{cmetric}.",
+     "results": [],
+     "in_plain_words": "Its explicit expression is used for an independent check."
+    },
+    {
+     "paper": "uts",
+     "line": 2154,
+     "place": {
+      "section": "Curvature-selected symmetry, strain and the mass--twist relation",
+      "appendix": true,
+      "subsection": "Accelerating-vacuum control"
+     },
+     "quote_tex": "These exact fractions refer to one common spinor. They illustrate a distinction that first appears at second order about the real-generator Schwarzschild branch.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2154,
+     "place": {
+      "section": "Curvature-selected symmetry, strain and the mass--twist relation",
+      "appendix": true,
+      "subsection": "Accelerating-vacuum control"
+     },
+     "quote_tex": "At \\(M=1,\\ A=1/10,\\ r=3\\), \\eqref{eq:backdahl} therefore gives \\(\\partial_r c_1=-1/10\\) while \\(\\partial_r\\Kerr=1/50\\).",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2524,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "Both admit an aligned Killing spinor. The Kerr reading is constant on a patch. Acceleration produces a spatially varying dipole (App.~\\ref{app:chiral}).",
+     "results": [],
+     "in_plain_words": "It admits an aligned Killing spinor and acceleration produces a spatially varying dipole."
+    },
+    {
+     "paper": "uts",
+     "line": 2540,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Checks for the differential atlas"
+     },
+     "quote_tex": "Thus the C-metric gives a positive square while \\(\\mathcal K\\) varies.",
+     "results": [
+      "uts-proposition-21"
+     ],
+     "in_plain_words": "It gives a positive ray square while K varies."
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "name": "charged accelerating Plebanski-Demianski chart",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The charged expanding chart with acceleration, specified as \"On the regular expanding charged Pleba\\'nski--Demia\\'nski chart, with coordinates $(\\tau_{\\rm PD},\\sigma_{\\rm PD},r,y)$, acceleration parameter $\\alpha_{\\rm PD}$ and complex mass parameter $\\mu_{\\rm C}$, set\".",
+   "exact": "",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/trial-reading-twist"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2373,
+     "place": {
+      "section": "An aligned matter comparison",
+      "appendix": true
+     },
+     "quote_tex": "\\textbf{Acceleration.} Charge together with acceleration obstructs this construction.",
+     "results": [],
+     "in_plain_words": "Charge together with acceleration obstructs the construction."
+    },
+    {
+     "paper": "uts",
+     "line": 2393,
+     "place": {
+      "section": "An aligned matter comparison",
+      "appendix": true
+     },
+     "quote_tex": "The generically nonzero two-form rules out a local scalar potential for that imaginary twist alone. In accelerating vacuum it is closed but generally nonzero, as the C-metric test shows.",
+     "results": [],
+     "in_plain_words": "The generically nonzero two-form rules out a local scalar potential for the imaginary twist alone."
+    }
+   ]
+  },
+  {
+   "id": "w16",
+   "name": "nonaccelerating Carter electrovac branch",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The nonaccelerating Carter electrovac patch with cosmological constant, specified as \"On a regular nonaccelerating Carter electrovac patch choose the canonical spinor coordinate \\(s=r+iy\\) and real symmetry generator\".",
+   "exact": "",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/charged-spin-reading"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2335,
+     "place": {
+      "section": "An aligned matter comparison",
+      "appendix": true
+     },
+     "quote_tex": "What generalizes is the relation imposed by the field equations between the norm of the selected symmetry and local curvature. The quantity read by its constant depends on the geometry and its normalization.",
+     "results": [],
+     "in_plain_words": "What generalizes is the field-equation relation between the norm of the selected symmetry and local curvature; what its constant reads depends on geometry and normalization."
+    },
+    {
+     "paper": "uts",
+     "line": 2335,
+     "place": {
+      "section": "An aligned matter comparison",
+      "appendix": true
+     },
+     "quote_tex": "The normalized reading in \\eqref{eq:carter} is \\(M^{-2/3}(1-\\Lambda a^2/3)\\) in the standard metric parametrization. It measures a combination of the mass and spin when \\(\\Lambda a^2\\ne0\\).",
+     "results": []
+    }
+   ]
+  },
+  {
+   "id": "w17",
+   "name": "strict type-II Robinson-Trautman vacuum",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The Robinson-Trautman chart specified as \"For the strict Robinson--Trautman example take $g=2\\,\\dd u\\,\\dd r-(3x+2M/r)\\dd u^2-r^2(\\dd x^2+\\dd y^2)/(2x^3)$ with $r,x,M>0$ and $rx\\ne3M$\".",
+   "exact": "\"Exact vacuum solutions of types I, II and D\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/robinson-trautman-control"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1328,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The strict type-II Robinson--Trautman witness separates the vanishing of the explicit wave potential from the vanishing of the full Killing-spinor obstruction.",
+     "results": [
+      "uts-proposition-21"
+     ],
+     "in_plain_words": "It separates vanishing of the explicit wave potential from vanishing of the full Killing-spinor obstruction."
+    },
+    {
+     "paper": "uts",
+     "line": 2611,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "One-sided protection and the perturbative hierarchy"
+     },
+     "quote_tex": "The remaining coefficients $\\lambda,\\nu$ and $\\Psi_4$ can all be nonzero on an open strict-II Robinson--Trautman chart (see the end of this appendix).",
+     "results": [
+      "uts-proposition-21",
+      "uts-proposition-16"
+     ],
+     "in_plain_words": "The remaining coefficients lambda, nu and Psi_4 can all be nonzero on an open strict-II chart."
+    },
+    {
+     "paper": "uts",
+     "line": 2512,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "The discriminant vanishes in the last two examples. Counting rays separates them. There is one double ray in II, two in D.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2522,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "On II one optical row survives while the determinant vanishes. The repeated ray protects one linear extreme equation. On D both rows vanish and both extremes decouple (Sec.~\\ref{sec:waves}).",
+     "results": [],
+     "in_plain_words": "One optical row survives while the determinant vanishes, and the repeated ray protects one linear extreme equation."
+    },
+    {
+     "paper": "uts",
+     "line": 2533,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Checks for the differential atlas"
+     },
+     "quote_tex": "In the transverse frame of this witness ($l=\\partial_r$ along the repeated ray, $\\Psi_3$ removed by the null rotation about $l$ with parameter $r x^{3/2}/(2M)$), $\\kappa=\\sigma=0$, $\\lambda=3x^2/(2M)$ and $\\nu=3x^{5/2}(2M+rx)/(4M^2)$, so $b=(\\lambda,0,\\nu,0)\\ne0$ at every event with $r,x,M>0$, while $b\\cdot b=2\\lambda(-\\sigma)-2\\nu(-\\kappa)=0$.",
+     "results": [
+      "uts-proposition-21"
+     ],
+     "in_plain_words": "b is nonzero while b.b=0 at every event with r,x,M>0."
+    },
+    {
+     "paper": "uts",
+     "line": 2677,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Explicit higher-order source calculations"
+     },
+     "quote_tex": "The longitudinal repeated-ray expansion, Coulomb curvature and their longitudinal derivatives agree with Schwarzschild, while the opposing optical coefficients carry a strict-II signal.",
+     "results": [],
+     "in_plain_words": "Longitudinal expansion, Coulomb curvature and their longitudinal derivatives agree with Schwarzschild, while the opposing optical coefficients carry a strict-II signal."
+    }
+   ]
+  },
+  {
+   "id": "w18",
+   "name": "Robinson-Trautman quadrupole wave on Schwarzschild, with Kerr mass and spin tangents",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The linearised quadrupole wave and its second-order mixing with stationary mass and spin changes, specified as \"Use outgoing coordinates $(u,r,\\theta,\\varphi)$, $x=\\cos\\theta$, the even Robinson--Trautman quadrupole $Y=P_2(x)$ and the profile $\\varpi(u)=e^{-2u/M}$, where $M>0$ is the mass of the Schwarzschild background. With $\\Delta_\\Omega$ the Laplacian of the unit sphere and a constant amplitude $\\epsilon_{\\rm w}$, the metric family has angular metric\"; \"\\[\n g_{ur}=-1,\\qquad g_{uu}=-e^{2f}(1+\\Delta_\\Omega f)+2r f_u+2M/r,\n \\qquad f=\\epsilon_{\\rm w}\\varpi Y .\n\\]\"; \"On a radiative Schwarzschild quadrupole the mixed mass--wave and spin--wave sources are both nonzero.\".",
+   "exact": "\"The metric supplies an exactly linearized vacuum wave\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/mass-wave-source"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/wave-sources-spin-and-wave"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/robinson-trautman-wave"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/mass-wave-row"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1124,
+     "place": {
+      "section": "What does an extreme curvature perturbation see?",
+      "appendix": false,
+      "subsection": "Beyond the linear perturbative limit"
+     },
+     "quote_tex": "Adding a mass or spin tangent to a radiative first-order perturbation preserves its first-order extreme fields and optical coefficients, while changing the second-order propagation source. A change of spin can do so even at fixed mass reading \\(\\Kerr\\).",
+     "results": [],
+     "in_plain_words": "Adding a mass or spin tangent to a radiative first-order perturbation preserves its first-order extreme fields and optical coefficients but changes the second-order source."
+    },
+    {
+     "paper": "uts",
+     "line": 2624,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "One-sided protection and the perturbative hierarchy"
+     },
+     "quote_tex": "Thus even identical first-order extremes and optical defects can give different second-order propagation sources.",
+     "results": [],
+     "in_plain_words": "Identical first-order extremes and optical defects can give different second-order propagation sources."
+    },
+    {
+     "paper": "uts",
+     "line": 2624,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "One-sided protection and the perturbative hierarchy"
+     },
+     "quote_tex": "On a radiative Schwarzschild quadrupole the mixed mass--wave and spin--wave sources are both nonzero. Even at fixed mass the wave responds to the change of spin […]",
+     "results": [],
+     "in_plain_words": "On the radiative quadrupole the mixed mass-wave and spin-wave sources are both nonzero."
+    },
+    {
+     "paper": "uts",
+     "line": 2684,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Explicit higher-order source calculations"
+     },
+     "quote_tex": "The metric supplies an exactly linearized vacuum wave; for quadratic extraction we specify each affine lift separately: for a first-order vacuum perturbation $h_1$ in fixed coordinates the affine test metric is the background metric plus $\\epsilon_{\\rm w}h_1$, with no second-order metric coefficient.",
+     "results": [],
+     "in_plain_words": "The metric supplies an exactly linearized vacuum wave, with affine lifts specified for quadratic extraction."
+    },
+    {
+     "paper": "uts",
+     "line": 2684,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Explicit higher-order source calculations"
+     },
+     "quote_tex": "The table displays them at $M=1$, $r=4$, $x=1/2$, $u=0$ in fixed units so the sign and field conversion can be inspected. Mixed parameter coefficients are per unit variation. They have no factor of two. The wave-square row is an ordinary quadratic Taylor coefficient.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2697,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Explicit higher-order source calculations"
+     },
+     "quote_tex": "The unchanged mass reading coexists with a nonzero mixed curvature source.",
+     "results": [],
+     "in_plain_words": "The unchanged mass reading coexists with a nonzero mixed curvature source."
+    }
+   ]
+  },
+  {
+   "id": "w19",
+   "name": "accelerating type-D vacua at radii 1 and 2",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The two t=0 accelerating vacua (marked events R=1,2), specified as \"At $t=0$ the radii $R=1,2$ label different accelerating type-D vacua.\"; \"\\[\n g=\\Omega^{-2}\\Big[\\frac{Q}{\\Sigma}(\\dd\\mathsf t-p^2\\dd\\mathsf s)^2-\\frac{\\Sigma}{Q}\\dd r^2-\\frac{\\Sigma}{P}\\dd p^2-\\frac{P}{\\Sigma}(\\dd\\mathsf t+r^2\\dd\\mathsf s)^2\\Big]\n\\]\nwith $\\Omega=1-pr$, $\\Sigma=r^2+p^2$, $P=k_0-\\varepsilon p^2+2m_0p^3-k_0p^4$, $Q=k_0-2m_0r+\\varepsilon r^2-k_0r^4$, $m_0=R^3/8$, $k_0=R^4$ and $\\varepsilon=R^2/4+R^6$. The null legs $l,n$ are the repeated principal null directions with $\\dd r(l)<0$, $l\\cdot n=1$ and the boost fixed by $\\rho=\\mu$; the chart orientation with $\\dd\\mathsf t\\wedge\\dd\\mathsf s\\wedge\\dd r\\wedge\\dd p$ positive and the orientation rule of Appendix~\\ref{app:rate} fix the screen leg and $N$. At these events $w$ is the real cube root of $-1/\\Psi_2$ (Supplemental Material \\cite{supp}). At $p=0,\\ r=R$ these metrics give precisely the common longitudinal data and the different mixed coefficients used in Section~\\ref{sec:survives}.\".",
+   "exact": "\"Local analytic realizations with exact limiting geometries\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/accelerating-witnesses"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1651,
+     "place": {
+      "section": "Screen reconstruction and its geometric domains",
+      "appendix": true,
+      "subsection": "The real-screen calculation and the absolute curvature scale"
+     },
+     "quote_tex": "At the $R=1$ event of Section~\\ref{sec:twoevents}, $N\\log|B|=-1$ and $\\omega_{\\rm scr}(E)=-1$. Their sum gives $N\\log|\\Psi_2|=-3$ after multiplication by $3/2$ (Section~\\ref{sec:twoevents}).",
+     "results": [
+      "uts-proposition-7"
+     ],
+     "in_plain_words": "At the R=1 event N log|B|=-1 and the screen connection term is -1, giving N log|Psi_2|=-3."
+    },
+    {
+     "paper": "uts",
+     "line": 1678,
+     "place": {
+      "section": "Analytic vacuum realization of the optical counterexample",
+      "appendix": true
+     },
+     "quote_tex": "At $p=0,\\ r=R$ these metrics give precisely the common longitudinal data and the different mixed coefficients used in Section~\\ref{sec:survives}.",
+     "results": [
+      "uts-proposition-8"
+     ],
+     "in_plain_words": "At p=0, r=R these metrics give the common longitudinal data and the different mixed coefficients."
+    },
+    {
+     "paper": "uts",
+     "line": 1835,
+     "place": {
+      "section": "Which type-D geometries pass the two tests?",
+      "appendix": true,
+      "subsection": "The mass scalar on Kerr and on neighbouring type-D families"
+     },
+     "quote_tex": "In the common calibration of Section~\\ref{sec:twoevents}, $w=2$, $Dw=-\\sqrt2$, $\\Delta w=\\sqrt2$ and $Nw=2(R^2+i)$. Thus $\\Real[2/w-2Dw\\,\\Delta w+(Nw)^2]=1+4R^4$ for $R=1,2$.",
+     "results": [],
+     "in_plain_words": "In the common calibration the stated real part equals 1+4R^4 for R=1,2."
+    },
+    {
+     "paper": "uts",
+     "line": 1216,
+     "place": {
+      "section": "When does the reading select local Kerr?",
+      "appendix": false,
+      "subsection": "The optical measurements"
+     },
+     "quote_tex": "At the two accelerating vacuum events considered there, the longitudinal optical readings and transverse phase slopes agree.",
+     "results": [],
+     "in_plain_words": "At the two accelerating events considered the longitudinal optical readings and transverse phase slopes agree."
+    },
+    {
+     "paper": "uts",
+     "line": 723,
+     "place": {
+      "section": "What differential information survives the merger?",
+      "appendix": false,
+      "subsection": "Two vacuum events with different transverse slopes"
+     },
+     "quote_tex": "The sum $S=\\tau+\\bar\\pi$ agrees, while $\\tau-\\bar\\pi$ gives magnitude slopes of $-3$ and $-12$ along $N$. The phase slope is $-3$ in both.",
+     "results": [
+      "uts-proposition-8",
+      "uts-proposition-18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w20",
+   "name": "two analytic vacuum families whose principal-ray readings approach one another",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The pair of analytic families in one calibrated frame whose t=0 members are the two accelerating vacua, specified as \"Consider two analytic vacuum families in the same calibrated laboratory frame.\".",
+   "exact": "\"it gives two analytic Ricci-flat families whose $t=0$ members are the seeds.\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/accelerating-witnesses"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 704,
+     "place": {
+      "section": "What differential information survives the merger?",
+      "appendix": false,
+      "subsection": "Two vacuum events with different transverse slopes"
+     },
+     "quote_tex": "At each small positive opening $t$ their marked events have the same four distinct, spanning principal directions, signed shears, twists and bendings, and $\\Psi_2=-1/8$. All six pair brackets agree when each bracket is taken modulo its own two rays and represented by the vector orthogonal to both. The four expansion differences (second family minus first) are $(0,0,3a,-3a)$, where $a=2t/(1+t^2)$. All tend to zero. Yet the logarithmic curvature gradients differ by $-9e^3$, with $e^3$ the third spatial covector of the common frame; at the marked events $e_2=E$ and $e_3=N$ (this $e_3$ is not the axial $e_3$ of Appendix~\\ref{app:sky-axes}). Thus no uniform modulus of continuity can recover the gradient from these single-event readings through merger (Appendix~\\ref{app:observations-B}).",
+     "results": [
+      "uts-proposition-8"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 711,
+     "place": {
+      "section": "What differential information survives the merger?",
+      "appendix": false,
+      "subsection": "Two vacuum events with different transverse slopes"
+     },
+     "quote_tex": "Hence there is a constant $C$ such that this difference $D(s,t)$ satisfies $|D(s,t)|\\ge\\tfrac{11}{2}|s|$ for $|s|\\le1/(4C)$ and $t^2\\le1/(4C)$, uniformly in $t$, while $D(0,t)=0$: a neighbouring measurement distinguishes what the single station cannot.",
+     "results": [
+      "uts-proposition-8"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1680,
+     "place": {
+      "section": "Analytic vacuum realization of the optical counterexample",
+      "appendix": true
+     },
+     "quote_tex": "For the first event jet retain $\\Psi_2=-1/8$, put $\\Psi_1=\\Psi_3=0$ and prescribe the extreme ratios $-6t^2/(1-t^4)$ and $6t^2/(1-t^4)$. Keep the first covariant Weyl derivative at the first background […]",
+     "results": [
+      "uts-proposition-8"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 1731,
+     "place": {
+      "section": "Analytic vacuum realization of the optical counterexample",
+      "appendix": true
+     },
+     "quote_tex": "Applied with the parameter $t^2$ to the seeds $R=1,2$, with the first target held at the first covariant Weyl derivative of the $R=1$ seed and the second target its conformal change, it gives two analytic Ricci-flat families whose $t=0$ members are the seeds.",
+     "results": [
+      "uts-proposition-8"
+     ],
+     "in_plain_words": "The trial construction gives two analytic Ricci-flat families whose t=0 members are the seeds."
+    },
+    {
+     "paper": "uts",
+     "line": 1738,
+     "place": {
+      "section": "Analytic vacuum realization of the optical counterexample",
+      "appendix": true
+     },
+     "quote_tex": "In the laboratory basis $(U,e_1,e_2,e_3)$ of Section~\\ref{sec:twoevents} the directions are $(1,c,\\pm a,0)$ and $(1,-c,0,\\pm a)$, with $a=2t/(1+t^2)$ and $c=(1-t^2)/(1+t^2)$. Their determinant has magnitude $8ca^2$.",
+     "results": [
+      "uts-proposition-8"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 2564,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "What survives a change in the geometry or the data?"
+     },
+     "quote_tex": "The transverse logarithmic curvature-gradient difference stays finite and nonzero. The limiting \\(\\mathcal K\\) readings are \\(5\\) and \\(65\\). These event data have no uniformly continuous inverse for the gradient on this class (Sec.~\\ref{sec:twoevents}).",
+     "results": [],
+     "in_plain_words": "The transverse logarithmic gradient difference stays finite and nonzero, with limiting K readings 5 and 65."
+    }
+   ]
+  },
+  {
+   "id": "w21",
+   "name": "pair of vacuum families with the same curvature at an event and a Schwarzschild endpoint",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The two analytic vacuum families from time-symmetric data, specified as \"Take the time-symmetric vacuum initial data \\(h=u^4\\delta\\), \\(K_{ij}=0\\) with\n\\[\n u=1+1/r+\\epsilon(x^2-y^2)(1+r^{-5})+d(x^2-y^2)(z-1),\\qquad d\\in\\{\\epsilon,\\epsilon^2\\},\n\\]\".",
+   "exact": "\"the developments are local analytic germs whose existence rests on the Cauchy--Kowalevski argument of Appendix~\\ref{app:germs}\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/bridge-families"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 586,
+     "place": {
+      "section": "What changes when the principal directions merge?",
+      "appendix": false,
+      "subsection": "The rate of optical recovery"
+     },
+     "quote_tex": "The significance of the criterion is demonstrated by the analytic vacuum families of Proposition~\\ref{prop:bridge}. At their corresponding marked events, the two families have identical Weyl curvature for each nonzero opening, and both approach Schwarzschild. Their differential behaviour nevertheless differs: […]",
+     "results": [
+      "uts-proposition-22"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 603,
+     "place": {
+      "section": "What changes when the principal directions merge?",
+      "appendix": false,
+      "subsection": "The rate of optical recovery"
+     },
+     "quote_tex": "The two families are indistinguishable by their algebraic curvature at the marked events. They are distinguishable by the differential information governing the approach to speciality.",
+     "results": [
+      "uts-proposition-22",
+      "uts-theorem-4"
+     ],
+     "in_plain_words": "They are indistinguishable by algebraic curvature at the marked events and distinguishable by the differential information governing the approach."
+    },
+    {
+     "paper": "uts",
+     "line": 1345,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "For every small \\(\\epsilon\\) the two families have the same Weyl tensor at \\(p\\): strict type~I for \\(\\epsilon\\ne0\\), with \\(\\zeta=8\\epsilon\\) in the symmetric transverse frame, and nonflat type~D at \\(\\epsilon=0\\), where the metric is Schwarzschild.",
+     "results": [
+      "uts-proposition-22"
+     ],
+     "in_plain_words": "For every small epsilon they have the same Weyl tensor at p, strict type I for nonzero epsilon and type D at zero, where the metric is Schwarzschild."
+    },
+    {
+     "paper": "uts",
+     "line": 1370,
+     "place": {
+      "section": "A differential atlas of vacuum speciality",
+      "appendix": false
+     },
+     "quote_tex": "The bending (the Newman--Penrose coefficient, as in Section~\\ref{sec:qgsforward}) equals $-X(l)/(4z)$ at leading order.",
+     "results": [
+      "uts-proposition-22"
+     ],
+     "in_plain_words": "The bending (the Newman–Penrose coefficient) equals -X(l)/(4z) at leading order."
+    },
+    {
+     "paper": "uts",
+     "line": 2518,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "The two families of Proposition~\\ref{prop:bridge} recover at different rates and both end at Schwarzschild.",
+     "results": [
+      "uts-proposition-22"
+     ],
+     "in_plain_words": "The two families recover at different rates and both end at Schwarzschild."
+    },
+    {
+     "paper": "uts",
+     "line": 2561,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "What survives a change in the geometry or the data?"
+     },
+     "quote_tex": "The two families of Proposition~\\ref{prop:bridge} give bending of order \\(|\\zeta|^{1/2}\\) and \\(|\\zeta|^{3/2}\\) at their marked event, with a Schwarzschild endpoint.",
+     "results": [
+      "uts-proposition-22"
+     ],
+     "in_plain_words": "At their marked events they give bending of order |zeta|^(1/2) and |zeta|^(3/2), with a Schwarzschild endpoint."
+    }
+   ]
+  },
+  {
+   "id": "w22",
+   "name": "two merging sky quartics, limits of type II and type D",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The algebraic pair of projective quartics at an event, specified as \"Consider the projective quartics\n\\[\n (z^2-t^2)(1-z^2/4),\\qquad\n (z^2-t^2)(1-t^2z^2),\n\\]\".",
+   "exact": "\"These are algebraic examples at an event, not yet smooth local vacuum sky fields.\"",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 513,
+     "place": {
+      "section": "What changes when the principal directions merge?",
+      "appendix": false,
+      "subsection": "One pair can close, or both can close"
+     },
+     "quote_tex": "with $t$ a family parameter. At $t=1/2$, the two zero patterns coincide. As $t$ decreases to zero, the near roots $z=\\pm t$ coalesce in both. In the first pattern the far roots stay at $q=\\pm1/2$, giving type~II. In the second they close at $q=0$, giving type~D (Figure~\\ref{fig:merger}).",
+     "results": [],
+     "in_plain_words": "The two zero patterns coincide at t=1/2 and their near roots coalesce as t goes to zero; with far roots at q=+-1/2 the limit is type II, with far roots closing at q=0 it is type D."
+    }
+   ]
+  },
+  {
+   "id": "w23",
+   "name": "matched analytic type-I vacuum germs with different free half-curl",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "Local analytic vacuum spacetimes realising each half-curl difference f over a regular type-I seed, specified as \"This realizes each $f$ in a local real-analytic vacuum spacetime\".",
+   "exact": "\"This realizes each $f$ in a local real-analytic vacuum spacetime\"",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2247,
+     "place": {
+      "section": "Realizing the six curvature variations in vacuum",
+      "appendix": true,
+      "subsection": "Preserving both scalar Hessians"
+     },
+     "quote_tex": "The map is invertible. The Ricci system has real rank 26 on 32 components (Appendix~\\ref{app:rate}), so this exhausts the six undetermined directions.",
+     "results": [
+      "uts-theorem-2",
+      "uts-theorem-13"
+     ]
+    },
+    {
+     "paper": "uts",
+     "line": 2271,
+     "place": {
+      "section": "Realizing the six curvature variations in vacuum",
+      "appendix": true,
+      "subsection": "Realization by local analytic vacuum metrics"
+     },
+     "quote_tex": "This realizes each $f$ in a local real-analytic vacuum spacetime~\\cite{kruglikov}.",
+     "results": [
+      "uts-theorem-2",
+      "uts-theorem-13"
+     ],
+     "in_plain_words": "Each f is realised in a local real-analytic vacuum spacetime."
+    },
+    {
+     "paper": "uts",
+     "line": 2520,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "Which spacetime separates which readings?"
+     },
+     "quote_tex": "At the event, \\(b\\), the full first Weyl derivative and both scalar Hessians agree. The associated vector's strain distinguishes all six real curl variations. Selected higher wave derivatives see contractions of them (App.~\\ref{app:germs}).",
+     "results": [],
+     "in_plain_words": "b, the full first Weyl derivative and both scalar Hessians agree at the event, and the vector's strain distinguishes all six real curl variations."
+    },
+    {
+     "paper": "uts",
+     "line": 2558,
+     "place": {
+      "section": "Result index, differential comparisons and vacuum witnesses",
+      "appendix": true,
+      "subsection": "What survives a change in the geometry or the data?"
+     },
+     "quote_tex": "Six real components in \\(\\nabla b\\) can differ. The strain of the spinor-derived vector detects all six. The local extreme-wave operators agree. Their differentiated potentials can detect contractions of the difference […]",
+     "results": [],
+     "in_plain_words": "Six real components of grad b can differ; the strain of the vector detects all six while the local extreme-wave operators agree."
+    }
+   ]
+  },
+  {
+   "id": "w24",
+   "name": "static vacuum seed and the analytic germs built on it",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The static vacuum seed at r=1 and the analytic germ pairs built on it, specified as \"For a signed example, take the static vacuum seed on \\(r>0\\)\n\\[\n g=r^{-4/7}\\dd t^2-\\dd r^2-r^{6/7}\\dd y^2-r^{12/7}\\dd v^2 .\n\\]\".",
+   "exact": "\"Analytic existence, uniqueness and constraint propagation are as above \\cite{folland}.\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/wave-trace-rate"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/central-wave-trace-rate"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2313,
+     "place": {
+      "section": "Realizing the six curvature variations in vacuum",
+      "appendix": true,
+      "subsection": "A wave reading one derivative later"
+     },
+     "quote_tex": "Curvature and connection give \\(q=9/(49r^2),\\ e=3/(49r^2),\\ b=3\\dd r/(14r)\\). At \\(r=1\\) choose \\(f_{01}=f_{23}=\\alpha\\) with all other independent components zero and \\(\\alpha\\) small and real. In this frame \\(f_{ac}b^c\\) is purely temporal.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2322,
+     "place": {
+      "section": "Realizing the six curvature variations in vacuum",
+      "appendix": true,
+      "subsection": "A wave reading one derivative later"
+     },
+     "quote_tex": "Thus the two events agree on the specified spatial and mixed derivatives and on both wave traces and their tangential gradients, yet their next normal rates differ. For instance, along the unit geodesics launched with the common \\(N\\), their \\(\\Box e\\) readings differ by \\((1040/1029)\\alpha\\,\\tau+O(\\tau^2)\\) in proper time \\(\\tau\\).",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2651,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Visibility of half-curl variations"
+     },
+     "quote_tex": "At a static vacuum seed, nearby analytic germs can match the spatial third derivatives and all lower spatial jets of $\\Psi_2,\\Psi_0$, the spatial two-jets of their normal rates, and the values and first spatial derivatives of both scalar wave traces. Their next normal derivatives of the traces differ. Thus these particular finite data at one event cannot predict that rate.",
+     "results": [],
+     "in_plain_words": "Nearby analytic germs can match the listed finite data while the next normal derivatives of the wave traces differ."
+    }
+   ]
+  },
+  {
+   "id": "w25",
+   "name": "optical data with only κ nonzero",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "A pointwise choice of optical coefficients, specified as \"For example, \\(\\kappa\\ne0\\), \\(\\lambda=\\sigma=\\nu=0\\) gives a nonzero null \\(b\\) with \\(V=0\\)\".",
+   "exact": "",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1029,
+     "place": {
+      "section": "What does an extreme curvature perturbation see?",
+      "appendix": false,
+      "subsection": "Which measurements distinguish the free half-curl?"
+     },
+     "quote_tex": "Thus even a vanishing explicit wave potential can have a gradient that distinguishes four real curl variations. For example, \\(\\kappa\\ne0\\), \\(\\lambda=\\sigma=\\nu=0\\) gives a nonzero null \\(b\\) with \\(V=0\\).",
+     "results": []
+    }
+   ]
+  },
+  {
+   "id": "w26",
+   "name": "pair of first jets with equal on-axis slopes",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "Two Bianchi-compatible first jets with the same sky quartic, specified as \"For instance take Bianchi-compatible first jets with the same quartic $P=(z^2-e^2)(1-e^2z^2)$ and compare $T'=0$ with $T'=e(\\bar z-z)$, $0<e<1$\".",
+   "exact": "\"This example is at the level of formal first jets.\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/sky-shear-difference"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2758,
+     "place": {
+      "section": "What calibrated sky derivatives can distinguish",
+      "appendix": true,
+      "subsection": "Simple rays with indistinguishable longitudinal slopes"
+     },
+     "quote_tex": "All four on-axis slopes agree. After restoring the common observer weights, the difference between the full slope skies tends uniformly to zero. On the ray $z=e$, use the unit dyad $o'=(o+e\\iota)/\\sqrt{1+e^2}$, $\\iota'=(\\iota-eo)/\\sqrt{1+e^2}$ centered on that ray (a spin by $\\psi$ multiplies the shear by a phase $e^{\\pm4i\\psi}$) and define shear by $-g(m,\\nabla_m l)$. The shear of the second sky minus that of the first is $-1/[2(1-e^2)(1+e^2)^2]$, tending to $-1/2$ (Supplemental Material \\cite{supp}).",
+     "results": []
+    }
+   ]
+  },
+  {
+   "id": "w27",
+   "name": "vacuum first jet with a single nonzero component",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "A Bianchi-compatible vacuum first jet, specified as \"take \\(s_{0\\,1'}=1\\) and all others zero\".",
+   "exact": "\"at the level of a Bianchi-compatible vacuum first jet\"",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2737,
+     "place": {
+      "section": "What calibrated sky derivatives can distinguish",
+      "appendix": true,
+      "subsection": "First-order differential visibility at a type-D event"
+     },
+     "quote_tex": "For example, $s_{0\\,1'}=1$ alone produces $u^5\\bar v$ and vanishes on both principal directions. An oblique beam sees the variation.",
+     "results": [],
+     "in_plain_words": "It produces u^5 v-bar, which vanishes on both principal directions, and an oblique beam sees the variation."
+    },
+    {
+     "paper": "uts",
+     "line": 2745,
+     "place": {
+      "section": "What calibrated sky derivatives can distinguish",
+      "appendix": true,
+      "subsection": "First-order differential visibility at a type-D event"
+     },
+     "quote_tex": "Write \\(\\Upsilon\\) for the angular polynomial \\(T'-\\tfrac53T k(\\log\\Psi_2)=u^5s_0+5u^4v s_1+5uv^4s_4+v^5s_5\\) displayed above. The full pointwise spinor-charge drift measures its slots \\(s_1\\) and \\(s_4\\), four complex components. The two principal-ray slopes measure \\(s_{0\\,0'}\\) and \\(s_{5\\,1'}\\), two further, independent components. Even together with the Coulomb gradient these observations have rank ten. They leave precisely \\(s_{0\\,1'}\\) and \\(s_{5\\,0'}\\) free. For a concrete counterexample at the level of a Bianchi-compatible vacuum first jet, take \\(s_{0\\,1'}=1\\) and all others zero. The Coulomb gradient, all spinor-charge drifts and both principal slopes vanish. Yet \\(\\Upsilon=u^5\\bar v\\) gives \\(1/8\\) for the equatorial spinor \\((1,1)/\\sqrt2\\).",
+     "results": [],
+     "in_plain_words": "The Coulomb gradient, all spinor-charge drifts and both principal slopes vanish, yet the angular polynomial is 1/8 on an equatorial spinor."
+    }
+   ]
+  },
+  {
+   "id": "w28",
+   "name": "polarized vacuum Gowdy waves",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The polarized Gowdy class with one wave profile, specified as \"In the polarization-aligned frame of polarized vacuum Gowdy the two real extremes $\\psi_s$, $s=\\pm1$, are separately measured.\"; \"Explicitly, take the metric $e^{2B}(-\\dd t^2+\\dd x^2)+t(e^P\\dd y^2+e^{-P}\\dd z^2)$\".",
+   "exact": "",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/gowdy-extremes"
+    },
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/gowdy-rate-recovery"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2718,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Restricted closure in polarized Gowdy"
+     },
+     "quote_tex": "The polarized case has one independent wave profile. Its two readings have more predictive power than the matched symmetric-frame scalar readings in the general vacuum construction.",
+     "results": []
+    },
+    {
+     "paper": "uts",
+     "line": 2714,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Restricted closure in polarized Gowdy"
+     },
+     "quote_tex": "Where the two-by-two derivative of these right sides with respect to $w_+,w_-$ is invertible, the two measured rates recover both characteristic derivatives locally, on a previously selected continuous branch in state space (the inverse is not global: for $\\psi_+=\\psi_-$ three values of $w_+=w_-$ can give the same pair of rates).",
+     "results": []
+    }
+   ]
+  },
+  {
+   "id": "w29",
+   "name": "periodic polarized Gowdy family (sharpness of the source bound)",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The periodic polarized Gowdy family with a nonflat LRS Kasner limit, described as \"\\[\n P=N^{-m-2} f(t;a)\\cos Nx,\\quad\n f''+f'/t+(N/a)^2 f=0,\\qquad f(1)=1,\\quad f'(1)=0.\n\\]\".",
+   "exact": "\"All these metrics are exact analytic vacuum solutions near $t=1$.\"",
+   "calculations": [
+    {
+     "where": "repository",
+     "path": "checks/uts-supplement/Supplemental-Material/gowdy-source-remainder"
+    }
+   ],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 1080,
+     "place": {
+      "section": "What does an extreme curvature perturbation see?",
+      "appendix": false,
+      "subsection": "From exact decoupling to a measurable rate"
+     },
+     "quote_tex": "Exact polarized Gowdy waves attain this pointwise order (Appendix~\\ref{app:sky-gowdy}).",
+     "results": [
+      "uts-theorem-17"
+     ],
+     "in_plain_words": "Exact polarized Gowdy waves attain the pointwise order of the bound."
+    },
+    {
+     "paper": "uts",
+     "line": 2857,
+     "place": {
+      "section": "Wave-source recovery and limitations of extreme-only evolution",
+      "appendix": true,
+      "subsection": "A finite source in a vanishing tide"
+     },
+     "quote_tex": "Thus no greater exponent can hold uniformly for the strong source norm under the hypotheses of \\eqref{eq:sky-bound}, even among these vacuum solutions.",
+     "results": [
+      "uts-theorem-17"
+     ],
+     "in_plain_words": "No greater exponent can hold uniformly for the strong source norm under the hypotheses of the bound, even among these solutions."
+    },
+    {
+     "paper": "uts",
+     "line": 2857,
+     "place": {
+      "section": "Wave-source recovery and limitations of extreme-only evolution",
+      "appendix": true,
+      "subsection": "A finite source in a vanishing tide"
+     },
+     "quote_tex": "At $m=2$ both tides and both slopes converge uniformly to their type-D values, yet $\\src(1,0)\\to1$.",
+     "results": [
+      "uts-theorem-17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w30",
+   "name": "explicit Gowdy solution P = c log t",
+   "papers": [
+    "uts"
+   ],
+   "what_it_is": "The explicit solution specified as \"For $P=c\\log t$, $B=B_*+(c^2-1)\\log t/4$, an exact solution of the vacuum equations\".",
+   "exact": "\"an exact solution of the vacuum equations\"",
+   "calculations": [],
+   "uses": [
+    {
+     "paper": "uts",
+     "line": 2718,
+     "place": {
+      "section": "Exact curvature-wave equations and their differential content",
+      "appendix": true,
+      "subsection": "Restricted closure in polarized Gowdy"
+     },
+     "quote_tex": "For $P=c\\log t$, $B=B_*+(c^2-1)\\log t/4$, an exact solution of the vacuum equations, a direct calculation reproduces both signs of the proper normal-rate formula.",
+     "results": [],
+     "in_plain_words": "A direct calculation on it reproduces both signs of the proper normal-rate formula."
+    }
+   ]
+  }
+ ]
+}

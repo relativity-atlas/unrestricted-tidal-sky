@@ -1,0 +1,22 @@
+name: Answer to an open question
+description: Announce an answer. The answer itself enters as a contribution card.
+title: "Open question: <cell id>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An answer is admitted as a contribution card with a check and a must-fail control, sent as a pull request
+        (kind `answer-to-open-question`, in `contributions/<your-slug>/`). See CONTRIBUTING.md and the example
+        in `contributions/EXAMPLE-reconstruction/`. Use this form to announce the work or to ask about it.
+  - type: input
+    id: cell
+    attributes:
+      label: Open cell
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Exact statement and hypotheses
+    validations:
+      required: true

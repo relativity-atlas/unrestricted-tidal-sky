@@ -1,0 +1,688 @@
+{
+ "cards": {
+  "letter-corollary-1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "letter",
+      "pdf_page": 6,
+      "quote": "The results were checked by independently instructed derivations, by exact computation reproduced with the deposited programs, and by the Lean package; the principal theorem is not formalized end to end in Lean.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "letter-corollary-2": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "letter",
+      "pdf_page": 6,
+      "quote": "The results were checked by independently instructed derivations, by exact computation reproduced with the deposited programs, and by the Lean package; the principal theorem is not formalized end to end in Lean.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "letter-proposition-1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "letter",
+      "pdf_page": 6,
+      "quote": "The results were checked by independently instructed derivations, by exact computation reproduced with the deposited programs, and by the Lean package; the principal theorem is not formalized end to end in Lean.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "letter-proposition-2": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "letter",
+      "pdf_page": 6,
+      "quote": "The results were checked by independently instructed derivations, by exact computation reproduced with the deposited programs, and by the Lean package; the principal theorem is not formalized end to end in Lean.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "letter-theorem-1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "letter",
+      "pdf_page": 6,
+      "quote": "The results were checked by independently instructed derivations, by exact computation reproduced with the deposited programs, and by the Lean package; the principal theorem is not formalized end to end in Lean.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-classification-1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-corollary-6": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-lemma-C.1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-lemma-F.1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-lemma-F.2": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-1": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-10": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-11": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-12": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-14": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-15": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-16": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-18": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-19": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-21": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-22": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-23": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-24": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-25": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-26": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-27": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-3": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-7": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-8": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-proposition-9": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-theorem-13": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-theorem-17": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-theorem-2": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-theorem-20": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-theorem-4": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  },
+  "uts-theorem-5": {
+   "history": [],
+   "revision": 1,
+   "status": [
+    {
+     "evidence": {},
+     "status": "stated"
+    },
+    {
+     "evidence": {
+      "paper": "uts",
+      "pdf_page": 56,
+      "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+      "section": "AI Use Disclosure"
+     },
+     "status": "checked-as-disclosed"
+    }
+   ]
+  }
+ }
+}

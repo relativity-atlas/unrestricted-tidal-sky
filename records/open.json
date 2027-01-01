@@ -1,0 +1,179 @@
+{
+ "table_number": "10",
+ "table_label": "tab:cells",
+ "caption_tex": "The results of this paper by cell of the grid of Table~\\ref{tab:map}, on stated classes, listed by kind (positive, obstruction), with the open questions of each cell.",
+ "note_tex": "\\smallskip\nEach entry holds on the class stated with it, and no cell of the grid is exhausted by its entries.",
+ "note_is_minipage": false,
+ "cells": [
+  {
+   "domain": "Event",
+   "question": "Exact determination",
+   "guiding_question": "What do the available local data determine?",
+   "finding": "Positive: \\ref{prop:sky}, \\ref{prop:root}.\\par\nObstruction: \\ref{thm:free}, \\ref{prop:atlas}; spectral readings at \\(\\Psi_0\\Psi_4=0\\) (App.~\\ref{app:rank-change}).",
+   "positive": "Positive: \\ref{prop:sky}, \\ref{prop:root}.",
+   "obstruction": "Obstruction: \\ref{thm:free}, \\ref{prop:atlas}; spectral readings at \\(\\Psi_0\\Psi_4=0\\) (App.~\\ref{app:rank-change}).",
+   "open_question": "Open: which event readings determine the vacuum curvature jets at events of  type II, where the type-I chart of the free-data theorem does not apply, and of type III or N, where the simple-root formula fails as well.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Region",
+   "question": "Exact determination",
+   "guiding_question": "What becomes determined through persistent identities?",
+   "finding": "Positive: \\ref{thm:regional}, \\ref{prop:screen}, \\ref{prop:spinor}, \\ref{prop:charge}, \\ref{prop:mass}, \\ref{prop:projection}, \\ref{prop:kerrmass}, \\ref{thm:kerr}, \\ref{prop:uniq}, \\ref{prop:readout}, \\ref{prop:absolute}.\\par\nObstruction: \\ref{prop:atlas}.",
+   "positive": "Positive: \\ref{thm:regional}, \\ref{prop:screen}, \\ref{prop:spinor}, \\ref{prop:charge}, \\ref{prop:mass}, \\ref{prop:projection}, \\ref{prop:kerrmass}, \\ref{thm:kerr}, \\ref{prop:uniq}, \\ref{prop:readout}, \\ref{prop:absolute}.",
+   "obstruction": "Obstruction: \\ref{prop:atlas}.",
+   "open_question": "Open: whether the mass and ray tests select local Kerr on a connected vacuum type-D region not covered by one regular chart of the Debever--Kamran--McLenaghan normal forms; which regional readings determine the geometry on open strict type-II vacuum regions, where one repeated ray persists.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Transition",
+   "question": "Exact determination",
+   "guiding_question": "What remains determined as speciality emerges?",
+   "finding": "Positive: \\ref{prop:root}, \\ref{cor:clusters}, \\ref{prop:uniq}, \\ref{prop:dense-stations}; the smooth isolated root (Sec.~\\ref{sec:root}); regular four-ray reconstructions (Sec.~\\ref{sec:regional-inverse}); endpoint agreement of the differential (App.~\\ref{app:observations}).",
+   "positive": "Positive: \\ref{prop:root}, \\ref{cor:clusters}, \\ref{prop:uniq}, \\ref{prop:dense-stations}; the smooth isolated root (Sec.~\\ref{sec:root}); regular four-ray reconstructions (Sec.~\\ref{sec:regional-inverse}); endpoint agreement of the differential (App.~\\ref{app:observations}).",
+   "obstruction": null,
+   "open_question": "Open: what replaces the isolated-amplitude reconstruction when the limit of a merger is of type III or N, where no simple root remains; whether the optical reconstructions extend to a merger whose limit is of strict type~II.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Event",
+   "question": "Differential visibility",
+   "guiding_question": "Which independent variations does a reading distinguish?",
+   "finding": "Positive: \\ref{prop:sky}, \\ref{thm:free}, \\ref{thm:strain}, \\ref{prop:extremes}; the visibility ranks (Sec.~\\ref{sec:visibility}).\\par\nObstruction: rank ten of the drift, slopes and Coulomb gradient at a type-D event (App.~\\ref{app:sky-acquisition}).",
+   "positive": "Positive: \\ref{prop:sky}, \\ref{thm:free}, \\ref{thm:strain}, \\ref{prop:extremes}; the visibility ranks (Sec.~\\ref{sec:visibility}).",
+   "obstruction": "Obstruction: rank ten of the drift, slopes and Coulomb gradient at a type-D event (App.~\\ref{app:sky-acquisition}).",
+   "open_question": "Open: which readings other than off-axis tidal slopes detect the two complex components left free there; which readings detect the free half-curl at strict type-II or type-III events.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Region",
+   "question": "Differential visibility",
+   "guiding_question": "Which variations are excluded by persistent identities?",
+   "finding": "Positive: \\ref{prop:charge}, \\ref{prop:protect}, \\ref{thm:source}; eight excluded first-derivative components (App.~\\ref{app:sky-acquisition}); acceleration in the C-metric (App.~\\ref{app:chiral}); a type-D deformation of the mass reading (Sec.~\\ref{sec:antecedents}).",
+   "positive": "Positive: \\ref{prop:charge}, \\ref{prop:protect}, \\ref{thm:source}; eight excluded first-derivative components (App.~\\ref{app:sky-acquisition}); acceleration in the C-metric (App.~\\ref{app:chiral}); a type-D deformation of the mass reading (Sec.~\\ref{sec:antecedents}).",
+   "obstruction": null,
+   "open_question": "Open: which first-derivative variations a persistent single repeated ray excludes on open strict type-II vacuum regions beyond the protected aligned extreme equation.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Transition",
+   "question": "Differential visibility",
+   "guiding_question": "Which sensitivities change along the approach to speciality?",
+   "finding": "Positive: \\ref{thm:rate}, \\ref{thm:source}; the shrinking strain signal (Sec.~\\ref{sec:visibility}).\\par\nObstruction: \\ref{prop:bridge}; the lost eigenvalue splitting (App.~\\ref{app:rank-change}); the vacuum sharpness witness (App.~\\ref{app:sky-gowdy}).",
+   "positive": "Positive: \\ref{thm:rate}, \\ref{thm:source}; the shrinking strain signal (Sec.~\\ref{sec:visibility}).",
+   "obstruction": "Obstruction: \\ref{prop:bridge}; the lost eigenvalue splitting (App.~\\ref{app:rank-change}); the vacuum sharpness witness (App.~\\ref{app:sky-gowdy}).",
+   "open_question": "Open: whether the optical rate holds at a merger of three or four principal directions, outside the double-pair hypothesis.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Event",
+   "question": "Stable recovery",
+   "guiding_question": "How accurately can the desired information be reconstructed?",
+   "finding": "Positive: \\ref{thm:strain}; the strain gain (App.~\\ref{app:type-I-divergence}); vertex-beam noise (App.~\\ref{app:sky-acquisition}); the simple-root division (Sec.~\\ref{sec:sky-shear}); the ray-test margin (Sec.~\\ref{sec:beyond}).\\par\n Near a nonflat type-D endpoint the half-curl difference between records with the same registered canonical frame, lower jet and scalar Hessians is recovered with a bounded gain: the factor of App.~\\ref{app:germs} tends to \\(2/(3q_0)\\), \\(q_0\\ne0\\) the limiting \\(\\Psi_2\\). No bound follows when that frame is itself measured, since at type~D the symmetric normalization no longer fixes the screen spin.",
+   "positive": "Positive: \\ref{thm:strain}; the strain gain (App.~\\ref{app:type-I-divergence}); vertex-beam noise (App.~\\ref{app:sky-acquisition}); the simple-root division (Sec.~\\ref{sec:sky-shear}); the ray-test margin (Sec.~\\ref{sec:beyond}).\\par\n Near a nonflat type-D endpoint the half-curl difference between records with the same registered canonical frame, lower jet and scalar Hessians is recovered with a bounded gain: the factor of App.~\\ref{app:germs} tends to \\(2/(3q_0)\\), \\(q_0\\ne0\\) the limiting \\(\\Psi_2\\). No bound follows when that frame is itself measured, since at type~D the symmetric normalization no longer fixes the screen spin.",
+   "obstruction": null,
+   "open_question": "Open: whether reduced readings do, and whether any reading has a gain bounded uniformly on the whole regular type-I chart.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Region",
+   "question": "Stable recovery",
+   "guiding_question": "Can additional observations improve recovery?",
+   "finding": "Positive: \\ref{prop:nomod}, \\ref{prop:stations}; the two-station quotient and the target bound (App.~\\ref{app:observations}); certified intervals (Sec.~\\ref{sec:beyond}).",
+   "positive": "Positive: \\ref{prop:nomod}, \\ref{prop:stations}; the two-station quotient and the target bound (App.~\\ref{app:observations}); certified intervals (Sec.~\\ref{sec:beyond}).",
+   "obstruction": null,
+   "open_question": "Open: whether the exponent in \\(C_*\\sqrt\\eta\\) is optimal on the proportional-opening class for the measurement model and stencil of Lemma~\\ref{lem:array}; whether neighbouring stations improve recovery without relative shear control.",
+   "pdf_page": 99
+  },
+  {
+   "domain": "Transition",
+   "question": "Stable recovery",
+   "guiding_question": "Does recovery remain uniformly stable towards speciality?",
+   "finding": "Positive: \\ref{prop:record-inverse}; separation by the full slope skies (Sec.~\\ref{sec:twoevents}); recovery of \\(\\Psi_2\\) with a gap margin (App.~\\ref{app:rank-change}).\\par\nObstruction: \\ref{prop:nomod}; the formal slope-sky example (App.~\\ref{app:sky-acquisition}).",
+   "positive": "Positive: \\ref{prop:record-inverse}; separation by the full slope skies (Sec.~\\ref{sec:twoevents}); recovery of \\(\\Psi_2\\) with a gap margin (App.~\\ref{app:rank-change}).",
+   "obstruction": "Obstruction: \\ref{prop:nomod}; the formal slope-sky example (App.~\\ref{app:sky-acquisition}).",
+   "open_question": "Open: stable optical recovery of the gradient through a change of type without the relative shear bounds; stable recovery of the shear from slope skies on regionally controlled families.",
+   "pdf_page": 99
+  }
+ ],
+ "classification_table": {
+  "table_number": "3",
+  "table_label": "tab:map",
+  "caption_tex": "The differential classification as an instrument of investigation.",
+  "minipage_note_tex": "\\begin{minipage}{\\linewidth}\\small The entries illustrate initial applications of the proposed classification rather than an exhaustive inventory. Each finding holds under the hypotheses established in the corresponding sections. The open questions identify directions in which the same methodology can be applied further.\\end{minipage}",
+  "cells": [
+   {
+    "domain": "Event",
+    "question": "Determination",
+    "guiding_question": "What do the available local data determine?",
+    "finding": "The unrestricted sky determines the curvature jets through second order. Scalar-invariant readings leave differential information represented by \\(b\\) and \\(F\\).",
+    "open_question": "Which complementary readings suffice on other algebraic strata?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Region",
+    "question": "Determination",
+    "guiding_question": "What becomes determined through persistent identities?",
+    "finding": "On open type D, the Coulomb gradient is recoverable from specified optical readings. Additional differential conditions distinguish Kerr within the established vacuum classification.",
+    "open_question": "Which differential readings distinguish geometries within strict type II?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Transition",
+    "question": "Determination",
+    "guiding_question": "What remains determined as speciality emerges?",
+    "finding": "The isolated curvature amplitude and its gradient remain smoothly recoverable from invariant jets through a regular double-pair merger, even as individual principal directions coalesce.",
+    "open_question": "What replaces the isolated-amplitude reconstruction at higher-multiplicity mergers?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Event",
+    "question": "Visibility",
+    "guiding_question": "Which independent variations does a reading distinguish?",
+    "finding": "At matched type-I events, strain detects all six real half-curl variations; the ordered extreme-wave operators detect none.",
+    "open_question": "Which alternative readings detect the independent differential freedoms?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Region",
+    "question": "Visibility",
+    "guiding_question": "Which variations are excluded by persistent identities?",
+    "finding": "Persistent type D excludes eight complex first-order variations admissible at an isolated type-D event. A repeated direction protects one linear extreme-wave equation.",
+    "open_question": "Which further restrictions follow from a single persistent repeated direction?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Transition",
+    "question": "Visibility",
+    "guiding_question": "Which sensitivities change along the approach to speciality?",
+    "finding": "Optical recovery depends on \\(X\\), not on algebraic separation alone. Strain sensitivity to the free half-curl diminishes. Wave-source suppression depends on differential regularity.",
+    "open_question": "How do optical recovery and differential visibility behave at other mergers of principal directions?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Event",
+    "question": "Stable recovery",
+    "guiding_question": "How accurately can the desired information be reconstructed?",
+    "finding": "The full strain distinguishes every half-curl variation, but its inverse gain scales as \\(1/|w\\zeta|\\).",
+    "open_question": "Which reduced readings retain a uniformly bounded inverse gain towards speciality?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Region",
+    "question": "Stable recovery",
+    "guiding_question": "Can additional observations improve recovery?",
+    "finding": "Under specified regularity and registration conditions, neighbouring stations yield a curvature-gradient uncertainty of order \\(\\sqrt{\\eta}\\).",
+    "open_question": "What are the optimal accuracy and minimal observational requirements?",
+    "pdf_page": 17
+   },
+   {
+    "domain": "Transition",
+    "question": "Stable recovery",
+    "guiding_question": "Does recovery remain uniformly stable towards speciality?",
+    "finding": "Single-event principal-ray readings admit no uniform modulus of gradient recovery through merger. Additional regional information restores uniform control on specified classes.",
+    "open_question": "Can stable recovery be established without the present relative shear and opening-control hypotheses?",
+    "pdf_page": 17
+   }
+  ]
+ }
+}

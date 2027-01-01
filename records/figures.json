@@ -1,0 +1,95 @@
+{
+ "figures": [
+  {
+   "number": "1",
+   "caption_tex": "From a light pencil to a tidal sky. Panel (a) shows one calibrated launch: a light ray leaves an event with null tangent \\(k=\\alpha\\bar\\alpha\\), and the oriented screen and the ray spinor are parallel transported along it; the signed complex tide is Eq.~\\eqref{eq:sky-start}. Panel (b) shows the calibrated tidal sky for all launch directions at one event of a type-I vacuum: the equal-area map gives the magnitude of the tide for equal-energy launches, its four open circles are the principal directions, where the transverse tide is zero, and the three small screen discs at tilted launches show the positive (solid) and negative (dashed) tidal axes at fixed drawing length. Panel (a) is schematic geometry, not a spacetime embedding (Section~\\ref{sec:firstsky}).",
+   "label": "fig:skyflow",
+   "pdf_page": 12,
+   "source_file": "figures/fig01.tex"
+  },
+  {
+   "number": "2",
+   "caption_tex": "A classification that generates questions. One path through the three-by-three classification of Table~\\ref{tab:map}. The half-curl \\(F=(\\dd b)^-\\) is an independent differential freedom at an event (Theorem~\\ref{thm:free}). At matched type-I events the strain has real rank 6 and each ordered extreme-wave operator has rank 0 for its variations (Table~\\ref{tab:visibility}). At fixed regular data the strain difference is an invertible multiple of the half-curl difference \\(f=\\delta_\\ast F\\), with \\(\\|\\delta_\\ast S\\|=\\tfrac{|w\\zeta|}{9}\\|f\\|\\) (Section~\\ref{sec:typeI-strain}, Theorem~\\ref{thm:strain}). The transition cell follows this gain along an approach with \\(|w\\zeta|\\to0\\), where the inverse gain diverges; it does not assert a new theorem. The question at the bottom is posed, not answered.",
+   "label": "fig:path",
+   "pdf_page": 18,
+   "source_file": "figures/fig02.tex"
+  },
+  {
+   "number": "3",
+   "caption_tex": "What scalar invariants leave free. Each square is one independent complex component of the tide \\(T\\) and its first two affine derivatives \\(T'\\), \\(T''\\) on the regular type-I chart, at fixed lower data, giving \\(5=2+3\\), \\(12=8+4\\) and \\(21=9+9+3\\) components (Eq.~\\eqref{eq:hierarchy}). Filled squares are scalar data (\\(I,J\\), \\(\\dd I,\\dd J\\) and the trace-free Hessians \\((\\nabla^2 I)_{\\rm TF}\\), \\((\\nabla^2 J)_{\\rm TF}\\)); outlined squares are the complement at that order (the frame, \\(b\\), and \\(F=(\\dd b)^-\\), whose three complex components are six real; Theorem~\\ref{thm:free}). The diagram counts compatible event data. The analytic realization uses a constraint solve off a noncharacteristic surface and local vacuum evolution (Appendix~\\ref{app:germs}).",
+   "label": "fig:freedom",
+   "pdf_page": 21,
+   "source_file": "figures/fig03.tex"
+  },
+  {
+   "number": "4",
+   "caption_tex": "Two routes to algebraic speciality. (a) The same type-I quartic at $t=1/2$ branches to type~II through closure of one pair of roots and to type~D through closure of both pairs. All three Mollweide skies use a common magnitude scale. The arrows compare algebraic data in families at an event. (b) In the indicated section of the complex local model $P=(z-z_c)^2-\\varepsilon$ with fixed $z_c$, the roots $z-z_c=\\pm\\sqrt{\\varepsilon}$ (solid) approach $z_c$ with square-root separation, so tracking a simple zero divides by $P_z$, with $|P_z|=2\\sqrt{\\varepsilon}\\to0$. The stationary point $z-z_c=0$ (dashed) has $P_{zz}=2$, which stays nonzero at a nonflat double zero (Section~\\ref{sec:sky-wave} and Eq.~\\eqref{eq:sky-stationary}). Curves are computed from the model.",
+   "label": "fig:merger",
+   "pdf_page": 26,
+   "source_file": "figures/fig04.tex"
+  },
+  {
+   "number": "5",
+   "caption_tex": "Identical curvature, different optical recovery. The two analytic vacuum families of Proposition~\\ref{prop:bridge} have the same Weyl tensor at the marked event for every $\\epsilon$ and approach the same Schwarzschild geometry. (a) The largest bending of the four principal rays and (b) the shear modulus, against the algebraic splitting $|\\zeta|$ on logarithmic axes; first family solid, second family dashed. The lines are the leading-order terms of the event data listed after Proposition~\\ref{prop:bridge} and are not normalized. At leading order the ratio of the two families is $8/|\\zeta|$ for both the bending and the shear, about $8000$ at $|\\zeta|=10^{-3}$. The proposition states the orders $|X|\\asymp|\\zeta|$ and $|\\zeta|^2$ for the covector $X$.",
+   "label": "fig:bridge",
+   "pdf_page": 28,
+   "source_file": "figures/fig05.tex"
+  },
+  {
+   "number": "6",
+   "caption_tex": "When one station cannot distinguish the geometry. (a) A short step along $l$ followed by one along $n$, and the same steps in the reverse order, do not close; their projected endpoint gap per product of step lengths gives $B=\\mathrm{proj}_{\\rm scr}[l,n]$ to leading order. The drawing is a projected leading-order schematic, not a closed planar loop in spacetime. The screen reading combines the length of $B$ across itself with the signed turn of its direction along itself, $N\\log|B|+\\omega_{\\rm scr}(E)=g([B,N],E)/|B|$, with $E=B/|B|$ (Eq.~\\eqref{eq:screen} and Appendix~\\ref{sec:alternative-read}). On an open type-D patch, the calibrated ratios $T'/T$ along four off-axis rays with nonzero tide, whose real null tangents span spacetime, give the same gradient by Eq.~\\eqref{eq:sky-charge}. (b) The two accelerating limits $R=1,2$ have the same bracket length $|B|=2$ at the marked event; the local tangent lines have slopes $N|B|=-2$ and $-8$ (Section~\\ref{sec:twoevents}). They are tangent profiles, not full curves. The magnitude slopes of $\\log|\\Psi_2|$ along $N$ are $-3$ and $-12$, whose difference is $-9$, and the mass readings are $\\Kerr_1=5$ and $\\Kerr_2=65$.",
+   "label": "fig:matched",
+   "pdf_page": 32,
+   "source_file": "figures/fig06.tex"
+  },
+  {
+   "number": "7",
+   "caption_tex": "A double zero is not a regional identity. (a) At an isolated nonflat type-D event the first vacuum curvature derivative has twelve complex components: the four of the Coulomb gradient $\\dd\\Psi_2$ and eight further ones, which the angular residual $T'-\\tfrac53\\,T\\,k(\\log\\Psi_2)$ distinguishes. In the grouping of Appendix~\\ref{app:sky-acquisition}, the spinor-charge drift measures four complex components, the two principal-ray slopes two further ones, and two remain, which two off-axis tidal readings supply. (b) On an open vacuum type-D region the eight further components vanish (Proposition~\\ref{prop:charge} and the text after it) and only the Coulomb gradient remains. The diagram is a count of components, not a literal basis of all spinor slots.",
+   "label": "fig:charge",
+   "pdf_page": 37,
+   "source_file": "figures/fig07.tex"
+  },
+  {
+   "number": "8",
+   "caption_tex": "The same differential freedom, different visibility. (a) For either real vector field $V=\\Real Z$ or $\\Imag Z$, a connecting vector $v$ is transported with $[V,v]=0$ (Section~\\ref{sec:typeI-strain}); the flow lines are schematic. (b) The six real variations $f=\\delta_\\ast F$ of the free half-curl at matched regular type-I events are distinguished by the full strain and by the full angular $T''$, but not by $\\dd Z^\\flat$, $\\omega(Z)$, $\\dd\\Kerr$ or by either ordered extreme-wave operator (Theorem~\\ref{thm:strain}, Table~\\ref{tab:visibility}). The bars count real rank, not response magnitude; the strain response to a fixed variation scales by $|w\\zeta|/9$ in the Euclidean norm of the registered components.",
+   "label": "fig:strain",
+   "pdf_page": 39,
+   "source_file": "figures/fig08.tex"
+  },
+  {
+   "number": "9",
+   "caption_tex": "Two optical rows, different restrictions. Top: the explicit wave potential $V=3\\det M$ of Eq.~\\eqref{eq:waveV} is the determinant of the two optical rows $(\\kappa,\\sigma)$ and $(\\lambda,\\nu)$, so it vanishes whenever the rows are proportional, whereas the full Killing-spinor obstruction vanishes only when both rows vanish (Proposition~\\ref{prop:projection}). Left: a rank-one matrix with all four entries nonzero has $\\det M=0$ and the defect survives; this is an algebraic schematic only, not an asserted vacuum solution. Middle and right: on a persistent open vacuum type-II region one row vanishes and the repeated ray protects the aligned extreme equation $T_0^{\\rm D}\\dot\\Psi_0=0$; on a persistent open vacuum type-D region both rows vanish and both extreme equations $T_i^{\\rm D}\\dot\\Psi_i=0$ are protected (Proposition~\\ref{prop:protect}).",
+   "label": "fig:wave-sides",
+   "pdf_page": 42,
+   "source_file": "figures/fig09.tex"
+  },
+  {
+   "number": "10",
+   "caption_tex": "Small amplitude need not mean a small source. (a) The elementary cosine scaling model $u_N=N^{-2}\\cos Nx$ is illustrative only: amplitude and slope tend to zero with $N$ while $u_N''(0)=-1$. (b) The exact principal contribution $-2\\partial_x^2U=N^{2-m}$ at $(a,t,x)=(1,1,0)$ for the registered Gowdy witness of Appendix~\\ref{app:sky-gowdy} (Eq.~\\eqref{eq:sky-launch}), plotted for $m=2,3,4$ and $N=1,2,4,8,16$ on logarithmic axes; $m=2$ leaves an order-one value. The bound of Theorem~\\ref{thm:source} is quoted for comparison. The plotted term is only the principal part of the source, which also contains a remainder (Eq.~\\eqref{eq:sky-witness}); it is not the full source and not a waveform error.",
+   "label": "fig:sky-sharpness",
+   "pdf_page": 44,
+   "source_file": "figures/fig10.tex"
+  },
+  {
+   "number": "11",
+   "caption_tex": "When the suppressed geometry re-enters: the ordinary Taylor coefficients about an open principal vacuum type-D background. Each row gives the right-hand-side contribution to $T_i^{[0]}\\Psi_i^{[n]}$ at order $n$, as displayed in Section~\\ref{sec:beyond-linear} and Eq.~\\eqref{eq:wave-recursion}: the changing propagation geometry can first contribute at second order, and the explicit optical potential can first contribute at third order. The lower panel restates the comparison made there for stationary Kerr parameter perturbations (Appendix~\\ref{app:wave-calculation}): adding a mass or spin tangent to a radiative first-order perturbation preserves its first-order extreme fields and optical coefficients but changes the second-order propagation source.",
+   "label": "fig:hierarchy",
+   "pdf_page": 46,
+   "source_file": "figures/fig11.tex"
+  },
+  {
+   "number": "12",
+   "caption_tex": "Two differential readings distinguish local Kerr. (a) The normalized mass reading $M^{2/3}\\Kerr$ of Eq.~\\eqref{eq:mass} for the static vacuum C-metric at $A_{\\rm acc}M=0.10$, computed from the exact expression of Appendix~\\ref{app:chiral} on the real curvature branch $w=r/(M^{1/3}\\Omega)$, for $\\cos\\theta=0$ and $\\cos\\theta=2/5$, against the constant Kerr value $1$ of Section~\\ref{sec:kerr-evaluation}; it varies across the patch even though the aligned Killing spinor exists. (b) The sign of $Q=\\Real[(k(w))^2]$ of Eq.~\\eqref{eq:ray} on a repeated real null ray, in the complex plane of $k(w)$; the marker positions and directions are schematic, and the signs refer to a fixed cube-root sheet. The summary lists, for each witness of Table~\\ref{tab:matrix}, whether $\\Kerr$ is a positive constant and the ray sign (Proposition~\\ref{prop:atlas}); only Kerr passes both tests. Theorem~\\ref{thm:kerr} uses the stated normal forms.",
+   "label": "fig:kerr-test",
+   "pdf_page": 51,
+   "source_file": "figures/fig12.tex"
+  },
+  {
+   "number": "13",
+   "caption_tex": "Two tilted readings complete the first jet. At a nonflat type-D event, after the ten complex components supplied by the other readings are subtracted, the two slots $s_{0\\,1'}$ and $s_{5\\,0'}$ remain. (a) Looking along a repeated principal axis, the two equatorial launch directions have spinors $(1,1)/\\sqrt2$ and $(1,i)/\\sqrt2$ in the same registered dyad. (b) Their residuals $\\Upsilon_1^{\\rm rem}$ and $\\Upsilon_2^{\\rm rem}$ are the combinations of $s_{0\\,1'}$ and $s_{5\\,0'}$ printed in Appendix~\\ref{app:sky-acquisition}, and the two displayed relations invert them; both singular values of the map are $1/\\sqrt{32}$ in these component norms. Uncertainty in those ten readings and in screen and angular registration must be propagated separately.",
+   "label": "fig:tilted",
+   "pdf_page": 109,
+   "source_file": "figures/fig13.tex"
+  }
+ ]
+}

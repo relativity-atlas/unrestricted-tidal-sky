@@ -1,0 +1,548 @@
+{
+ "cards": {
+  "letter-corollary-1": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{cor:fails}\nFor a generic analytic vacuum germ in the topologies of Theorem~\\ref{thm:main}(iii), $S_N$ is not a gradient and admits no nonvanishing local $C^1$ integrating factor.\nNor does it admit a three-scalar representation $S_N=F_1\\,dI+F_2\\,dJ+F_3\\,d\\psi$ near the point, Eq.~(\\ref{eq:tsp}), with $\\psi$ any $C^2$ complex function and $F_1$, $F_2$, $F_3$ holomorphic functions of the values $(I,J,\\psi)$.\n$S_N$ has maximal Darboux class four.\nThe corresponding generic conclusions hold for $\\tilde S$ and, on every transverse branch, for $b$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "b884d83c9eea6ad17e1eb3762c6fad3a63b27362b51c25b25d4d2aff622fade1"
+   }
+  ],
+  "letter-corollary-2": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{cor:onejet}\nConsider the analytic vacuum germs whose curvature one-jet at a point lies in an open set containing the jet at the Brill--Lindquist origin.\nNo rule writes $S_N$, on every one of them, in the form (\\ref{eq:sum}) with finitely many natural scalars $h_a$ that are $C^1$ as functions on the space of curvature one-jets, complex conjugates allowed, and coefficients $f_a$ given by functions of that jet."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "55694730d8d399c4105b75b755ad22e110740d3e07f22bd9496e70e785f3e568"
+   }
+  ],
+  "letter-proposition-1": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:wit}\nLet $p$ and $p'$ be the two points of the Brill--Lindquist witness defined in Sec.~\\ref{sec:wit}.\n(a) At each $q\\in\\{p,p'\\}$, $\\Omega_1$ is nonzero, hence $d(\\mu S_N)(q)\\ne0$ for every $C^1$ function $\\mu$ with $\\mu(q)\\ne0$: $S_N$ has no local integrating factor near either point.\n(b) At each $q\\in\\{p,p'\\}$, $\\Omega_2$ is nonzero, so for every $C^2$ complex function $\\psi$, $S_N$ is not of the form (\\ref{eq:tsp}) near $q$: there is no three-scalar representation with holomorphic coefficients near either point.\n(c) The forms $d\\tilde S\\wedge d\\tilde S$ and, on every branch, $\\Omega_3$ are nonzero at $p$ and $p'$ as well."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "f0db12a83d72c5e778395cceb9de71d14d98118d6fd2cd4e8ad89990dfdc7f4a"
+   }
+  ],
+  "letter-proposition-2": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:boundary}\nLet a vacuum type-I region carry an abelian two-parameter isometry group acting orthogonally transitively on two-dimensional non-null orbits, so that locally\n\\begin{equation}\ng=g_{AB}(x)\\,dx^A dx^B+\\gamma_{ij}(x)\\,dy^i dy^j.\\label{eq:ot}\n\\end{equation}\n(a) Then, in the coordinates of (\\ref{eq:ot}), $S_N$ and, at regular points, $\\tilde S$ and on each branch $b$ have no component along $dy^i$ and depend on $x$ only.\n(b) Hence $\\Omega_1$, $\\Omega_2$ and $S_N\\wedge dI\\wedge dJ$ vanish identically, and likewise for $\\tilde S$ and $b$ at regular points.\n(c) If the germ is real-analytic and $dI\\wedge dJ\\ne0$ at $p$, then near $p$\n\\begin{equation}\nS_N=a(I,J)\\,dI+c(I,J)\\,dJ,\\label{eq:ac}\n\\end{equation}\nwith $a$, $c$ holomorphic functions of the values $(I,J)$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "b951c206f04946210939bfa02436d37337c83d852a9dada4b445c07b6f61816b"
+   }
+  ],
+  "letter-theorem-1": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{thm:main}\nLet $S_N$ denote the covector of Sec.~\\ref{sec:set} on the regular Petrov type-I region of a real-analytic vacuum spacetime, and let $b$ denote the geodesic and shear-defect covector of the curvature-selected transverse frame on each of its three branches.\n\n\\emph{(i) Analytic dichotomy.}\nOn a connected real-analytic vacuum spacetime, each of the two differential obstruction forms $\\Omega_1$ and $\\Omega_2$ either vanishes identically on the type-I region or is nonzero on an open dense subset of the spacetime.\n\n\\emph{(ii) Exact vacuum realization.}\nBoth forms are nonzero on open dense subsets of a connected neighbourhood of the initial hypersurface in the real-analytic vacuum development of the three-center Brill--Lindquist data specified in Sec.~\\ref{sec:wit}.\n\n\\emph{(iii) Genericity.}\nAmong germs of analytic vacuum metrics at a point, the simultaneous nonvanishing of $\\Omega_1$, $\\Omega_2$, $d\\tilde S\\wedge d\\tilde S$ for the rescaled covector $\\tilde S$ of Sec.~\\ref{sec:set}, and $\\Omega_3$ on all three transverse branches is open and dense in the $k$-jet topology for every $k\\ge4$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "3ff0d4571a40f4edca6fa092260293a3bb6836ab28f1c8977d0b6a9ad36945fd"
+   }
+  ],
+  "uts-classification-1": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{fw:cells}\nWe propose to organize the properties of vacuum speciality by the data that decide them. An \\emph{event} supplies a value of the curvature and its derivatives. A \\emph{region} supplies a vacuum field satisfying identities at every point of an open set. A \\emph{transition} supplies a family on which frames, observations and errors can be compared as directions merge."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "c7faa2181e64bd3bf2456fd3c9da63ff83e000d96897acab04f22c6047e40936"
+   }
+  ],
+  "uts-corollary-6": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{cor:clusters}\nUnder the hypotheses of Theorem~\\ref{thm:regional} for both marked rays, take a sequence of such Ricci-flat metrics on a common region whose defects (the combined bending and shear of each marked ray, the quantity bounded by $\\epsilon$ in Theorem~\\ref{thm:regional}) tend to zero locally uniformly on both marked simple loci, with the separation of the two marks and the Weyl floor (the positive lower bound on the central Weyl quartic norm in Theorem~\\ref{thm:regional}) holding throughout and uniform along the sequence, and with metrics and observers precompact in $C^{j+4}_{\\rm loc}\\times C^{j+3}_{\\rm loc}$, $j\\ge2$, with nondegenerate limits. Then every metric cluster limit is vacuum type~D."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "3d299670113ed62594fdfd0db270c648bcc9bfeb0730669fc60e997b65d1750f"
+   }
+  ],
+  "uts-lemma-C.1": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{lem:realization}\nLet a real-analytic Ricci-flat seed be given near the event. Every admissible vacuum curvature jet of the next order that is compatible with the lower jet of the seed, that is the jet of the seed plus a tensor symmetric in its derivative slots, an algebraic curvature tensor in the others, satisfying the second Bianchi identity and trace-free, is the curvature jet at the event of a real-analytic Ricci-flat metric with the same lower metric jet; when the seed and the prescribed jet depend analytically on a parameter, so does the metric near each value of the parameter, and it equals the seed wherever the prescribed jet is the seed's own."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "bb17fe8319ed28e9db5cb5e57bd6dc7a6d2e4e66666a9bffc9d39a03a4deed7b"
+   }
+  ],
+  "uts-lemma-F.1": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{lem:lipschitz}\nFix $\\mathsf K,C\\ge1$ and $\\mathsf c_\\times,\\mathsf c_S\\in(0,1]$. Let $\\mathcal D$ consist of compatible records (smooth vacuum, transverse frame with $\\Psi_1=\\Psi_3=0\\ne\\Psi_2$, axis tetrad fixed by the registration) with, at the event considered, $1-|h|^2|k|^2\\ge\\mathsf c_\\times$, $|S|\\ge\\mathsf c_S$, the relative shear bounds, $|4\\gamma+2\\mu|+|4\\epsilon+2\\rho|\\le C$, and every datum below bounded by $\\mathsf K$, where $M_{st}=g(r_s,p_t)$ and $q_{st}=q_{r_sp_t}$ for the sibling representatives above. At order $0$: $h,k$; $S_r,S_p,G_r,G_p$ and $h^4kG_p^{\\rm odd}$, $k^4hG_r^{\\rm odd}$, $h^4kS_p^{\\rm odd}$, $k^4hS_r^{\\rm odd}$; the trace means in the transported screens; $g(q_{st},m)$, $g(r_s,B_{p_t})$, $g(p_t,B_{r_s})$, $M_{st}$, and the screen rotation $\\beta-\\bar\\alpha$. At order $1$: $\\Delta\\Sigma_\\sigma$, $D\\Sigma_\\lambda$ with $\\Sigma_\\sigma=S_r-h^4kG_p^{\\rm odd}$, $\\Sigma_\\lambda=S_p-k^4hG_r^{\\rm odd}$; $\\Delta,D$ of $h^2,k^2$; the $m$-derivatives of the order-0 bracket data, of $h,\\bar h,k,\\bar k$, and the ray derivatives $r_s(M_{st}),p_t(M_{st})$. At order $2$: $\\delta\\,r_s(M_{st})$, $\\delta\\,p_t(M_{st})$ (second jets of the cross inner products). The bracket data may be replaced by $S$ and $\\eth S$. Then there is $L=L(\\mathsf K,C,\\mathsf c_\\times,\\mathsf c_S)$ such that for all $\\mathcal R,\\mathcal R'\\in\\mathcal D$ and each component,\n$|(\\dd\\log\\Psi_2)_a(\\mathcal R)-(\\dd\\log\\Psi_2)_a(\\mathcal R')|\\le L\\sum_i|d_i(\\mathcal R)-d_i(\\mathcal R')|$, the sum running over the data $d_i$ listed. $L$ does not depend on $\\min(|h|,|k|)$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "591512ac06858df4b34f0b2a314e79a2f67d330b5c2119fc6552480ee0211bf4"
+   }
+  ],
+  "uts-lemma-F.2": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{lem:array}\nOn the class of Appendix~\\ref{app:station-data}, let $H,K$ have $C^5$ norms at most $\\mathsf K_H$ uniformly in $t\\in[0,t_0]$, and let the chart components of the axis tetrad and the spin coefficients have uniform $C^4$ bounds. A record is $\\eta$-compatible with a measurement set $(\\mathsf m_j(y))$ on the stencil $\\{x_0,\\,x_0\\pm se_A,\\,x_0+s(\\pm e_A\\pm e_B)\\}$ if every reading $\\mathsf f_j$, the chart components of the axis tetrad included, satisfies $|\\mathsf f_j(y)-\\mathsf m_j(y)|\\le\\eta$ at every stencil point $y$.\nFor $s=\\eta^{1/4}$ and $\\eta\\le\\eta_0$ (the stencil inside the box), the chart components at $x_0$ of the gradients of all $\\eta$-compatible records of the class form a set of diameter at most $C_*\\sqrt\\eta$, where $C_*$ depends only on the constant $L$ of Lemma~\\ref{lem:lipschitz}, the numbers of data of each order, the uniform $C^3,C^4$ bounds $\\mathsf M_3,\\mathsf M_4$ of the readings and the $C^1$ bounds of the chart components of the axis tetrad."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "a149b93beebaad972fb4c94a58bf5d4d70960880f885c9e60112d3470ea0e3c0"
+   }
+  ],
+  "uts-proposition-1": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:sky}\nAt an event of a vacuum spacetime, with the known affine and screen weights removed, the calibrated tide and its first two affine derivatives are angular polynomials of the bidegrees above. With lower orders fixed they carry 5, 12 and 21 independent complex curvature components \\cite{skyjets}, \\cite[Vol.~1, Sec.~5.10]{pr1}, and ideal values on an open sky patch determine them \\cite[Sec.~5.1]{friedrich13}. The zeros of a nonzero Weyl quartic, with multiplicities, determine it up to one complex factor; one calibrated tide away from the zeros fixes that factor."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "3fbaa3819df392b32e82fd3ccd3812960ebb34b042a68915d520c193c672122e"
+   }
+  ],
+  "uts-proposition-10": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:spinor} The outer dyad components require the two axes to be geodesic and shear-free, so the optical coefficients $\\kappa,\\sigma,\\lambda,\\nu$ must all vanish. The coefficient $\\kappa$ here is distinct from the spinor $\\kappa_{AB}$. The middle components prescribe the four directional derivatives of $w$. On the symmetric transverse chart the vacuum Bianchi equations give these derivatives in a single line,\n\n\\begin{equation}\n -\\frac{\\dd w}{w}=\\frac{\\dd\\Psi_2}{3\\Psi_2}\n                 =A-\\frac{\\zeta}{3}b .\\label{eq:covector-slope}\n\\end{equation}\n\nThe power $-1/3$ absorbs the factor of three in the Bianchi equations. When $b=0$ the middle components vanish as well. Thus the four optical coefficients give the full obstruction for this candidate (Appendix~\\ref{app:symmetry-calculation})."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "5583352baab61f2578dfa895b6d0b34d018b0958363a5f39c6d461e5bb77a446"
+   }
+  ],
+  "uts-proposition-11": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:charge}\nOn an open vacuum type-D region,\n\\begin{equation}\n T'=\\tfrac53\\,T\\,k(\\log\\Psi_2).\\label{eq:sky-charge}\n\\end{equation}\nFour nonzero off-axis tides and their calibrated affine slopes, whose real null tangents span spacetime, determine the four components of \\(\\dd\\log\\Psi_2\\). A principal beam is dark and supplies no ratio."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "a4ce3d8faa3428dbb00a34999febf8355d7add14f016d8e7b63a9de01a7a140a"
+   }
+  ],
+  "uts-proposition-12": [
+   {
+    "content": {
+     "macros": {
+      "\\Imag": {
+       "args": 0,
+       "body": "\\operatorname{Im}"
+      },
+      "\\Kerr": {
+       "args": 0,
+       "body": "\\mathcal K"
+      },
+      "\\Real": {
+       "args": 0,
+       "body": "\\operatorname{Re}"
+      },
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:mass}\nOn an open connected nonflat vacuum type-D patch, in the principal dyad with $\\varepsilon(l,n,m,\\bar m)=-i$ and on a fixed sheet, the divergence $Z_{AA'}=\\nabla^B{}_{A'}\\kappa_{AB}$ is a possibly complex Killing vector \\cite{hs73b}, \\cite[Prop.~6.7.17]{pr2}. Its bilinear norm satisfies $g(Z,Z)=-g^{-1}(\\dd w,\\dd w)$. With $\\omega(Z)=\\iota_Z\\star\\dd Z^\\flat$ and the chirality of Appendix~\\ref{app:chiral}, the vacuum commutator gives (Appendix~\\ref{app:chiral})\n\n\\begin{align}\n \\dd\\!\\left(2/w+g(Z,Z)\\right)&=i\\,\\omega(Z),\\label{eq:chiral}\\\\\n \\Kerr=\\Real\\!\\left[2/w-g^{-1}(\\dd w,\\dd w)\\right],\\qquad\n             \\dd\\Kerr&=-\\Imag\\omega(Z).\\label{eq:mass}\n\\end{align}"
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "85f5a525da3a24c4c155661ba484ef973edb3b08dd069f6efff5ad1a077e9055"
+   }
+  ],
+  "uts-proposition-14": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:extremes}\nAt a nonflat type-D event let the Weyl quartic be the square $Q^2$ of a quadratic $Q$ with two distinct zeros, and fix a registered principal dyad. Evaluating a varied sky at the two zeros of $Q$ reads precisely the two complex components transverse to the type-D locus; in that dyad they are $\\dot\\Psi_0,\\dot\\Psi_4$ \\cite{skysplit}."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "e74b95089c8591d97c93f2089b222f65a1e9738a29405cf10a4a5811145d6354"
+   }
+  ],
+  "uts-proposition-15": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:projection}\nChoose a smooth transverse tetrad with $\\Psi_1=\\Psi_3=0$, $\\Psi_2\\ne0$, on an open vacuum region, and fix the residual spin and boost for comparisons. The extremes $\\Psi_0,\\Psi_4$ may differ; this need not be the symmetric transverse registration used earlier. Let $T_i^{\\rm D}$ denote the ordered Teukolsky expression \\cite[Sec.~II]{teuk} for the unrescaled extreme $i=0,4$, including $-3\\Psi_2$, with coefficients evaluated in the actual geometry. The superscript identifies the ordering inherited from type D. The exact transverse projection in vacuum reads\n\n\\begin{equation}\n T_i^{\\rm D}\\Psi_i=V\\Psi_i,\\qquad\n V=\\tfrac32 b\\cdot b=3(\\kappa\\nu-\\lambda\\sigma),\\qquad i=0,4 .\n \\label{eq:waveV}\n\\end{equation}"
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "7af1e2b95d17d765d8bd66ead2ff8f1c0488ce45ca874eeae799d54a57276965"
+   }
+  ],
+  "uts-proposition-16": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:protect}\nOn an open strict vacuum type-II background choose $l$ along the repeated ray. Goldberg--Sachs sets $\\kappa=\\sigma=0$ and alignment gives $\\Psi_0=0$ throughout the patch. In a vacuum family with transverse dyads, linearizing \\eqref{eq:waveV} gives the aligned type-II equation $T_0^{\\rm D}\\dot\\Psi_0=0$ \\cite{sw74,typeii}. The terms $(\\dot T_0^{\\rm D})\\Psi_0$ and $\\dot V\\Psi_0$ vanish because the background field and all its spacetime derivatives vanish. The opposite component $\\Psi_4$ survives and can couple to $\\dot V$ and $\\dot T_4^{\\rm D}$ \\cite{typeii}. On an open principal type-D background both rows and both extremes vanish, giving a homogeneous linear equation on each side (Figure~\\ref{fig:wave-sides}). Thus on strict type~II the repeated ray protects the aligned linear extreme equation $T_0^{\\rm D}\\dot\\Psi_0=0$, and on type~D the two repeated rays protect both linear extreme equations."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "504e69b94c81e6b58e7e36cf17c85a8bf5293c07b7497a18756420fedc3af52b"
+   }
+  ],
+  "uts-proposition-18": [
+   {
+    "content": {
+     "macros": {
+      "\\Kerr": {
+       "args": 0,
+       "body": "\\mathcal K"
+      },
+      "\\Real": {
+       "args": 0,
+       "body": "\\operatorname{Re}"
+      }
+     },
+     "statement_tex": "\\label{prop:kerrmass}\nOn every open vacuum type-D patch with $B\\ne0$ and one sheet,\n\\begin{equation}\n \\boxed{\\displaystyle\n \\Kerr=\\Real\\!\\left[\\frac2w+2w^2\\rho\\mu+\n \\frac{w^2}{4}\\left(\\frac{g([B,N],E)}{|B|}-i|B|\\right)^2\\right].}\n                                                                \\label{eq:optmass}\n\\end{equation}"
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "289ad3aa43118b59746229cbb214a47374234d3a9db4ff195b5040c011fb6465"
+   }
+  ],
+  "uts-proposition-19": [
+   {
+    "content": {
+     "macros": {
+      "\\Imag": {
+       "args": 0,
+       "body": "\\operatorname{Im}"
+      },
+      "\\Kerr": {
+       "args": 0,
+       "body": "\\mathcal K"
+      },
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:readout}\nOn a regular Kerr patch, on the matched sheet $w=(-1/\\Psi_2)^{1/3}$, the mass reading gives $|M|=\\Kerr^{-3/2}$. On a region identified as Kerr, in the same normalization, the angular part of $w$ gives\n\\[\n a^2=\\frac{(\\Imag w)^2}{\\Kerr}\n      -\\frac{|w|^2}{\\Kerr^2}\\,g^{-1}(\\dd\\Imag w,\\dd\\Imag w).\n\\]"
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "0a9550cbbdc3b439fe2ee2e653cc243c15e4974d87f93c5aa078e489d68cbdf6"
+   }
+  ],
+  "uts-proposition-21": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:atlas}\nOn the witness patches and sheets of Appendix~\\ref{app:matrix} the entries of Table~\\ref{tab:matrix} hold. The C-metric passes the ray test alone, the throat and the plane-exchanged vacuum pass the mass test alone, and Kerr passes both; equal entries do not imply local isometry."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "a5a72aec0a80ce1edc006ad7628f92651d71ba33fc6565e71e8cbbdf88a76df5"
+   }
+  ],
+  "uts-proposition-22": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:bridge}\nTake the time-symmetric vacuum initial data \\(h=u^4\\delta\\), \\(K_{ij}=0\\) with\n\\[\n u=1+1/r+\\epsilon(x^2-y^2)(1+r^{-5})+d(x^2-y^2)(z-1),\\qquad d\\in\\{\\epsilon,\\epsilon^2\\},\n\\]\nat the marked point \\(p=(0,0,1)\\), and their local analytic vacuum developments. For every small \\(\\epsilon\\) the two families have the same Weyl tensor at \\(p\\): strict type~I for \\(\\epsilon\\ne0\\), with \\(\\zeta=8\\epsilon\\) in the symmetric transverse frame, and nonflat type~D at \\(\\epsilon=0\\), where the metric is Schwarzschild. The hypothesis \\(|b|+|\\dd\\zeta|=o(\\sqrt{|\\zeta|})\\) of Theorem~\\ref{thm:rate} holds on both families. On the first family (\\(d=\\epsilon\\)), for the unit-energy rays of the registered observer $U=(l+n)/\\sqrt2$, with screen orthogonal to it (in the frame of Appendix~\\ref{app:rate} the orders are the same), the largest bending of the four principal rays at \\(p\\) is of exact order \\(|\\zeta|^{1/2}\\), the shear is of order \\(|\\zeta|\\) and \\(|X|\\) is of order \\(|\\zeta|\\). On the second (\\(d=\\epsilon^2\\)), for the same rays and screens, every bending is \\(O(|\\zeta|^{3/2})\\), every shear is \\(O(|\\zeta|^2)\\) and \\(|X|\\) is of order \\(|\\zeta|^2\\)."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "34ba8e2f079a77e13ffc2a9b0cac06f1cc8d6328c0bc26cc09a3e5b818392035"
+   }
+  ],
+  "uts-proposition-23": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:absolute}\nOn an open principal vacuum-D chart, Eq.~\\eqref{eq:absolute} holds wherever $\\mu\\pi\\ne0$. On an open $\\tau=\\pi=0$ stratum with $\\mu\\ne0$ the undivided equation gives $\\Psi_2=-\\rho(\\mu+\\bar\\mu)-\\Delta(\\rho\\mu)/\\mu$; this includes ordinary Schwarzschild."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "a3f21c1e7c471cabaf66c8e20e747d0f40c58a326fba338c0dc9c4b973910201"
+   }
+  ],
+  "uts-proposition-24": [
+   {
+    "content": {
+     "macros": {
+      "\\Imag": {
+       "args": 0,
+       "body": "\\operatorname{Im}"
+      }
+     },
+     "statement_tex": "\\label{prop:uniq}\nOn an open connected vacuum type-D patch with $\\Psi_2\\ne0$, in a principal dyad and with the identities of \\cite[Eqs.~(21), (28), (35)]{edgar} as input, Eq.~\\eqref{eq:product} holds wherever $\\rho\\mu\\ne0$. Wherever also $\\Imag\\rho\\ne0$, the screen derivative of $\\rho\\mu$ and $S=\\tau+\\bar\\pi$ determine $\\tau$, and $\\bar\\pi=S-\\tau$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "9ce97f68d4c9184dbebf96afa91a4dd286097ef75f91feea1c674b3540f0bd5e"
+   }
+  ],
+  "uts-proposition-25": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:dense-stations}\nIf compatible smooth vacuum geometries agree on the full normalized optical readings at a dense set of resolved, spanning type-I stations in the same physical registration, the logarithmic gradient of the isolated amplitude determined there agrees by continuity at a nonflat type-D merger in their closure, on the matched simple eigenvalue branch through it."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "7fb1216ec1512528d14e60554dc8ee019674b0bdfb5bf6360269da136d484acc"
+   }
+  ],
+  "uts-proposition-26": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:record-inverse}\nOn the class of compatible records described above under relative control of the shears, the error in each component of $\\dd\\log\\Psi_2$ is bounded by a chart-dependent constant times the sum of the specified absolute data errors, independent of the minimum nonzero opening."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "e13b7ac53a595cc76bc4f9db4fc415af7a03621ed08362719278c04246612bda"
+   }
+  ],
+  "uts-proposition-27": [
+   {
+    "content": {
+     "macros": {
+      "\\Imag": {
+       "args": 0,
+       "body": "\\operatorname{Im}"
+      },
+      "\\Real": {
+       "args": 0,
+       "body": "\\operatorname{Re}"
+      }
+     },
+     "statement_tex": "\\label{prop:bianchi-ix}\nIn diagonal vacuum Bianchi IX let $c$, $\\psi$, $Y$, $x_0$ and $v$ be as above. At $x_0$ the constraint holds, $c=0$; the point is strict type~I with $Q(x_0)=(-2+i,-2-4i,4+3i)$; $\\operatorname{rank}DY=5$; and $DY(v)=0$, $D\\ddot\\psi(v)=55397-56871i$, $D\\Real I(v)=-3099$, $D\\Imag I(v)=17607$. By the implicit function theorem there are actual nearby vacuum data with matching registered extremes and first rates everywhere on their slices, and different accelerations. The matched variation $(-3099,17607)$ of $(\\Real I,\\Imag I)$ and the variation $(269,-42)$ of a unit proper-time shift have determinant $-4606125$, and $\\det D(Y,\\Real I)=15495/4$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "4a9706ed2f81f2e2cbf2cbf5a32bead70950bfff851dec27e70ccb3807c2a5c8"
+   }
+  ],
+  "uts-proposition-3": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{prop:root}\nIn a transverse frame $I=3\\Psi_2^2+\\Psi_0\\Psi_4$ and $J=-\\Psi_2^3+\\Psi_2\\Psi_0\\Psi_4$. Eliminate the product of the extreme amplitudes and differentiate to obtain\n\\begin{equation}\n 4\\Psi_2^3-I\\Psi_2+J=0,\\qquad\n \\dd\\Psi_2=\\frac{\\Psi_2\\,\\dd I-\\dd J}{12\\Psi_2^2-I}.          \\label{eq:isolated}\n\\end{equation}\nThe quotient holds wherever $12\\Psi_2^2-I=9\\Psi_2^2-\\Psi_0\\Psi_4\\ne0$. At nonflat type~D and at strict type~II, with $\\Psi_2$ the simple root, the roots of the cubic are $\\Psi_2,-\\Psi_2/2,-\\Psi_2/2$, so $I=3\\Psi_2^2$, $\\Psi_0\\Psi_4=0$ and the denominator is $9\\Psi_2^2$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "3c30857f5d4965a24a5a79dd5dc45331037eaff04d0ea0eba60fb32b64c7cb53"
+   }
+  ],
+  "uts-proposition-7": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:screen}\nOn an open nonflat vacuum type-D region, at every event with $B\\ne0$, in this registered screen, the longitudinal entries are those of Eq.~\\eqref{eq:long} and \n\\begin{equation}\n \\boxed{\\quad E(\\log\\Psi_2)=0,\\qquad\n N(\\log\\Psi_2)=\\frac32\\left(\\frac{g([B,N],E)}{|B|}-i|B|\\right).\\quad}\n                                                                    \\label{eq:screen}\n\\end{equation}"
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "cf1a26842b7ac628ece5ba001b6d6d4897a2b98b82c95215c5273c987ddbcdfe"
+   }
+  ],
+  "uts-proposition-8": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:nomod}\nConsider two analytic vacuum families in the same calibrated laboratory frame. At each small positive opening $t$ their marked events have the same four distinct, spanning principal directions, signed shears, twists and bendings, and $\\Psi_2=-1/8$. All six pair brackets agree when each bracket is taken modulo its own two rays and represented by the vector orthogonal to both. The four expansion differences (second family minus first) are $(0,0,3a,-3a)$, where $a=2t/(1+t^2)$. All tend to zero. Yet the logarithmic curvature gradients differ by $-9e^3$, with $e^3$ the third spatial covector of the common frame; at the marked events $e_2=E$ and $e_3=N$ (this $e_3$ is not the axial $e_3$ of Appendix~\\ref{app:sky-axes}). Thus no uniform modulus of continuity can recover the gradient from these single-event readings through merger (Appendix~\\ref{app:observations-B}). The four rays are the $U$-unit representatives of the directions listed there, in the order $(r_+,r_-,p_+,p_-)$ with $p_\\pm$ labelled by the sign of the $e_3$ component.\n\n\\emph{A neighbouring station.} At the limiting events, $t=0$ with radii $R=1,2$, the length of the projected bracket has slopes $N|B|=-2$ and $-8$ along $N$. Move a second station a signed proper distance $s$ along $N$. The difference of the lengths of the screen projections of the means of the four cross-pair quotient brackets of the two families, formed with the four representatives of Appendix~\\ref{app:fourrays}, is\n\\begin{equation}\n |B|_{\\mathrm{mean},2}(s,t)-|B|_{\\mathrm{mean},1}(s,t)\n           =-6s+O(s^2+t^2|s|).                                  \\label{eq:station}\n\\end{equation}\nHence there is a constant $C$ such that this difference $D(s,t)$ satisfies $|D(s,t)|\\ge\\tfrac{11}{2}|s|$ for $|s|\\le1/(4C)$ and $t^2\\le1/(4C)$, uniformly in $t$, while $D(0,t)=0$: a neighbouring measurement distinguishes what the single station cannot."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "cc92e2cf608fdccaf886615383ad426000fe8a6d5943915c994fc07be9372fc5"
+   }
+  ],
+  "uts-proposition-9": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{prop:stations}\nAn ideal station here follows principal directions already identified from the Weyl tensor. It records their signed screen tensors, bendings and cross-pair quotient brackets, and the chart components of the registered axis tetrad, in a common metric frame. On the smooth proportional-opening class in Appendix~\\ref{app:station-data}, let $\\eta$ bound the error in these values in fixed calibration units. With a spacetime stencil of spacing $s\\asymp\\eta^{1/4}$, two compatible records fitting the same measurements have logarithmic gradients within $C_*\\sqrt\\eta$ at an interior station (Appendix~\\ref{app:station-data}). The constant is uniform in the smallest nonzero opening under the stated derivative bounds, registration, relative shear control and lower bounds on the geometric denominators."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "59f0ef85899a0a88e8462f4347fa6c92c64d9046c837563e2847682969ba35a9"
+   }
+  ],
+  "uts-theorem-13": [
+   {
+    "content": {
+     "macros": {
+      "\\Kerr": {
+       "args": 0,
+       "body": "\\mathcal K"
+      },
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{thm:strain}\nCompare two regular type-I events with the same metric, transverse tetrad, Weyl tensor and its first covariant derivative, and Hessians of both curvature amplitudes, on the same sheet with $\\Psi_2\\zeta(9-\\zeta^2)\\ne0$. These hypotheses fix $b$, but the Ricci identities leave a half of its curl free. Write $f=\\delta_\\ast F$ for the difference in this half-curl. The difference in strain is an invertible multiple of $f$,\n\n\\begin{equation}\n \\boxed{\\displaystyle\n \\delta_\\ast S_{ab}=\\frac{w\\zeta}{9} f_{ac}\\mathbb J_b{}^c,\\qquad\n \\delta_\\ast(\\dd Z^\\flat)=0,\\quad\n \\delta_\\ast\\omega(Z)=0,\\quad \\delta_\\ast(\\dd\\Kerr)=0.}\n \\label{eq:realized-strain}\n\\end{equation}\n\nHere $\\mathbb J=\\operatorname{diag}(1,-1,1,-1)$ acts on covector components in the ordered null tetrad $(l,n,m,\\bar m)$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "f96e3efdd8d337612f4ae6c2dc6afc050ea64d46bb256df7e1803f3e211a20b7"
+   }
+  ],
+  "uts-theorem-17": [
+   {
+    "content": {
+     "macros": {
+      "\\src": {
+       "args": 0,
+       "body": "\\mathcal S"
+      }
+     },
+     "statement_tex": "\\label{thm:source}\nOn a buffered patch (a compact spacetime patch inside a larger registered patch with a fixed positive buffer, Appendix~\\ref{app:sky-rate}) with $|\\Psi_2|$ bounded away from zero, if $|U|\\le\\eta$, a uniform spacetime $C^k$ bound on $U$ ($k>2$ an integer) and bounded variations of the normalized operator coefficients (the wave expression normalized by its time--time principal coefficient, and the three coefficient variations bounded in norm by a constant $H$ on the patch, Appendix~\\ref{app:sky-rate}) give an interior source $\\src$ of Eq.~\\eqref{eq:sky-source} of order $\\eta^{1-2/k}$ on the regular dyad chart."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "2b9e9f15a1aeeebb655c9ff7a6bfbd97a98db49d81e009624dc9bf60e52872a2"
+   }
+  ],
+  "uts-theorem-2": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{thm:free}\nAt an event of a Ricci-flat spacetime on the chart \\(\\Psi_2\\ne0\\), \\(\\zeta(\\zeta^2-9)\\ne0\\), with the symmetric transverse frame (\\(\\Psi_1=\\Psi_3=0\\), the remaining spin and boost fixed by \\(\\Psi_4=\\Psi_0\\)) registered on a discrete branch and lower orders held fixed at each order, \\(T\\), \\(T'\\) and \\(T''\\) correspond to the three groups of Eq.~\\eqref{eq:hierarchy} (\\(5=2+3\\), \\(12=8+4\\) and \\(21=9+9+3\\) complex components). At fixed metric, frame, scalar two-jets and \\(b\\), the Ricci identities leave exactly the three complex components of \\(F=(\\dd b)^-\\) free. For every regular real-analytic strict-I vacuum seed (a regular analytic type-I vacuum seed with \\(qeG\\ne0\\), where \\(q=\\Psi_2\\), \\(e=\\Psi_0=\\Psi_4\\), \\(G=9q^2-e^2\\), as in Appendix~\\ref{app:germs}) with a positive-definite noncharacteristic slice (a slice whose metric is positive definite, so that the surface \\(s=0\\) in it is noncharacteristic for the constraint system, Appendix~\\ref{app:germs}), and every prescribed difference $f$ in this half-curl, there is a local real-analytic Ricci-flat metric with that difference; its domain may depend on $f$. The identified metric, frame, full Weyl tensor, first covariant Weyl derivative and both scalar Hessians agree at the event."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "2eadd7e62a00170aae37b1ca45fe55361fc21036040c30bd61e09e173b59af3a"
+   }
+  ],
+  "uts-theorem-20": [
+   {
+    "content": {
+     "macros": {
+      "\\Kerr": {
+       "args": 0,
+       "body": "\\mathcal K"
+      }
+     },
+     "statement_tex": "\\label{thm:kerr}\nConsider a connected, nonflat, four-dimensional Ricci-flat type-D open set covered by one regular chart of the vacuum normal forms of Debever, Kamran and McLenaghan \\cite{dkm,dkmintegration} with fixed constants. Choose one smooth cube-root sheet for $w$. If $\\Kerr$ is a positive constant throughout and one real repeated ray satisfies \\eqref{eq:ray} on the same sheet at one event, then the metric is locally Kerr with real mass parameter $M\\ne0$ of either sign, including the spherical Schwarzschild case. Conversely, on a regular Kerr patch containing an event where a repeated ray changes $r$, the matched sheet gives both readings and $|M|=\\Kerr^{-3/2}$. The result concerns local isometry. Global ADM mass and the black-hole spin bound require additional hypotheses."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "feede72cba43a4a384209e194b69b6b0581029a3301c71f23afaec4b6a76aea1"
+   }
+  ],
+  "uts-theorem-4": [
+   {
+    "content": {
+     "macros": {
+      "\\dd": {
+       "args": 0,
+       "body": "\\mathrm d"
+      }
+     },
+     "statement_tex": "\\label{thm:rate}\nAlong a family or sequence of Ricci-flat metrics on the registered symmetric transverse chart approaching a double-pair merger with distinct limiting axes and \\(\\Psi_2\\ne0\\), assume $|b|+|\\dd\\zeta|=o(\\sqrt{|\\zeta|})$ in the canonical frame component norm, the Euclidean norm of the tetrad components in the registered symmetric transverse frame. Then the bending and shear of \\emph{all four} rays are $o(\\sqrt{|\\zeta|})$ in the registered ray frames if and only if\n\\begin{equation}\n                              |X|=o(|\\zeta|).\n                              \\label{eq:recovery}\n\\end{equation}\nThe equivalence persists under arbitrary final spins, bounded null rotations about each ray and positive ray boosts $f_j$ with $|\\log f_j|\\le C$ uniformly along the approach.  For the implication from $X$ to the optical rate an upper bound on the boosts $f_j$ suffices."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "fa561b739c9e3eaf33b2028b1c78bac6e404f967575dbe429df62ace2aaa1941"
+   }
+  ],
+  "uts-theorem-5": [
+   {
+    "content": {
+     "macros": {},
+     "statement_tex": "\\label{thm:regional}\nIn a four-dimensional Ricci-flat spacetime, normalize the rays to unit energy relative to a smooth timelike observer. On an observer ball of fixed radius and compact closure, assume upper bounds on the Weyl tensor, its first covariant derivative, the observer derivative and the volume-doubling ratio. Track a continuous principal direction, smooth on its simple locus (the set of events of the ball at which it is a simple principal direction) and simple at the center. If its combined bending and shear are at most $\\epsilon$ throughout that locus, then $|\\Psi_1|\\le C\\epsilon^{1/3}$ at the center, where $C$ depends only on the curvature, observer and volume-doubling bounds and the radius (Appendix~\\ref{app:rate}). A second such ray, a fixed positive angle between the two marks at the center, and a positive lower bound on the central Weyl quartic norm give each mark a distinct companion within $O(\\epsilon^{1/3})$ for sufficiently small $\\epsilon$."
+    },
+    "date": "2026-12-31",
+    "reason": "first public version",
+    "revision": 1,
+    "sha256": "54ae2253149c28484c8f0ec1eb1e550990fcc42a0b0208f072cff6d626189c6e"
+   }
+  ]
+ }
+}

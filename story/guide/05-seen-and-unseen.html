@@ -1,0 +1,53 @@
+<!--
+title: Can one construction see a freedom that another misses entirely?
+description: Two vacuum events can agree in the curvature, its first derivative and more, and still differ at second order. This chapter asks what this remaining difference is, whether actual vacuum fields have it, and which constructions notice it.
+order: 05
+paper: uts
+sections: 4.2, 7.2, 8.3
+pages: 20-43
+-->
+<section class="guide-head">
+<p class="kicker">Guide · 5 of 13</p>
+<h1>Can one construction see a freedom that another misses entirely?</h1>
+<p class="lede">We fix even more than in the last chapter and look one step further. Something can still vary. Is this a real freedom of gravitational fields, or only a gap in our counting? And does every calculation notice it? The paper compares two calculations, and they do not agree about this.</p>
+</section>
+<section class="where">
+<h2>Where we are</h2>
+<p>In the last chapter, two scalar invariants left four numbers open: the bending and shear of the axes selected by the curvature. We now hold those four fixed too, and ask what can still vary one derivative further. The paper says of this step: “Our first result lies one order higher […]” (Introduction, <a data-page="7">p. 7</a>).</p>
+</section>
+<h2>What do we fix, and what is left?</h2>
+<p>We stand at one event in a vacuum field of general type. We fix everything the last chapter spoke about: the curvature, the gradients of its two invariants \(I\) and \(J\), and the bending and shear \(b\) of the selected axes. We also fix the second derivatives of \(I\) and \(J\). Can two fields that agree in all this still differ in the second derivative of the tide?</p>
+<p><span data-ref="thm:free">They can: at one vacuum event, three of the 21 complex numbers at second order stay open.</span> The other eighteen belong to the second derivatives of \(I\) and \(J\), nine for each once the vacuum equations have been used. Three complex numbers are six ordinary ones, so we speak of six variations.</p>
+<h2>What do the three numbers mean?</h2>
+<p>The bending and shear \(b\) change from place to place. Think of the wind on a weather map. From place to place it may grow stronger or weaker, and it may also swirl. The swirl of \(b\) is called its curl. In four-dimensional spacetime a curl falls into two halves of equal size. One half is fixed by the vacuum equations and the data we have listed. The other half is not, and it consists of exactly the three open numbers. We call it the free <dfn>half-curl</dfn> (Section 4.2, <a data-page="20">p. 20</a>).</p>
+<h2>Is the freedom real?</h2>
+<p>Counting at one point is not enough. Perhaps no actual gravitational field makes use of the freedom. The paper therefore constructs such fields (Appendix H, <a data-page="90">p. 90</a>). <span data-ref="thm:free">For any difference in the half-curl that we prescribe at the event, there is a local vacuum field that has it and agrees there in the other data.</span> Local means that the field exists in some neighbourhood of the event. The construction starts from a given regular field of general type that is analytic. In mathematics, analytic means described by convergent power series.</p>
+<p>Think of a form with twenty-one fields. Eighteen we have filled in ourselves. The rules of the form do not dictate the last three.</p>
+<h2>Which construction sees it?</h2>
+<p>Take two events that agree in all the fixed data and differ only in the half-curl. Two different calculations are now carried out at both. Does the result change?</p>
+<p>The first calculation builds a field of arrows from the curvature. Chapter 9 explains where it comes from: in vacuum fields of type D it belongs to a symmetry. In a field of general type it can still be written down, but it need not be a symmetry (Section 7.2, <a data-page="38">p. 38</a>). A symmetry would carry every small object along without deforming it. So we can measure the failure. The arrows are complex, so we take their real part or their imaginary part. Let two neighbouring points drift along it and watch whether their distance changes. Pairs of points in several directions, for both parts, give the full stretching. It is called the strain.</p>
+{{figure 8}}
+<p><span data-ref="thm:strain">At two such events the strain differs whenever the half-curl does, and the full strain shows all six variations.</span> The rotation of the same field of arrows does not change at all (Theorem 13, <a data-page="38">p. 38</a>).</p>
+<h2>Which construction misses it?</h2>
+<p>The second calculation comes from the equations for gravitational waves. They concern two of the five curvature components, \(\Psi_0\) and \(\Psi_4\), which we call the extreme components. Each of the two has a wave equation, and the part of it that acts on the wave is called its operator. The paper uses ordered operators: their derivatives are written in a fixed order. At an event we can ask what such an operator does to a given wave.</p>
+<p>At the two events, each of the two operators acts on every wave in exactly the same way (Section 8.3, Table 5, <a data-page="42">p. 42</a>). So they notice none of the six variations. The freedom is still there in the geometry. It has cancelled in this calculation.</p>
+<p>One must be careful with such a negative result. If we look at how one term of the wave equation changes from place to place, some or all of the six variations can appear again (Section 8.3, Table 5, <a data-page="42">p. 42</a>).</p>
+<h2>What is the lesson?</h2>
+<blockquote class="paper"><p>The absence of a differential quantity from an equation does not establish its absence from the geometry, nor does it establish its absence from further derivatives of that equation.</p><footer>The Unrestricted Tidal Sky, Section 8.3, <a data-page="43">p. 43</a></footer></blockquote>
+<p>Seeing something is also not the same as recovering it well. When we compare such events in fields closer and closer to type D, a fixed difference in the half-curl can change the strain less and less (Section 7.2, <a data-page="39">p. 39</a>). The strain sees the difference at each regular event. But near type D a small error in the strain can hide it.</p>
+<aside class="box shown"><h2>What exactly is shown</h2>
+<ul>
+<li><span data-ref="thm:free">At an event of a Ricci-flat (vacuum) spacetime, work on the chart \(\Psi_2\ne0\), \(\zeta(\zeta^2-9)\ne0\), where \(\zeta=\Psi_0/\Psi_2\). Let the symmetric transverse frame be registered on a discrete branch, with lower orders held fixed at each order. The tide and its first two derivatives then correspond to \(5=2+3\), \(12=8+4\) and \(21=9+9+3\) complex components. At fixed metric, frame, scalar two-jets and \(b\), the Ricci identities leave exactly the three complex components of the half-curl \(F=(db)^-\) free. Take any regular real-analytic strict type-I vacuum seed with a positive-definite noncharacteristic slice, and any prescribed difference in this half-curl. Then there is a local real-analytic Ricci-flat metric with that difference; its domain may depend on the difference. At the event, the metric, the frame, the Weyl tensor, its first covariant derivative and both scalar Hessians agree.</span> (Theorem 2)</li>
+<li><span data-ref="thm:strain">Compare two regular type-I events with the same metric, transverse tetrad, Weyl tensor and its first covariant derivative, and Hessians of both curvature amplitudes. Let them lie on the same sheet, with \(\Psi_2\zeta(9-\zeta^2)\ne0\). Then the difference \(\delta_\ast S_{ab}\) in the strain of \(Z\) is an invertible linear map of the difference \(f_{ab}\) in the half-curl: \(\delta_\ast S_{ab}=\tfrac{w\zeta}{9}\,f_{ac}\,\mathbb J_b{}^c\). Here \(\mathbb J=\operatorname{diag}(1,-1,1,-1)\) acts on the second slot, in the ordered null tetrad \((l,n,m,\bar m)\). The differences in the exterior derivative of \(Z\), in its twist and in the gradient of the mass reading vanish.</span> (Theorem 13)</li>
+</ul></aside>
+<aside class="box known"><h2>What was known before</h2>
+<p>Bonanos studied a covector closely related to \(b\), the remaining connection one-form. Bonanos found that one half of its curl is left unspecified, gave the other half explicitly, and proposed looking for further conditions on the unspecified half. That this covector is a multiple of \(b\), up to a gradient, is cited from Nerozzi and from the companion Letter by Elbracht (Section 4.2, <a data-page="20">p. 20</a>).</p>
+<p>Kruglikov proved that finitely many derivatives prescribed at a point belong to a local analytic vacuum solution, if they satisfy the field equations to that order. Kruglikov describes this as a variation on a theorem of Gasqui.</p>
+<p>There is another approach to vector fields that are nearly symmetries, the almost-Killing equation. It was studied by Feng, Gasperín and Williams and by Chakraborty and Feng. Whether the field of arrows used here satisfies it is not investigated in the paper (Section 7.2, <a data-page="38">p. 38</a>).</p></aside>
+<aside class="box adds"><h3>What the paper adds here</h3>
+<p>That one half of the curl is left unspecified was found by Bonanos for a closely related covector. The paper states where its own step begins (Section 4.2, <a data-page="20">p. 20</a>): <span data-ref="thm:free">with the lower data and the second derivatives of the invariants fixed, none of the three numbers is constrained at an event, and local vacuum fields realize them.</span></p>
+<p>It also shows where they are visible: <span data-ref="thm:strain">between two events that agree in the other data, the strain of the curvature-built field of arrows shows every difference in them.</span></p></aside>
+<aside class="box limits"><h2>What this does not say</h2>
+<p>The comparison is between events of general type, not at type D. The realization is local and needs an analytic starting field. The two operators miss this freedom when they are compared at the two events only. Other readings, and further derivatives of the same equations, can detect it (Section 8.3, <a data-page="43">p. 43</a>). Measuring the strain needs more than the common first derivative of the sky (Section 7.2, <a data-page="38">p. 38</a>).</p></aside>
+<p class="deeper">Read it in the paper: Section 4.2 (<a data-page="20">p. 20</a> to <a data-page="22">p. 22</a>), Section 7.2 (<a data-page="38">p. 38</a> to <a data-page="39">p. 39</a>), Section 8.3 (<a data-page="41">p. 41</a> to <a data-page="43">p. 43</a>), Appendix H (<a data-page="90">p. 90</a>).</p>
+<p class="next">Next: we leave the single event and follow families of fields along which dark directions merge.</p>

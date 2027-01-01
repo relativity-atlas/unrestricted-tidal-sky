@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these records or checks, please cite the preprint under preferred-citation."
+title: "The Unrestricted Tidal Sky: records, checks and open questions (Relativity Atlas)"
+authors:
+  - family-names: Elbracht
+    given-names: Oliver
+    orcid: "https://orcid.org/0009-0009-3485-6310"
+url: "https://relativityatlas.org"
+preferred-citation:
+  type: generic
+  title: "The Unrestricted Tidal Sky: The Geometry of Becoming Special"
+  authors:
+    - family-names: Elbracht
+      given-names: Oliver
+      orcid: "https://orcid.org/0009-0009-3485-6310"
+  year: 2026
+  doi: "10.5281/zenodo.24866146"
+references:
+  - type: generic
+    title: "Scalar-potential obstructions in Petrov type-I vacuum spacetimes"
+    authors:
+      - family-names: Elbracht
+        given-names: Oliver
+        orcid: "https://orcid.org/0009-0009-3485-6310"
+    year: 2026
+    doi: "10.5281/zenodo.24780834"
+repository-code: "https://github.com/relativity-atlas/unrestricted-tidal-sky"
+license:
+  - MIT
+  - CC-BY-4.0

@@ -1,0 +1,1171 @@
+{
+ "cards": [
+  {
+   "id": "uts-proposition-1",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "1",
+   "label": "prop:sky",
+   "title": "Event $\\cdot$ determination and visibility",
+   "pdf_page": 13,
+   "section": {
+    "number": "2.1",
+    "title": "What an off-axis beam adds"
+   },
+   "statement_tex": "\\label{prop:sky}\nAt an event of a vacuum spacetime, with the known affine and screen weights removed, the calibrated tide and its first two affine derivatives are angular polynomials of the bidegrees above. With lower orders fixed they carry 5, 12 and 21 independent complex curvature components \\cite{skyjets}, \\cite[Vol.~1, Sec.~5.10]{pr1}, and ideal values on an open sky patch determine them \\cite[Sec.~5.1]{friedrich13}. The zeros of a nonzero Weyl quartic, with multiplicities, determine it up to one complex factor; one calibrated tide away from the zeros fixes that factor.",
+   "grid": {
+    "domains": [
+     "event"
+    ],
+    "questions": [
+     "determination",
+     "visibility"
+    ],
+    "source_sentence": "Event $\\cdot$ determination and visibility"
+   },
+   "proof_pointer": null,
+   "cites": [
+    "skyjets",
+    "pr1",
+    "friedrich13"
+   ],
+   "macros_used": [],
+   "match_evidence": "Proposition 1 (Event · determination and visibility). At an event of a vacuum spacetime, with"
+  },
+  {
+   "id": "uts-classification-1",
+   "paper": "uts",
+   "kind": "classification",
+   "number": "1",
+   "label": "fw:cells",
+   "title": "Event, region, transition",
+   "pdf_page": 14,
+   "section": {
+    "number": "3",
+    "title": "A differential classification of speciality"
+   },
+   "statement_tex": "\\label{fw:cells}\nWe propose to organize the properties of vacuum speciality by the data that decide them. An \\emph{event} supplies a value of the curvature and its derivatives. A \\emph{region} supplies a vacuum field satisfying identities at every point of an open set. A \\emph{transition} supplies a family on which frames, observations and errors can be compared as directions merge.",
+   "grid": {
+    "domains": [
+     "event",
+     "region",
+     "transition"
+    ],
+    "questions": [],
+    "source_sentence": "Event, region, transition"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Classification 1 (Event, region, transition). We propose to organize the properties of vacuum"
+  },
+  {
+   "id": "uts-theorem-2",
+   "paper": "uts",
+   "kind": "theorem",
+   "number": "2",
+   "label": "thm:free",
+   "title": "Event $\\cdot$ determination and visibility",
+   "pdf_page": 21,
+   "section": {
+    "number": "4.2",
+    "title": "What the Ricci identities fix"
+   },
+   "statement_tex": "\\label{thm:free}\nAt an event of a Ricci-flat spacetime on the chart \\(\\Psi_2\\ne0\\), \\(\\zeta(\\zeta^2-9)\\ne0\\), with the symmetric transverse frame (\\(\\Psi_1=\\Psi_3=0\\), the remaining spin and boost fixed by \\(\\Psi_4=\\Psi_0\\)) registered on a discrete branch and lower orders held fixed at each order, \\(T\\), \\(T'\\) and \\(T''\\) correspond to the three groups of Eq.~\\eqref{eq:hierarchy} (\\(5=2+3\\), \\(12=8+4\\) and \\(21=9+9+3\\) complex components). At fixed metric, frame, scalar two-jets and \\(b\\), the Ricci identities leave exactly the three complex components of \\(F=(\\dd b)^-\\) free. For every regular real-analytic strict-I vacuum seed (a regular analytic type-I vacuum seed with \\(qeG\\ne0\\), where \\(q=\\Psi_2\\), \\(e=\\Psi_0=\\Psi_4\\), \\(G=9q^2-e^2\\), as in Appendix~\\ref{app:germs}) with a positive-definite noncharacteristic slice (a slice whose metric is positive definite, so that the surface \\(s=0\\) in it is noncharacteristic for the constraint system, Appendix~\\ref{app:germs}), and every prescribed difference $f$ in this half-curl, there is a local real-analytic Ricci-flat metric with that difference; its domain may depend on $f$. The identified metric, frame, full Weyl tensor, first covariant Weyl derivative and both scalar Hessians agree at the event.",
+   "grid": {
+    "domains": [
+     "event"
+    ],
+    "questions": [
+     "determination",
+     "visibility"
+    ],
+    "source_sentence": "Event $\\cdot$ determination and visibility"
+   },
+   "proof_pointer": "The proof uses analytic Cauchy data, a constraint solve off a surface in the slice that is noncharacteristic for the constraint system, and propagation of the vacuum constraints (Appendix~\\ref{app:germs}).",
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Theorem 2 (Event · determination and visibility). At an event of a Ricci-flat spacetime on the"
+  },
+  {
+   "id": "uts-proposition-3",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "3",
+   "label": "prop:root",
+   "title": "Event and Transition $\\cdot$ determination",
+   "pdf_page": 24,
+   "section": {
+    "number": "5.2",
+    "title": "A smooth curvature amplitude at the collision"
+   },
+   "statement_tex": "\\label{prop:root}\nIn a transverse frame $I=3\\Psi_2^2+\\Psi_0\\Psi_4$ and $J=-\\Psi_2^3+\\Psi_2\\Psi_0\\Psi_4$. Eliminate the product of the extreme amplitudes and differentiate to obtain\n\\begin{equation}\n 4\\Psi_2^3-I\\Psi_2+J=0,\\qquad\n \\dd\\Psi_2=\\frac{\\Psi_2\\,\\dd I-\\dd J}{12\\Psi_2^2-I}.          \\label{eq:isolated}\n\\end{equation}\nThe quotient holds wherever $12\\Psi_2^2-I=9\\Psi_2^2-\\Psi_0\\Psi_4\\ne0$. At nonflat type~D and at strict type~II, with $\\Psi_2$ the simple root, the roots of the cubic are $\\Psi_2,-\\Psi_2/2,-\\Psi_2/2$, so $I=3\\Psi_2^2$, $\\Psi_0\\Psi_4=0$ and the denominator is $9\\Psi_2^2$.",
+   "grid": {
+    "domains": [
+     "event",
+     "transition"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Event and Transition $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 3 (Event and Transition · determination). In a transverse frame I = 3Ψ22 + Ψ0 Ψ4 and"
+  },
+  {
+   "id": "uts-theorem-4",
+   "paper": "uts",
+   "kind": "theorem",
+   "number": "4",
+   "label": "thm:rate",
+   "title": "Transition $\\cdot$ visibility",
+   "pdf_page": 26,
+   "section": {
+    "number": "5.4",
+    "title": "The rate of optical recovery"
+   },
+   "statement_tex": "\\label{thm:rate}\nAlong a family or sequence of Ricci-flat metrics on the registered symmetric transverse chart approaching a double-pair merger with distinct limiting axes and \\(\\Psi_2\\ne0\\), assume $|b|+|\\dd\\zeta|=o(\\sqrt{|\\zeta|})$ in the canonical frame component norm, the Euclidean norm of the tetrad components in the registered symmetric transverse frame. Then the bending and shear of \\emph{all four} rays are $o(\\sqrt{|\\zeta|})$ in the registered ray frames if and only if\n\\begin{equation}\n                              |X|=o(|\\zeta|).\n                              \\label{eq:recovery}\n\\end{equation}\nThe equivalence persists under arbitrary final spins, bounded null rotations about each ray and positive ray boosts $f_j$ with $|\\log f_j|\\le C$ uniformly along the approach.  For the implication from $X$ to the optical rate an upper bound on the boosts $f_j$ suffices.",
+   "grid": {
+    "domains": [
+     "transition"
+    ],
+    "questions": [
+     "visibility"
+    ],
+    "source_sentence": "Transition $\\cdot$ visibility"
+   },
+   "proof_pointer": "Appendix~\\ref{app:rate} controls the remainder.",
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Theorem 4 (Transition · visibility). Along a family or sequence of Ricci-flat metrics on the regis-"
+  },
+  {
+   "id": "uts-theorem-5",
+   "paper": "uts",
+   "kind": "theorem",
+   "number": "5",
+   "label": "thm:regional",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 28,
+   "section": {
+    "number": "5.5",
+    "title": "Small bending and shear across a region"
+   },
+   "statement_tex": "\\label{thm:regional}\nIn a four-dimensional Ricci-flat spacetime, normalize the rays to unit energy relative to a smooth timelike observer. On an observer ball of fixed radius and compact closure, assume upper bounds on the Weyl tensor, its first covariant derivative, the observer derivative and the volume-doubling ratio. Track a continuous principal direction, smooth on its simple locus (the set of events of the ball at which it is a simple principal direction) and simple at the center. If its combined bending and shear are at most $\\epsilon$ throughout that locus, then $|\\Psi_1|\\le C\\epsilon^{1/3}$ at the center, where $C$ depends only on the curvature, observer and volume-doubling bounds and the radius (Appendix~\\ref{app:rate}). A second such ray, a fixed positive angle between the two marks at the center, and a positive lower bound on the central Weyl quartic norm give each mark a distinct companion within $O(\\epsilon^{1/3})$ for sufficiently small $\\epsilon$.",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": "The proofs are in Appendix~\\ref{app:rate}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Theorem 5 (Region · determination). In a four-dimensional Ricci-flat spacetime, normalize the"
+  },
+  {
+   "id": "uts-corollary-6",
+   "paper": "uts",
+   "kind": "corollary",
+   "number": "6",
+   "label": "cor:clusters",
+   "title": "Transition $\\cdot$ determination",
+   "pdf_page": 28,
+   "section": {
+    "number": "5.5",
+    "title": "Small bending and shear across a region"
+   },
+   "statement_tex": "\\label{cor:clusters}\nUnder the hypotheses of Theorem~\\ref{thm:regional} for both marked rays, take a sequence of such Ricci-flat metrics on a common region whose defects (the combined bending and shear of each marked ray, the quantity bounded by $\\epsilon$ in Theorem~\\ref{thm:regional}) tend to zero locally uniformly on both marked simple loci, with the separation of the two marks and the Weyl floor (the positive lower bound on the central Weyl quartic norm in Theorem~\\ref{thm:regional}) holding throughout and uniform along the sequence, and with metrics and observers precompact in $C^{j+4}_{\\rm loc}\\times C^{j+3}_{\\rm loc}$, $j\\ge2$, with nondegenerate limits. Then every metric cluster limit is vacuum type~D.",
+   "grid": {
+    "domains": [
+     "transition"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Transition $\\cdot$ determination"
+   },
+   "proof_pointer": "The proofs are in Appendix~\\ref{app:rate}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Corollary 6 (Transition · determination). Under the hypotheses of Theorem 5 for both marked rays,"
+  },
+  {
+   "id": "uts-proposition-7",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "7",
+   "label": "prop:screen",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 30,
+   "section": {
+    "number": "6.1",
+    "title": "The curvature gradient in the two-ray screen"
+   },
+   "statement_tex": "\\label{prop:screen}\nOn an open nonflat vacuum type-D region, at every event with $B\\ne0$, in this registered screen, the longitudinal entries are those of Eq.~\\eqref{eq:long} and \n\\begin{equation}\n \\boxed{\\quad E(\\log\\Psi_2)=0,\\qquad\n N(\\log\\Psi_2)=\\frac32\\left(\\frac{g([B,N],E)}{|B|}-i|B|\\right).\\quad}\n                                                                    \\label{eq:screen}\n\\end{equation}",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": "The derivation is in Appendix~\\ref{sec:alternative-read} (Figure~\\ref{fig:matched}).",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 7 (Region · determination). On an open nonflat vacuum type-D region, at every event"
+  },
+  {
+   "id": "uts-proposition-8",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "8",
+   "label": "prop:nomod",
+   "title": "Region and Transition $\\cdot$ stable recovery",
+   "pdf_page": 31,
+   "section": {
+    "number": "6.2",
+    "title": "Two vacuum events with different transverse slopes"
+   },
+   "statement_tex": "\\label{prop:nomod}\nConsider two analytic vacuum families in the same calibrated laboratory frame. At each small positive opening $t$ their marked events have the same four distinct, spanning principal directions, signed shears, twists and bendings, and $\\Psi_2=-1/8$. All six pair brackets agree when each bracket is taken modulo its own two rays and represented by the vector orthogonal to both. The four expansion differences (second family minus first) are $(0,0,3a,-3a)$, where $a=2t/(1+t^2)$. All tend to zero. Yet the logarithmic curvature gradients differ by $-9e^3$, with $e^3$ the third spatial covector of the common frame; at the marked events $e_2=E$ and $e_3=N$ (this $e_3$ is not the axial $e_3$ of Appendix~\\ref{app:sky-axes}). Thus no uniform modulus of continuity can recover the gradient from these single-event readings through merger (Appendix~\\ref{app:observations-B}). The four rays are the $U$-unit representatives of the directions listed there, in the order $(r_+,r_-,p_+,p_-)$ with $p_\\pm$ labelled by the sign of the $e_3$ component.\n\n\\emph{A neighbouring station.} At the limiting events, $t=0$ with radii $R=1,2$, the length of the projected bracket has slopes $N|B|=-2$ and $-8$ along $N$. Move a second station a signed proper distance $s$ along $N$. The difference of the lengths of the screen projections of the means of the four cross-pair quotient brackets of the two families, formed with the four representatives of Appendix~\\ref{app:fourrays}, is\n\\begin{equation}\n |B|_{\\mathrm{mean},2}(s,t)-|B|_{\\mathrm{mean},1}(s,t)\n           =-6s+O(s^2+t^2|s|).                                  \\label{eq:station}\n\\end{equation}\nHence there is a constant $C$ such that this difference $D(s,t)$ satisfies $|D(s,t)|\\ge\\tfrac{11}{2}|s|$ for $|s|\\le1/(4C)$ and $t^2\\le1/(4C)$, uniformly in $t$, while $D(0,t)=0$: a neighbouring measurement distinguishes what the single station cannot.",
+   "grid": {
+    "domains": [
+     "region",
+     "transition"
+    ],
+    "questions": [
+     "stable recovery"
+    ],
+    "source_sentence": "Region and Transition $\\cdot$ stable recovery"
+   },
+   "proof_pointer": "The proof of the second half is in Appendix~\\ref{app:observations-B}; it uses the four-ray representatives of Appendix~\\ref{app:fourrays}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 8 (Region and Transition · stable recovery). Consider two analytic vacuum families in"
+  },
+  {
+   "id": "uts-proposition-9",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "9",
+   "label": "prop:stations",
+   "title": "Region $\\cdot$ stable recovery",
+   "pdf_page": 33,
+   "section": {
+    "number": "6.4",
+    "title": "What a finite array can resolve"
+   },
+   "statement_tex": "\\label{prop:stations}\nAn ideal station here follows principal directions already identified from the Weyl tensor. It records their signed screen tensors, bendings and cross-pair quotient brackets, and the chart components of the registered axis tetrad, in a common metric frame. On the smooth proportional-opening class in Appendix~\\ref{app:station-data}, let $\\eta$ bound the error in these values in fixed calibration units. With a spacetime stencil of spacing $s\\asymp\\eta^{1/4}$, two compatible records fitting the same measurements have logarithmic gradients within $C_*\\sqrt\\eta$ at an interior station (Appendix~\\ref{app:station-data}). The constant is uniform in the smallest nonzero opening under the stated derivative bounds, registration, relative shear control and lower bounds on the geometric denominators.",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "stable recovery"
+    ],
+    "source_sentence": "Region $\\cdot$ stable recovery"
+   },
+   "proof_pointer": "The proof is in Appendix~\\ref{app:station-data} (Lemmas~\\ref{lem:lipschitz} and~\\ref{lem:array}); the spacing and the square-root rate are those of the one stage that needs second differences, the screen derivative of the reconstructed bracket.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 9 (Region · stable recovery). An ideal station here follows principal directions already"
+  },
+  {
+   "id": "uts-proposition-10",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "10",
+   "label": "prop:spinor",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 35,
+   "section": {
+    "number": "7.1",
+    "title": "The aligned spinor"
+   },
+   "statement_tex": "\\label{prop:spinor} The outer dyad components require the two axes to be geodesic and shear-free, so the optical coefficients $\\kappa,\\sigma,\\lambda,\\nu$ must all vanish. The coefficient $\\kappa$ here is distinct from the spinor $\\kappa_{AB}$. The middle components prescribe the four directional derivatives of $w$. On the symmetric transverse chart the vacuum Bianchi equations give these derivatives in a single line,\n\n\\begin{equation}\n -\\frac{\\dd w}{w}=\\frac{\\dd\\Psi_2}{3\\Psi_2}\n                 =A-\\frac{\\zeta}{3}b .\\label{eq:covector-slope}\n\\end{equation}\n\nThe power $-1/3$ absorbs the factor of three in the Bianchi equations. When $b=0$ the middle components vanish as well. Thus the four optical coefficients give the full obstruction for this candidate (Appendix~\\ref{app:symmetry-calculation}).",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 10 (Region · determination). The outer dyad components require the two axes to be"
+  },
+  {
+   "id": "uts-proposition-11",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "11",
+   "label": "prop:charge",
+   "title": "Region $\\cdot$ determination and visibility",
+   "pdf_page": 36,
+   "section": {
+    "number": "7.1",
+    "title": "The aligned spinor"
+   },
+   "statement_tex": "\\label{prop:charge}\nOn an open vacuum type-D region,\n\\begin{equation}\n T'=\\tfrac53\\,T\\,k(\\log\\Psi_2).\\label{eq:sky-charge}\n\\end{equation}\nFour nonzero off-axis tides and their calibrated affine slopes, whose real null tangents span spacetime, determine the four components of \\(\\dd\\log\\Psi_2\\). A principal beam is dark and supplies no ratio.",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination",
+     "visibility"
+    ],
+    "source_sentence": "Region $\\cdot$ determination and visibility"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 11 (Region · determination and visibility). On an open vacuum type-D region,"
+  },
+  {
+   "id": "uts-proposition-12",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "12",
+   "label": "prop:mass",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 36,
+   "section": {
+    "number": "7.1",
+    "title": "The aligned spinor"
+   },
+   "statement_tex": "\\label{prop:mass}\nOn an open connected nonflat vacuum type-D patch, in the principal dyad with $\\varepsilon(l,n,m,\\bar m)=-i$ and on a fixed sheet, the divergence $Z_{AA'}=\\nabla^B{}_{A'}\\kappa_{AB}$ is a possibly complex Killing vector \\cite{hs73b}, \\cite[Prop.~6.7.17]{pr2}. Its bilinear norm satisfies $g(Z,Z)=-g^{-1}(\\dd w,\\dd w)$. With $\\omega(Z)=\\iota_Z\\star\\dd Z^\\flat$ and the chirality of Appendix~\\ref{app:chiral}, the vacuum commutator gives (Appendix~\\ref{app:chiral})\n\n\\begin{align}\n \\dd\\!\\left(2/w+g(Z,Z)\\right)&=i\\,\\omega(Z),\\label{eq:chiral}\\\\\n \\Kerr=\\Real\\!\\left[2/w-g^{-1}(\\dd w,\\dd w)\\right],\\qquad\n             \\dd\\Kerr&=-\\Imag\\omega(Z).\\label{eq:mass}\n\\end{align}",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [
+    "hs73b",
+    "pr2"
+   ],
+   "macros_used": [
+    "\\Imag",
+    "\\Kerr",
+    "\\Real",
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 12 (Region · determination). On an open connected nonflat vacuum type-D patch, in"
+  },
+  {
+   "id": "uts-theorem-13",
+   "paper": "uts",
+   "kind": "theorem",
+   "number": "13",
+   "label": "thm:strain",
+   "title": "Event $\\cdot$ visibility and stable recovery",
+   "pdf_page": 38,
+   "section": {
+    "number": "7.2",
+    "title": "What the strain detects on type I"
+   },
+   "statement_tex": "\\label{thm:strain}\nCompare two regular type-I events with the same metric, transverse tetrad, Weyl tensor and its first covariant derivative, and Hessians of both curvature amplitudes, on the same sheet with $\\Psi_2\\zeta(9-\\zeta^2)\\ne0$. These hypotheses fix $b$, but the Ricci identities leave a half of its curl free. Write $f=\\delta_\\ast F$ for the difference in this half-curl. The difference in strain is an invertible multiple of $f$,\n\n\\begin{equation}\n \\boxed{\\displaystyle\n \\delta_\\ast S_{ab}=\\frac{w\\zeta}{9} f_{ac}\\mathbb J_b{}^c,\\qquad\n \\delta_\\ast(\\dd Z^\\flat)=0,\\quad\n \\delta_\\ast\\omega(Z)=0,\\quad \\delta_\\ast(\\dd\\Kerr)=0.}\n \\label{eq:realized-strain}\n\\end{equation}\n\nHere $\\mathbb J=\\operatorname{diag}(1,-1,1,-1)$ acts on covector components in the ordered null tetrad $(l,n,m,\\bar m)$.",
+   "grid": {
+    "domains": [
+     "event"
+    ],
+    "questions": [
+     "visibility",
+     "stable recovery"
+    ],
+    "source_sentence": "Event $\\cdot$ visibility and stable recovery"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\Kerr",
+    "\\dd"
+   ],
+   "match_evidence": "Theorem 13 (Event · visibility and stable recovery). Compare two regular type-I events with the"
+  },
+  {
+   "id": "uts-proposition-14",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "14",
+   "label": "prop:extremes",
+   "title": "Event $\\cdot$ visibility",
+   "pdf_page": 40,
+   "section": {
+    "number": "8",
+    "title": "What does an extreme curvature perturbation see?"
+   },
+   "statement_tex": "\\label{prop:extremes}\nAt a nonflat type-D event let the Weyl quartic be the square $Q^2$ of a quadratic $Q$ with two distinct zeros, and fix a registered principal dyad. Evaluating a varied sky at the two zeros of $Q$ reads precisely the two complex components transverse to the type-D locus; in that dyad they are $\\dot\\Psi_0,\\dot\\Psi_4$ \\cite{skysplit}.",
+   "grid": {
+    "domains": [
+     "event"
+    ],
+    "questions": [
+     "visibility"
+    ],
+    "source_sentence": "Event $\\cdot$ visibility"
+   },
+   "proof_pointer": null,
+   "cites": [
+    "skysplit"
+   ],
+   "macros_used": [],
+   "match_evidence": "Proposition 14 (Event · visibility). At a nonflat type-D event let the Weyl quartic be the square"
+  },
+  {
+   "id": "uts-proposition-15",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "15",
+   "label": "prop:projection",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 40,
+   "section": {
+    "number": "8.1",
+    "title": "A determinant in the wave equation"
+   },
+   "statement_tex": "\\label{prop:projection}\nChoose a smooth transverse tetrad with $\\Psi_1=\\Psi_3=0$, $\\Psi_2\\ne0$, on an open vacuum region, and fix the residual spin and boost for comparisons. The extremes $\\Psi_0,\\Psi_4$ may differ; this need not be the symmetric transverse registration used earlier. Let $T_i^{\\rm D}$ denote the ordered Teukolsky expression \\cite[Sec.~II]{teuk} for the unrescaled extreme $i=0,4$, including $-3\\Psi_2$, with coefficients evaluated in the actual geometry. The superscript identifies the ordering inherited from type D. The exact transverse projection in vacuum reads\n\n\\begin{equation}\n T_i^{\\rm D}\\Psi_i=V\\Psi_i,\\qquad\n V=\\tfrac32 b\\cdot b=3(\\kappa\\nu-\\lambda\\sigma),\\qquad i=0,4 .\n \\label{eq:waveV}\n\\end{equation}",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": "The derivation is given in Appendix~\\ref{app:wave-calculation}, starting from the general curvature-wave identities \\cite{sw74,bini}.",
+   "cites": [
+    "teuk"
+   ],
+   "macros_used": [],
+   "match_evidence": "Proposition 15 (Region · determination). Choose a smooth transverse tetrad with Ψ1 = Ψ3 = 0,"
+  },
+  {
+   "id": "uts-proposition-16",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "16",
+   "label": "prop:protect",
+   "title": "Region $\\cdot$ visibility",
+   "pdf_page": 41,
+   "section": {
+    "number": "8.2",
+    "title": "One repeated direction protects one extreme"
+   },
+   "statement_tex": "\\label{prop:protect}\nOn an open strict vacuum type-II background choose $l$ along the repeated ray. Goldberg--Sachs sets $\\kappa=\\sigma=0$ and alignment gives $\\Psi_0=0$ throughout the patch. In a vacuum family with transverse dyads, linearizing \\eqref{eq:waveV} gives the aligned type-II equation $T_0^{\\rm D}\\dot\\Psi_0=0$ \\cite{sw74,typeii}. The terms $(\\dot T_0^{\\rm D})\\Psi_0$ and $\\dot V\\Psi_0$ vanish because the background field and all its spacetime derivatives vanish. The opposite component $\\Psi_4$ survives and can couple to $\\dot V$ and $\\dot T_4^{\\rm D}$ \\cite{typeii}. On an open principal type-D background both rows and both extremes vanish, giving a homogeneous linear equation on each side (Figure~\\ref{fig:wave-sides}). Thus on strict type~II the repeated ray protects the aligned linear extreme equation $T_0^{\\rm D}\\dot\\Psi_0=0$, and on type~D the two repeated rays protect both linear extreme equations.",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "visibility"
+    ],
+    "source_sentence": "Region $\\cdot$ visibility"
+   },
+   "proof_pointer": null,
+   "cites": [
+    "sw74",
+    "typeii"
+   ],
+   "macros_used": [],
+   "match_evidence": "Proposition 16 (Region · visibility). On an open strict vacuum type-II background choose l along"
+  },
+  {
+   "id": "uts-theorem-17",
+   "paper": "uts",
+   "kind": "theorem",
+   "number": "17",
+   "label": "thm:source",
+   "title": "Region and Transition $\\cdot$ visibility",
+   "pdf_page": 44,
+   "section": {
+    "number": "8.4",
+    "title": "From exact decoupling to a measurable rate"
+   },
+   "statement_tex": "\\label{thm:source}\nOn a buffered patch (a compact spacetime patch inside a larger registered patch with a fixed positive buffer, Appendix~\\ref{app:sky-rate}) with $|\\Psi_2|$ bounded away from zero, if $|U|\\le\\eta$, a uniform spacetime $C^k$ bound on $U$ ($k>2$ an integer) and bounded variations of the normalized operator coefficients (the wave expression normalized by its time--time principal coefficient, and the three coefficient variations bounded in norm by a constant $H$ on the patch, Appendix~\\ref{app:sky-rate}) give an interior source $\\src$ of Eq.~\\eqref{eq:sky-source} of order $\\eta^{1-2/k}$ on the regular dyad chart.",
+   "grid": {
+    "domains": [
+     "region",
+     "transition"
+    ],
+    "questions": [
+     "visibility"
+    ],
+    "source_sentence": "Region and Transition $\\cdot$ visibility"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\src"
+   ],
+   "match_evidence": "Theorem 17 (Region and Transition · visibility). On a buffered patch (a compact spacetime patch"
+  },
+  {
+   "id": "uts-proposition-18",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "18",
+   "label": "prop:kerrmass",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 48,
+   "section": {
+    "number": "9.2",
+    "title": "The optical measurements"
+   },
+   "statement_tex": "\\label{prop:kerrmass}\nOn every open vacuum type-D patch with $B\\ne0$ and one sheet,\n\\begin{equation}\n \\boxed{\\displaystyle\n \\Kerr=\\Real\\!\\left[\\frac2w+2w^2\\rho\\mu+\n \\frac{w^2}{4}\\left(\\frac{g([B,N],E)}{|B|}-i|B|\\right)^2\\right].}\n                                                                \\label{eq:optmass}\n\\end{equation}",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\Kerr",
+    "\\Real"
+   ],
+   "match_evidence": "Proposition 18 (Region · determination). On every open vacuum type-D patch with B 6= 0 and"
+  },
+  {
+   "id": "uts-proposition-19",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "19",
+   "label": "prop:readout",
+   "title": "Region $\\cdot$ determination; read-out",
+   "pdf_page": 49,
+   "section": {
+    "number": "9.3",
+    "title": "A regional mass and a directional test"
+   },
+   "statement_tex": "\\label{prop:readout}\nOn a regular Kerr patch, on the matched sheet $w=(-1/\\Psi_2)^{1/3}$, the mass reading gives $|M|=\\Kerr^{-3/2}$. On a region identified as Kerr, in the same normalization, the angular part of $w$ gives\n\\[\n a^2=\\frac{(\\Imag w)^2}{\\Kerr}\n      -\\frac{|w|^2}{\\Kerr^2}\\,g^{-1}(\\dd\\Imag w,\\dd\\Imag w).\n\\]",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination; read-out"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\Imag",
+    "\\Kerr",
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 19 (Region · determination; read-out). On a regular Kerr patch, on the matched sheet"
+  },
+  {
+   "id": "uts-theorem-20",
+   "paper": "uts",
+   "kind": "theorem",
+   "number": "20",
+   "label": "thm:kerr",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 50,
+   "section": {
+    "number": "9.3",
+    "title": "A regional mass and a directional test"
+   },
+   "statement_tex": "\\label{thm:kerr}\nConsider a connected, nonflat, four-dimensional Ricci-flat type-D open set covered by one regular chart of the vacuum normal forms of Debever, Kamran and McLenaghan \\cite{dkm,dkmintegration} with fixed constants. Choose one smooth cube-root sheet for $w$. If $\\Kerr$ is a positive constant throughout and one real repeated ray satisfies \\eqref{eq:ray} on the same sheet at one event, then the metric is locally Kerr with real mass parameter $M\\ne0$ of either sign, including the spherical Schwarzschild case. Conversely, on a regular Kerr patch containing an event where a repeated ray changes $r$, the matched sheet gives both readings and $|M|=\\Kerr^{-3/2}$. The result concerns local isometry. Global ADM mass and the black-hole spin bound require additional hypotheses.",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [
+    "dkm",
+    "dkmintegration"
+   ],
+   "macros_used": [
+    "\\Kerr"
+   ],
+   "match_evidence": "Theorem 20 (Region · determination). Consider a connected, nonflat, four-dimensional Ricci-flat"
+  },
+  {
+   "id": "uts-proposition-21",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "21",
+   "label": "prop:atlas",
+   "title": "Event and Region $\\cdot$ determination",
+   "pdf_page": 52,
+   "section": {
+    "number": "10",
+    "title": "A differential atlas of vacuum speciality"
+   },
+   "statement_tex": "\\label{prop:atlas}\nOn the witness patches and sheets of Appendix~\\ref{app:matrix} the entries of Table~\\ref{tab:matrix} hold. The C-metric passes the ray test alone, the throat and the plane-exchanged vacuum pass the mass test alone, and Kerr passes both; equal entries do not imply local isometry.",
+   "grid": {
+    "domains": [
+     "event",
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Event and Region $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 21 (Event and Region · determination). On the witness patches and sheets of Ap-"
+  },
+  {
+   "id": "uts-proposition-22",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "22",
+   "label": "prop:bridge",
+   "title": "Transition $\\cdot$ visibility",
+   "pdf_page": 53,
+   "section": {
+    "number": "10",
+    "title": "A differential atlas of vacuum speciality"
+   },
+   "statement_tex": "\\label{prop:bridge}\nTake the time-symmetric vacuum initial data \\(h=u^4\\delta\\), \\(K_{ij}=0\\) with\n\\[\n u=1+1/r+\\epsilon(x^2-y^2)(1+r^{-5})+d(x^2-y^2)(z-1),\\qquad d\\in\\{\\epsilon,\\epsilon^2\\},\n\\]\nat the marked point \\(p=(0,0,1)\\), and their local analytic vacuum developments. For every small \\(\\epsilon\\) the two families have the same Weyl tensor at \\(p\\): strict type~I for \\(\\epsilon\\ne0\\), with \\(\\zeta=8\\epsilon\\) in the symmetric transverse frame, and nonflat type~D at \\(\\epsilon=0\\), where the metric is Schwarzschild. The hypothesis \\(|b|+|\\dd\\zeta|=o(\\sqrt{|\\zeta|})\\) of Theorem~\\ref{thm:rate} holds on both families. On the first family (\\(d=\\epsilon\\)), for the unit-energy rays of the registered observer $U=(l+n)/\\sqrt2$, with screen orthogonal to it (in the frame of Appendix~\\ref{app:rate} the orders are the same), the largest bending of the four principal rays at \\(p\\) is of exact order \\(|\\zeta|^{1/2}\\), the shear is of order \\(|\\zeta|\\) and \\(|X|\\) is of order \\(|\\zeta|\\). On the second (\\(d=\\epsilon^2\\)), for the same rays and screens, every bending is \\(O(|\\zeta|^{3/2})\\), every shear is \\(O(|\\zeta|^2)\\) and \\(|X|\\) is of order \\(|\\zeta|^2\\).",
+   "grid": {
+    "domains": [
+     "transition"
+    ],
+    "questions": [
+     "visibility"
+    ],
+    "source_sentence": "Transition $\\cdot$ visibility"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 22 (Transition · visibility). Take the time-symmetric vacuum initial data h = u4 δ,"
+  },
+  {
+   "id": "uts-proposition-23",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "23",
+   "label": "prop:absolute",
+   "title": "Region $\\cdot$ determination",
+   "pdf_page": 66,
+   "section": {
+    "number": "B.1",
+    "title": "The real-screen calculation and the absolute curvature scale"
+   },
+   "statement_tex": "\\label{prop:absolute}\nOn an open principal vacuum-D chart, Eq.~\\eqref{eq:absolute} holds wherever $\\mu\\pi\\ne0$. On an open $\\tau=\\pi=0$ stratum with $\\mu\\ne0$ the undivided equation gives $\\Psi_2=-\\rho(\\mu+\\bar\\mu)-\\Delta(\\rho\\mu)/\\mu$; this includes ordinary Schwarzschild.",
+   "grid": {
+    "domains": [
+     "region"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 23 (Region · determination). On an open principal vacuum-D chart, Eq. (27) holds"
+  },
+  {
+   "id": "uts-lemma-C.1",
+   "paper": "uts",
+   "kind": "lemma",
+   "number": "C.1",
+   "label": "lem:realization",
+   "title": "Realization",
+   "pdf_page": 67,
+   "section": {
+    "number": "C",
+    "title": "Analytic vacuum realization of the optical counterexample"
+   },
+   "statement_tex": "\\label{lem:realization}\nLet a real-analytic Ricci-flat seed be given near the event. Every admissible vacuum curvature jet of the next order that is compatible with the lower jet of the seed, that is the jet of the seed plus a tensor symmetric in its derivative slots, an algebraic curvature tensor in the others, satisfying the second Bianchi identity and trace-free, is the curvature jet at the event of a real-analytic Ricci-flat metric with the same lower metric jet; when the seed and the prescribed jet depend analytically on a parameter, so does the metric near each value of the parameter, and it equals the seed wherever the prescribed jet is the seed's own.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Lemma C.1 (Realization). Let a real-analytic Ricci-flat seed be given near the event. Every ad-"
+  },
+  {
+   "id": "uts-proposition-24",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "24",
+   "label": "prop:uniq",
+   "title": "Region and Transition $\\cdot$ determination",
+   "pdf_page": 71,
+   "section": {
+    "number": "D",
+    "title": "Regional uniqueness through a merger"
+   },
+   "statement_tex": "\\label{prop:uniq}\nOn an open connected vacuum type-D patch with $\\Psi_2\\ne0$, in a principal dyad and with the identities of \\cite[Eqs.~(21), (28), (35)]{edgar} as input, Eq.~\\eqref{eq:product} holds wherever $\\rho\\mu\\ne0$. Wherever also $\\Imag\\rho\\ne0$, the screen derivative of $\\rho\\mu$ and $S=\\tau+\\bar\\pi$ determine $\\tau$, and $\\bar\\pi=S-\\tau$.",
+   "grid": {
+    "domains": [
+     "region",
+     "transition"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Region and Transition $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [
+    "edgar"
+   ],
+   "macros_used": [
+    "\\Imag"
+   ],
+   "match_evidence": "Proposition 24 (Region and Transition · determination). On an open connected vacuum type-D"
+  },
+  {
+   "id": "uts-proposition-25",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "25",
+   "label": "prop:dense-stations",
+   "title": "Transition $\\cdot$ determination",
+   "pdf_page": 72,
+   "section": {
+    "number": "D",
+    "title": "Regional uniqueness through a merger"
+   },
+   "statement_tex": "\\label{prop:dense-stations}\nIf compatible smooth vacuum geometries agree on the full normalized optical readings at a dense set of resolved, spanning type-I stations in the same physical registration, the logarithmic gradient of the isolated amplitude determined there agrees by continuity at a nonflat type-D merger in their closure, on the matched simple eigenvalue branch through it.",
+   "grid": {
+    "domains": [
+     "transition"
+    ],
+    "questions": [
+     "determination"
+    ],
+    "source_sentence": "Transition $\\cdot$ determination"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 25 (Transition · determination). If compatible smooth vacuum geometries agree on"
+  },
+  {
+   "id": "uts-proposition-26",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "26",
+   "label": "prop:record-inverse",
+   "title": "Transition $\\cdot$ stable recovery",
+   "pdf_page": 84,
+   "section": {
+    "number": "F.3",
+    "title": "Finite-opening curvature from registered optical data"
+   },
+   "statement_tex": "\\label{prop:record-inverse}\nOn the class of compatible records described above under relative control of the shears, the error in each component of $\\dd\\log\\Psi_2$ is bounded by a chart-dependent constant times the sum of the specified absolute data errors, independent of the minimum nonzero opening.",
+   "grid": {
+    "domains": [
+     "transition"
+    ],
+    "questions": [
+     "stable recovery"
+    ],
+    "source_sentence": "Transition $\\cdot$ stable recovery"
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Proposition 26 (Transition · stable recovery). On the class of compatible records described above"
+  },
+  {
+   "id": "uts-lemma-F.1",
+   "paper": "uts",
+   "kind": "lemma",
+   "number": "F.1",
+   "label": "lem:lipschitz",
+   "title": "Lipschitz inverse on the data class",
+   "pdf_page": 84,
+   "section": {
+    "number": "F.3",
+    "title": "Finite-opening curvature from registered optical data"
+   },
+   "statement_tex": "\\label{lem:lipschitz}\nFix $\\mathsf K,C\\ge1$ and $\\mathsf c_\\times,\\mathsf c_S\\in(0,1]$. Let $\\mathcal D$ consist of compatible records (smooth vacuum, transverse frame with $\\Psi_1=\\Psi_3=0\\ne\\Psi_2$, axis tetrad fixed by the registration) with, at the event considered, $1-|h|^2|k|^2\\ge\\mathsf c_\\times$, $|S|\\ge\\mathsf c_S$, the relative shear bounds, $|4\\gamma+2\\mu|+|4\\epsilon+2\\rho|\\le C$, and every datum below bounded by $\\mathsf K$, where $M_{st}=g(r_s,p_t)$ and $q_{st}=q_{r_sp_t}$ for the sibling representatives above. At order $0$: $h,k$; $S_r,S_p,G_r,G_p$ and $h^4kG_p^{\\rm odd}$, $k^4hG_r^{\\rm odd}$, $h^4kS_p^{\\rm odd}$, $k^4hS_r^{\\rm odd}$; the trace means in the transported screens; $g(q_{st},m)$, $g(r_s,B_{p_t})$, $g(p_t,B_{r_s})$, $M_{st}$, and the screen rotation $\\beta-\\bar\\alpha$. At order $1$: $\\Delta\\Sigma_\\sigma$, $D\\Sigma_\\lambda$ with $\\Sigma_\\sigma=S_r-h^4kG_p^{\\rm odd}$, $\\Sigma_\\lambda=S_p-k^4hG_r^{\\rm odd}$; $\\Delta,D$ of $h^2,k^2$; the $m$-derivatives of the order-0 bracket data, of $h,\\bar h,k,\\bar k$, and the ray derivatives $r_s(M_{st}),p_t(M_{st})$. At order $2$: $\\delta\\,r_s(M_{st})$, $\\delta\\,p_t(M_{st})$ (second jets of the cross inner products). The bracket data may be replaced by $S$ and $\\eth S$. Then there is $L=L(\\mathsf K,C,\\mathsf c_\\times,\\mathsf c_S)$ such that for all $\\mathcal R,\\mathcal R'\\in\\mathcal D$ and each component,\n$|(\\dd\\log\\Psi_2)_a(\\mathcal R)-(\\dd\\log\\Psi_2)_a(\\mathcal R')|\\le L\\sum_i|d_i(\\mathcal R)-d_i(\\mathcal R')|$, the sum running over the data $d_i$ listed. $L$ does not depend on $\\min(|h|,|k|)$.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\dd"
+   ],
+   "match_evidence": "Lemma F.1 (Lipschitz inverse on the data class). Fix K, C ≥ 1 and c× , cS ∈ (0, 1]. Let D consist"
+  },
+  {
+   "id": "uts-lemma-F.2",
+   "paper": "uts",
+   "kind": "lemma",
+   "number": "F.2",
+   "label": "lem:array",
+   "title": "Station array",
+   "pdf_page": 86,
+   "section": {
+    "number": "F.4",
+    "title": "The spacing and regularity of the station array"
+   },
+   "statement_tex": "\\label{lem:array}\nOn the class of Appendix~\\ref{app:station-data}, let $H,K$ have $C^5$ norms at most $\\mathsf K_H$ uniformly in $t\\in[0,t_0]$, and let the chart components of the axis tetrad and the spin coefficients have uniform $C^4$ bounds. A record is $\\eta$-compatible with a measurement set $(\\mathsf m_j(y))$ on the stencil $\\{x_0,\\,x_0\\pm se_A,\\,x_0+s(\\pm e_A\\pm e_B)\\}$ if every reading $\\mathsf f_j$, the chart components of the axis tetrad included, satisfies $|\\mathsf f_j(y)-\\mathsf m_j(y)|\\le\\eta$ at every stencil point $y$.\nFor $s=\\eta^{1/4}$ and $\\eta\\le\\eta_0$ (the stencil inside the box), the chart components at $x_0$ of the gradients of all $\\eta$-compatible records of the class form a set of diameter at most $C_*\\sqrt\\eta$, where $C_*$ depends only on the constant $L$ of Lemma~\\ref{lem:lipschitz}, the numbers of data of each order, the uniform $C^3,C^4$ bounds $\\mathsf M_3,\\mathsf M_4$ of the readings and the $C^1$ bounds of the chart components of the axis tetrad.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Lemma F.2 (Station array). On the class of Appendix F.4, let H, K have C 5 norms at most KH"
+  },
+  {
+   "id": "uts-proposition-27",
+   "paper": "uts",
+   "kind": "proposition",
+   "number": "27",
+   "label": "prop:bianchi-ix",
+   "title": "Development; Exact vacuum counterexample",
+   "pdf_page": 115,
+   "section": {
+    "number": "M.5",
+    "title": "Limitations of extreme-only development"
+   },
+   "statement_tex": "\\label{prop:bianchi-ix}\nIn diagonal vacuum Bianchi IX let $c$, $\\psi$, $Y$, $x_0$ and $v$ be as above. At $x_0$ the constraint holds, $c=0$; the point is strict type~I with $Q(x_0)=(-2+i,-2-4i,4+3i)$; $\\operatorname{rank}DY=5$; and $DY(v)=0$, $D\\ddot\\psi(v)=55397-56871i$, $D\\Real I(v)=-3099$, $D\\Imag I(v)=17607$. By the implicit function theorem there are actual nearby vacuum data with matching registered extremes and first rates everywhere on their slices, and different accelerations. The matched variation $(-3099,17607)$ of $(\\Real I,\\Imag I)$ and the variation $(269,-42)$ of a unit proper-time shift have determinant $-4606125$, and $\\det D(Y,\\Real I)=15495/4$.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": null,
+   "cites": [],
+   "macros_used": [
+    "\\Imag",
+    "\\Real"
+   ],
+   "match_evidence": "Proposition 27 (Development; Exact vacuum counterexample). In diagonal vacuum Bianchi IX let"
+  },
+  {
+   "id": "letter-theorem-1",
+   "paper": "letter",
+   "kind": "theorem",
+   "number": "1",
+   "label": "thm:main",
+   "title": "Generic obstructions to scalar completion",
+   "pdf_page": 3,
+   "section": {
+    "number": "III",
+    "title": "Generic obstructions to scalar completion"
+   },
+   "statement_tex": "\\label{thm:main}\nLet $S_N$ denote the covector of Sec.~\\ref{sec:set} on the regular Petrov type-I region of a real-analytic vacuum spacetime, and let $b$ denote the geodesic and shear-defect covector of the curvature-selected transverse frame on each of its three branches.\n\n\\emph{(i) Analytic dichotomy.}\nOn a connected real-analytic vacuum spacetime, each of the two differential obstruction forms $\\Omega_1$ and $\\Omega_2$ either vanishes identically on the type-I region or is nonzero on an open dense subset of the spacetime.\n\n\\emph{(ii) Exact vacuum realization.}\nBoth forms are nonzero on open dense subsets of a connected neighbourhood of the initial hypersurface in the real-analytic vacuum development of the three-center Brill--Lindquist data specified in Sec.~\\ref{sec:wit}.\n\n\\emph{(iii) Genericity.}\nAmong germs of analytic vacuum metrics at a point, the simultaneous nonvanishing of $\\Omega_1$, $\\Omega_2$, $d\\tilde S\\wedge d\\tilde S$ for the rescaled covector $\\tilde S$ of Sec.~\\ref{sec:set}, and $\\Omega_3$ on all three transverse branches is open and dense in the $k$-jet topology for every $k\\ge4$.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": "The proof of Theorem~\\ref{thm:main} is in Appendix~\\ref{app:proof}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Theorem 1 (Generic obstructions to scalar completion)."
+  },
+  {
+   "id": "letter-corollary-1",
+   "paper": "letter",
+   "kind": "corollary",
+   "number": "1",
+   "label": "cor:fails",
+   "title": "Generic exclusions",
+   "pdf_page": 3,
+   "section": {
+    "number": "III",
+    "title": "Generic obstructions to scalar completion"
+   },
+   "statement_tex": "\\label{cor:fails}\nFor a generic analytic vacuum germ in the topologies of Theorem~\\ref{thm:main}(iii), $S_N$ is not a gradient and admits no nonvanishing local $C^1$ integrating factor.\nNor does it admit a three-scalar representation $S_N=F_1\\,dI+F_2\\,dJ+F_3\\,d\\psi$ near the point, Eq.~(\\ref{eq:tsp}), with $\\psi$ any $C^2$ complex function and $F_1$, $F_2$, $F_3$ holomorphic functions of the values $(I,J,\\psi)$.\n$S_N$ has maximal Darboux class four.\nThe corresponding generic conclusions hold for $\\tilde S$ and, on every transverse branch, for $b$.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": "Theorem~\\ref{thm:main} follows: (i) from the identity theorem for real-analytic forms (Sec.~\\ref{sec:why}), (ii) from (i) and Proposition~\\ref{prop:wit} on the vacuum development of the BL data, whose 4-jets at $p$ and $p'$ are those of the witness, and (iii) from Proposition~\\ref{prop:wit} by the density mechanism of Sec.~\\ref{sec:why}; Corollary~\\ref{cor:fails}, including the Darboux statement and the transfer to $\\tilde S$ and $b$, follows below.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Corollary 1 (Generic exclusions). For a generic ana-",
+   "proof_place": "In the Letter, “below” is the paragraph “Darboux class and the transfer to S̃ and b”, which closes Section III."
+  },
+  {
+   "id": "letter-proposition-1",
+   "paper": "letter",
+   "kind": "proposition",
+   "number": "1",
+   "label": "prop:wit",
+   "title": null,
+   "pdf_page": 3,
+   "section": {
+    "number": "III",
+    "title": "Generic obstructions to scalar completion"
+   },
+   "statement_tex": "\\label{prop:wit}\nLet $p$ and $p'$ be the two points of the Brill--Lindquist witness defined in Sec.~\\ref{sec:wit}.\n(a) At each $q\\in\\{p,p'\\}$, $\\Omega_1$ is nonzero, hence $d(\\mu S_N)(q)\\ne0$ for every $C^1$ function $\\mu$ with $\\mu(q)\\ne0$: $S_N$ has no local integrating factor near either point.\n(b) At each $q\\in\\{p,p'\\}$, $\\Omega_2$ is nonzero, so for every $C^2$ complex function $\\psi$, $S_N$ is not of the form (\\ref{eq:tsp}) near $q$: there is no three-scalar representation with holomorphic coefficients near either point.\n(c) The forms $d\\tilde S\\wedge d\\tilde S$ and, on every branch, $\\Omega_3$ are nonzero at $p$ and $p'$ as well.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": "The proofs of Proposition~\\ref{prop:wit} and Remark~\\ref{rem:zv} are in \\cite[Sec.~4]{SM}, of Proposition~\\ref{prop:boundary} in \\cite[Sec.~6]{SM} and of Corollary~\\ref{cor:onejet} in \\cite[Sec.~5]{SM}; the witness tables are in \\cite[Sec.~15]{SM}, the closed-form vacua in \\cite[Sec.~7]{SM} and the Lean statements in \\cite[Sec.~11]{SM}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 1. Let p and p′ be the two points of the"
+  },
+  {
+   "id": "letter-proposition-2",
+   "paper": "letter",
+   "kind": "proposition",
+   "number": "2",
+   "label": "prop:boundary",
+   "title": null,
+   "pdf_page": 5,
+   "section": {
+    "number": "VII",
+    "title": "Classes with a scalar description"
+   },
+   "statement_tex": "\\label{prop:boundary}\nLet a vacuum type-I region carry an abelian two-parameter isometry group acting orthogonally transitively on two-dimensional non-null orbits, so that locally\n\\begin{equation}\ng=g_{AB}(x)\\,dx^A dx^B+\\gamma_{ij}(x)\\,dy^i dy^j.\\label{eq:ot}\n\\end{equation}\n(a) Then, in the coordinates of (\\ref{eq:ot}), $S_N$ and, at regular points, $\\tilde S$ and on each branch $b$ have no component along $dy^i$ and depend on $x$ only.\n(b) Hence $\\Omega_1$, $\\Omega_2$ and $S_N\\wedge dI\\wedge dJ$ vanish identically, and likewise for $\\tilde S$ and $b$ at regular points.\n(c) If the germ is real-analytic and $dI\\wedge dJ\\ne0$ at $p$, then near $p$\n\\begin{equation}\nS_N=a(I,J)\\,dI+c(I,J)\\,dJ,\\label{eq:ac}\n\\end{equation}\nwith $a$, $c$ holomorphic functions of the values $(I,J)$.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": "The proofs of Proposition~\\ref{prop:wit} and Remark~\\ref{rem:zv} are in \\cite[Sec.~4]{SM}, of Proposition~\\ref{prop:boundary} in \\cite[Sec.~6]{SM} and of Corollary~\\ref{cor:onejet} in \\cite[Sec.~5]{SM}; the witness tables are in \\cite[Sec.~15]{SM}, the closed-form vacua in \\cite[Sec.~7]{SM} and the Lean statements in \\cite[Sec.~11]{SM}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Proposition 2. Let a vacuum type-I region carry an"
+  },
+  {
+   "id": "letter-corollary-2",
+   "paper": "letter",
+   "kind": "corollary",
+   "number": "2",
+   "label": "cor:onejet",
+   "title": null,
+   "pdf_page": 5,
+   "section": {
+    "number": "VII",
+    "title": "Classes with a scalar description"
+   },
+   "statement_tex": "\\label{cor:onejet}\nConsider the analytic vacuum germs whose curvature one-jet at a point lies in an open set containing the jet at the Brill--Lindquist origin.\nNo rule writes $S_N$, on every one of them, in the form (\\ref{eq:sum}) with finitely many natural scalars $h_a$ that are $C^1$ as functions on the space of curvature one-jets, complex conjugates allowed, and coefficients $f_a$ given by functions of that jet.",
+   "grid": {
+    "domains": [],
+    "questions": [],
+    "source_sentence": null
+   },
+   "proof_pointer": "The proofs of Proposition~\\ref{prop:wit} and Remark~\\ref{rem:zv} are in \\cite[Sec.~4]{SM}, of Proposition~\\ref{prop:boundary} in \\cite[Sec.~6]{SM} and of Corollary~\\ref{cor:onejet} in \\cite[Sec.~5]{SM}; the witness tables are in \\cite[Sec.~15]{SM}, the closed-form vacua in \\cite[Sec.~7]{SM} and the Lean statements in \\cite[Sec.~11]{SM}.",
+   "cites": [],
+   "macros_used": [],
+   "match_evidence": "Corollary 2. Consider the analytic vacuum germs whose"
+  }
+ ],
+ "extraction_gaps": [
+  {
+   "id": "uts-proposition-1",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-classification-1",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-3",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-10",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-11",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-12",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-theorem-13",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-14",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-16",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-theorem-17",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-18",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-19",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-theorem-20",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-21",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-22",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-23",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-lemma-C.1",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "uts-lemma-C.1",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-24",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-25",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-proposition-26",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "uts-lemma-F.1",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "uts-lemma-F.1",
+   "field": "proof_pointer",
+   "reason": "a proof environment follows directly; no sentence says where the proof is"
+  },
+  {
+   "id": "uts-lemma-F.2",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "uts-lemma-F.2",
+   "field": "proof_pointer",
+   "reason": "a proof environment follows directly; no sentence says where the proof is"
+  },
+  {
+   "id": "uts-proposition-27",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "uts-proposition-27",
+   "field": "proof_pointer",
+   "reason": "no sentence saying where the proof is was found"
+  },
+  {
+   "id": "letter-theorem-1",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "letter-corollary-1",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "letter-proposition-1",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "letter-proposition-2",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  },
+  {
+   "id": "letter-corollary-2",
+   "field": "grid.source_sentence",
+   "reason": "no domain or question named in or directly around the environment"
+  }
+ ]
+}

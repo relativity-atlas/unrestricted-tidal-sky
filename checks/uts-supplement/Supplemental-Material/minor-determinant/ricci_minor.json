@@ -1,0 +1,15 @@
+{
+ "computed": {
+  "det_ratio_to_paper": "1",
+  "minor_det": "(zeta - 3)**7*(zeta + 3)**7/(15116544*zeta**4)",
+  "rank_M": 13,
+  "three_two_forms_in_kernel": true
+ },
+ "manuscript": {
+  "minor_det": "(zeta**2 - 9)**7/(15116544*zeta**4)",
+  "rank_M": 13
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

@@ -1,0 +1,21 @@
+{
+ "computed": {
+  "d_Im_omega_dr_dy": "(4*alpha_PD*q**2*r**2 - 4*alpha_PD*q**2*y**2)/(r**4 + 2*r**2*y**2 + y**4)",
+  "line1_dK_minus_rhs_dr_dy": [
+   "0",
+   "0"
+  ],
+  "q2_dT_wedge_d_abs_s_inv2_dr_dy": "(4*alpha_PD*q**2*r**2 - 4*alpha_PD*q**2*y**2)/(r**4 + 2*r**2*y**2 + y**4)"
+ },
+ "manuscript": {
+  "d_Im_omega_dr_dy": "4*alpha_PD*q**2*(r**2 - y**2)/(r**2 + y**2)**2",
+  "line1_dK_minus_rhs_dr_dy": [
+   "0",
+   "0"
+  ],
+  "q2_dT_wedge_d_abs_s_inv2_dr_dy": "4*alpha_PD*q**2*(r**2 - y**2)/(r**2 + y**2)**2"
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

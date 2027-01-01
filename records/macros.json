@@ -1,0 +1,204 @@
+{
+ "macros": [
+  {
+   "paper": "uts",
+   "name": "\\doi",
+   "command": "newcommand",
+   "args": 1,
+   "body": "\\href{https://doi.org/#1}{\\nolinkurl{doi:#1}}",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\arxiv",
+   "command": "newcommand",
+   "args": 1,
+   "body": "\\href{https://arxiv.org/abs/#1}{\\nolinkurl{arXiv:#1}}",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\headrulewidth",
+   "command": "renewcommand",
+   "args": 0,
+   "body": "0.25pt",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\dd",
+   "command": "newcommand",
+   "args": 0,
+   "body": "\\mathrm d",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\Real",
+   "command": "newcommand",
+   "args": 0,
+   "body": "\\operatorname{Re}",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\Imag",
+   "command": "newcommand",
+   "args": 0,
+   "body": "\\operatorname{Im}",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\norm",
+   "command": "newcommand",
+   "args": 1,
+   "body": "\\lVert#1\\rVert",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\src",
+   "command": "newcommand",
+   "args": 0,
+   "body": "\\mathcal S",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\Kerr",
+   "command": "newcommand",
+   "args": 0,
+   "body": "\\mathcal K",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\floatpagefraction",
+   "command": "renewcommand",
+   "args": 0,
+   "body": ".83",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\topfraction",
+   "command": "renewcommand",
+   "args": 0,
+   "body": ".89",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\textfraction",
+   "command": "renewcommand",
+   "args": 0,
+   "body": ".08",
+   "source_file": "The-Unrestricted-Tidal-Sky.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\UTSsky",
+   "command": "newcommand",
+   "args": 1,
+   "body": "%\n  \\node[transform shape,inner sep=0pt,outer sep=0pt] at (0,0)\n    {\\includegraphics[width=2cm]{figures/sky-#1.pdf}};\n  \\csname UTSmarks#1\\endcsname",
+   "source_file": "figures/atlas-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\UTSlegend",
+   "command": "newcommand",
+   "args": 0,
+   "body": "%\n  \\foreach \\colour [count=\\i from 0] in {F5F1E6,E2EAE3,C7DEDA,A3C8C8,7DAEB4,588E9A,397587,285E72,1B495C,123547}{%\n   \\definecolor{utsband}{HTML}{\\colour}\n   \\fill[utsband] (.28*\\i,0) rectangle ++(.28,.13);}\n  \\draw[guideline,line width=.3pt] (0,0) rectangle (2.8,.13);\n  \\foreach \\x/\\v in {0/0,1.4/0.2,2.8/0.4}\n    \\node[anchor=north,font=\\footnotesize,inner sep=1pt] at (\\x,0) {$\\v$};",
+   "source_file": "figures/atlas-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkySelect",
+   "command": "newcommand",
+   "args": 2,
+   "body": "\\begin{scope}[shift={(#1,#2)}]\n \\draw[ocean,line width=.85pt,fill=white] (0,0) circle[radius=2.65pt];\n \\fill[ocean] (0,0) circle[radius=1.1pt];\\end{scope}",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkyRestrict",
+   "command": "newcommand",
+   "args": 2,
+   "body": "\\begin{scope}[shift={(#1,#2)}]\n \\draw[night,line width=.72pt,fill=white] (0,0) circle[radius=3.2pt];\n \\draw[night,line width=.65pt] (0,0) circle[radius=1.65pt];\\end{scope}",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkyUnstable",
+   "command": "newcommand",
+   "args": 2,
+   "body": "\\begin{scope}[shift={(#1,#2)}]\n \\draw[amber,line width=.9pt] (-.16,0)--(-.045,0)--(.15,.095) (-.045,0)--(.15,-.095);\\end{scope}",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkyCancel",
+   "command": "newcommand",
+   "args": 2,
+   "body": "\\begin{scope}[shift={(#1,#2)}]\n \\draw[ocean,line width=.84pt] (-.15,.098)--(.020,0)--(-.15,-.098) (.020,0)--(.14,0);\n \\draw[night,line width=.68pt] (.145,-.075)--(.145,.075);\\end{scope}",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkyKey",
+   "command": "newcommand",
+   "args": 1,
+   "body": "\\begin{scope}[shift={(0,#1)}]\n \\draw[guideline,line width=.43pt] (0,.35)--(16,.35);\n \\SkySelect{.18}{0}\\node[sky fine] at (.5,0) {selection};\n \\SkyRestrict{3.45}{0}\\node[sky fine] at (3.79,0) {regional restriction};\n \\SkyUnstable{8.23}{0}\\node[sky fine] at (8.59,0) {unstable inverse};\n \\SkyCancel{13.01}{0}\\node[sky fine] at (13.35,0) {cancellation};\n\\end{scope}",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkyHero",
+   "command": "newcommand",
+   "args": 1,
+   "body": "%\n \\begin{scope}[shift={(8,0)},scale=6.06]\n  \\UTSsky{I}\n  \\ifnum#1=1\n  \\foreach \\ray in {A,B,C}{\n   \\edef\\spot{\\noexpand\\coordinate (screenpoint) at \\csname UTSspot\\ray\\endcsname;}\\spot\n   \\begin{scope}[shift={(screenpoint)},rotate=\\csname UTSangle\\ray\\endcsname]\n    \\fill[white,opacity=.92] (0,0) circle[radius=.040cm];\n    \\draw[night,line width=.76pt] (-.039,0)--(.039,0);\n    \\draw[night,line width=.58pt,dash pattern=on 1.15pt off .65pt] (0,-.039)--(0,.039);\n   \\end{scope}}\n  \\fi\n \\end{scope}\n \\node[sky fine] at (.06,2.62) {Calibrated type-I sky};\n \\begin{scope}[shift={(.15,2.17)}]\\draw[night,fill=white,line width=.65pt] (0,0) circle[radius=2.6pt];\\end{scope}\n \\node[sky fine] at (.35,2.17) {principal direction};\n \\node[sky fine] at (13.05,2.62) {Tidal magnitude \\( |T| \\)};\n \\begin{scope}[shift={(13.07,2.15)},scale=.94]\\UTSlegend\\end{scope}\n",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "uts",
+   "name": "\\SkyBranches",
+   "command": "newcommand",
+   "args": 0,
+   "body": "%\n \\draw[sky stem] (8,-3.04)--(8,-3.40) (2.47,-3.68)--(2.47,-3.40)--(13.50,-3.40)--(13.50,-3.68) (8,-3.40)--(8,-3.68);\n \\draw[guideline,line width=.62pt] (0,-3.83)--(4.98,-3.83) (5.57,-3.83)--(10.45,-3.83) (11.04,-3.83)--(16,-3.83);\n \\node[sky scope] at (.06,-4.28) {Event};\n \\node[sky scope] at (5.63,-4.28) {Region};\n \\node[sky scope] at (11.10,-4.28) {Transition};\n",
+   "source_file": "figures/bookend-style.tex"
+  },
+  {
+   "paper": "letter",
+   "name": "\\sub",
+   "command": "newcommand",
+   "args": 1,
+   "body": "$_{#1}$",
+   "source_file": "Scalar-potential-obstructions.tex"
+  },
+  {
+   "paper": "letter",
+   "name": "\\pv",
+   "command": "newcommand",
+   "args": 2,
+   "body": "#2",
+   "source_file": "Scalar-potential-obstructions.tex"
+  },
+  {
+   "paper": "letter",
+   "name": "\\pl@paragraph",
+   "command": "let",
+   "args": 0,
+   "body": "\\paragraph",
+   "source_file": "Scalar-potential-obstructions.tex"
+  },
+  {
+   "paper": "letter",
+   "name": "\\paragraph",
+   "command": "renewcommand",
+   "args": 0,
+   "body": "\\par\\medskip\\pl@paragraph",
+   "source_file": "Scalar-potential-obstructions.tex"
+  }
+ ]
+}

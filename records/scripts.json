@@ -1,0 +1,429 @@
+{
+ "archive": {
+  "what": "the archive of scripts deposited with the paper on Zenodo",
+  "record_doi": "10.5281/zenodo.24866146",
+  "md5": "68ce87e81c027fd0cd4047b5e53f2a3c",
+  "sha256": "cd97bad8391cbf6174a483f66533281b17dc5007c47a1f1b6576ad4800e5cb8d"
+ },
+ "members": [
+  {
+   "name": "Supplemental-Material/MANIFEST.json",
+   "size": 12364,
+   "sha256": "ced9675bc7a466b4137e279cddcafb793b33b8d39a405203c59cddb8dea1ac36"
+  },
+  {
+   "name": "Supplemental-Material/README.txt",
+   "size": 3716,
+   "sha256": "f81c690c3b40c2a6dd6d5033b300abc4c0261e886ee158e297fb14b1754f4bf8"
+  },
+  {
+   "name": "Supplemental-Material/accelerating-witnesses/README.txt",
+   "size": 5859,
+   "sha256": "ec56817cbb218415b2f23d35e091e4d13dd607d515d8d4726b00c97ac82af97e"
+  },
+  {
+   "name": "Supplemental-Material/accelerating-witnesses/accelerating_witnesses.json",
+   "size": 32168,
+   "sha256": "20958c0de9fc0707137d76e52fe595d5a413fd836b01907b2880a79db5b0c355"
+  },
+  {
+   "name": "Supplemental-Material/accelerating-witnesses/accelerating_witnesses.py",
+   "size": 39666,
+   "sha256": "e26a568633ea9187b18fdc8642f9b2442ef1d0a40b007eb085aa9ffadf9b4eeb"
+  },
+  {
+   "name": "Supplemental-Material/bianchi-ix/README.txt",
+   "size": 2354,
+   "sha256": "85ce6545c727fdc256d48402a51a9e0c23e01d909f312ecb286f08666d5fc5fc"
+  },
+  {
+   "name": "Supplemental-Material/bianchi-ix/bianchi_ix_convention.json",
+   "size": 1797,
+   "sha256": "f40f4b9262c1f96833768e8e4ed8841c164966bd9b08586cf756d348f724ec62"
+  },
+  {
+   "name": "Supplemental-Material/bianchi-ix/bianchi_ix_convention.py",
+   "size": 11455,
+   "sha256": "073cb62e66bfb574b3ced809c2541799aeae6188525b430b69ade5ba92caaaf6"
+  },
+  {
+   "name": "Supplemental-Material/bivector-divergences/README.txt",
+   "size": 2080,
+   "sha256": "19b2276ef9a5de7b66d9e923765459c996935f0b74a02587f37a7082e4b7fcca"
+  },
+  {
+   "name": "Supplemental-Material/bivector-divergences/bivector_divergence_convention.json",
+   "size": 1422,
+   "sha256": "ee8e1390c2ca074601c10a381ee47b81beb6381524876e531ac4d899f0c1afb9"
+  },
+  {
+   "name": "Supplemental-Material/bivector-divergences/bivector_divergence_convention.py",
+   "size": 6743,
+   "sha256": "96f575b9b414e04dd0368b8e463c822f4e0e7ecbe4196972bb531f5522a5d608"
+  },
+  {
+   "name": "Supplemental-Material/bridge-families/README.txt",
+   "size": 5597,
+   "sha256": "85ea6034d27d8080fb8aafaa4bcfbacfcfa87ec40491e5a21cc01a8279bdee89"
+  },
+  {
+   "name": "Supplemental-Material/bridge-families/bridge_families.json",
+   "size": 16068,
+   "sha256": "8ff270c718059b0e9e4c62ebaf64777e278ec333b0a011462ce697f73d3410eb"
+  },
+  {
+   "name": "Supplemental-Material/bridge-families/bridge_families.py",
+   "size": 27931,
+   "sha256": "5c5a7e56e5f2398aa2557f6aa54ef2e32364b11f225d680a6bd9da106b49f84b"
+  },
+  {
+   "name": "Supplemental-Material/central-wave-trace-rate/README.txt",
+   "size": 3148,
+   "sha256": "dd9ae2a4f4348d000e837bce7c9bdb991ae61532f59545e63bd9d7c711632711"
+  },
+  {
+   "name": "Supplemental-Material/central-wave-trace-rate/central_wave_rate.json",
+   "size": 1262,
+   "sha256": "7aa6f696d6b3dfc3e56cd53d3ac4a69f916dff6b8d4a97c2a7009c07619c8acc"
+  },
+  {
+   "name": "Supplemental-Material/central-wave-trace-rate/central_wave_rate.py",
+   "size": 21947,
+   "sha256": "0b0bbd4e34a9b4749edf8818df73d08f2c43d4e56bc020903575a9f66a0f5121"
+  },
+  {
+   "name": "Supplemental-Material/charged-spin-reading/README.txt",
+   "size": 995,
+   "sha256": "f676b20f44b70f7490de8b2748c8838f79e75d18c2a4b5cd84f123807b11d45c"
+  },
+  {
+   "name": "Supplemental-Material/charged-spin-reading/spin_reading.json",
+   "size": 399,
+   "sha256": "2a99b07f8e24d38650a8ec9ca45ecf1e2b5d4c37e191de3c7a64d584fa5d9ea8"
+  },
+  {
+   "name": "Supplemental-Material/charged-spin-reading/spin_reading.py",
+   "size": 3797,
+   "sha256": "f1394220ebdae9e6ee33007f6cc107c6bac483c5c9bddea4a86373cbac0b0ba0"
+  },
+  {
+   "name": "Supplemental-Material/first-variation-witness/README.txt",
+   "size": 3636,
+   "sha256": "fbeb1685ee7baef345547848b8e80c94ee4a175737ec1dd6f305caf8a0f827c8"
+  },
+  {
+   "name": "Supplemental-Material/first-variation-witness/first_variation_witness.json",
+   "size": 50510,
+   "sha256": "d84d385e07fedbb0d8042d824f81c3c9d8e4b99d1942dc6f2e022c2c6db28848"
+  },
+  {
+   "name": "Supplemental-Material/first-variation-witness/first_variation_witness.py",
+   "size": 30493,
+   "sha256": "344b51b8846bb348895e7c77f92596e1c76f74f8e132dac1f902d5809637e423"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-extremes/README.txt",
+   "size": 1148,
+   "sha256": "66ed7063c8e3a81c401e1caa54512ac3e84305e50d41745d3b83a2353676e596"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-extremes/gowdy_extremes.json",
+   "size": 804,
+   "sha256": "8e62b81d99d38ff16d52b459744a2e5fbcd6f90e29151b3352d6ffe8074e0f6e"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-extremes/gowdy_extremes.py",
+   "size": 11143,
+   "sha256": "f9f96f1b06084764c8e89627a251c00fdfea38aa0b03a03d41d4517247718fb2"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-rate-recovery/README.txt",
+   "size": 1606,
+   "sha256": "58d4e8a91f20cfbb8d8567dfcbb2805df5da3efa22cb5032dc018a7567c16d01"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-rate-recovery/gowdy_rate_recovery.json",
+   "size": 903,
+   "sha256": "dbfa138859b27167985e6512b4f3848bb2785ae81c0715d0bbf26568337e1be5"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-rate-recovery/gowdy_rate_recovery.py",
+   "size": 15837,
+   "sha256": "3d7d412a7bc2339565209c99abaa9ea1403ad17660317f9a10e5505001f16722"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-source-remainder/README.txt",
+   "size": 3064,
+   "sha256": "3a3ca048d45575499d0cc210e4789a6cb0a4b36fcb2d4a1d95ad1d15fbf51d72"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-source-remainder/gowdy_source_remainder.json",
+   "size": 2358,
+   "sha256": "1866b9c2d73255cc81627460a71a66b8e62f77506d0e45871085ba155eadf232"
+  },
+  {
+   "name": "Supplemental-Material/gowdy-source-remainder/gowdy_source_remainder.py",
+   "size": 13147,
+   "sha256": "aacc1c1fe39c4f6252fd7ebd15411359f774df01989a73083a54eb56044dc01e"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one/README.txt",
+   "size": 2067,
+   "sha256": "ddb4671314680e24d93079f1b4ec1451243436556058f890effad7f13c5c0393"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one/groebner_basis_one.json",
+   "size": 1955,
+   "sha256": "ce45a215a579bf2dc0c3593a77ba7f4a6e2fd450525cbc0115c4ab45ea065d2e"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one/groebner_basis_one.py",
+   "size": 4056,
+   "sha256": "2528fa31847ba961de9da1852d2e3f479dac1db50bdd84cfd410a5779e69b2ff"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one-additions/README.txt",
+   "size": 2260,
+   "sha256": "cb68e59824525e7f09e80e16f983931226a71fe11d571375405fee189b8dcb4d"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one-additions/groebner_certificate.json",
+   "size": 1721,
+   "sha256": "92f1fb26726a4cb05fd1bfd5bc52897cb2603824b7f19d8cb0df6ee214ab8d5e"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one-additions/groebner_certificate.py",
+   "size": 4355,
+   "sha256": "5c8786ef2ef0a6ed2e4b427762c72b8dd890d71b6b89815a71a485b80bb8f199"
+  },
+  {
+   "name": "Supplemental-Material/groebner-basis-one-additions/groebner_cofactors.json",
+   "size": 2003,
+   "sha256": "3e772145fad88a282967ce8c15d42fb4d27d2d2571db10aa9b0fae90cd4847b9"
+  },
+  {
+   "name": "Supplemental-Material/kasner-mass-reading/README.txt",
+   "size": 1291,
+   "sha256": "3be97ccd7393c98e9d42a0647b0655acbe819bfdf3000b1cd1c4c9f6e7b00a20"
+  },
+  {
+   "name": "Supplemental-Material/kasner-mass-reading/kasner_reading.json",
+   "size": 769,
+   "sha256": "30a50f04627f4945dcd5702339ccf94fe5e8166e2f1f572c22cb85d55bdd5242"
+  },
+  {
+   "name": "Supplemental-Material/kasner-mass-reading/kasner_reading.py",
+   "size": 10473,
+   "sha256": "4d5b8b9c157ebbce8111df4e7533b1235a18cdd097870c7abd96b5fbcdcf23e2"
+  },
+  {
+   "name": "Supplemental-Material/mass-wave-row/README.txt",
+   "size": 3591,
+   "sha256": "b2378d4830903e34a8b513ce8859b0d708728a11a9daa4fce850951b1529c8cd"
+  },
+  {
+   "name": "Supplemental-Material/mass-wave-row/mass_wave_row.json",
+   "size": 1907,
+   "sha256": "a8802d2b4ade15411d6705b2e48c9fad03941d7db614002e53cc050879d2a33d"
+  },
+  {
+   "name": "Supplemental-Material/mass-wave-row/mass_wave_row.py",
+   "size": 16122,
+   "sha256": "1c2ebe809eea59a97353ea59a79221439844b030eb8f6e1b705220fb227d5755"
+  },
+  {
+   "name": "Supplemental-Material/mass-wave-source/README.txt",
+   "size": 2243,
+   "sha256": "ca3ad1a8114a61676aef1a493f6a621990a4a04832c9ee9bc5f03d17bfb4fe1b"
+  },
+  {
+   "name": "Supplemental-Material/mass-wave-source/mass_wave_source.json",
+   "size": 577,
+   "sha256": "b26fd01a4d73455e9cb10d1b337bb3340f8f8fc9e661a95491dd81acc53807df"
+  },
+  {
+   "name": "Supplemental-Material/mass-wave-source/mass_wave_source.py",
+   "size": 6472,
+   "sha256": "431c2ea9f7897d4fb4dbc62482e55a92bfe487ecdb8ec2ae12340df7fdd0b07b"
+  },
+  {
+   "name": "Supplemental-Material/matched-kerr-gradients/README.txt",
+   "size": 1475,
+   "sha256": "8d0a32b813b84747b8c7acd06f8058168f7c9ad7c3c9fa81b1d7c1efb3adbe8c"
+  },
+  {
+   "name": "Supplemental-Material/matched-kerr-gradients/gradient_match.json",
+   "size": 594,
+   "sha256": "37da2e3b7119f863a2cc7531bd4e06b2c6a053ef295e60512d0e25f5c321e438"
+  },
+  {
+   "name": "Supplemental-Material/matched-kerr-gradients/gradient_match.py",
+   "size": 4611,
+   "sha256": "e6d3e06c035e561dc2d728f4bc13032fd54bd2c6563e6d8a90a9996f340f90fa"
+  },
+  {
+   "name": "Supplemental-Material/minor-determinant/README.txt",
+   "size": 1475,
+   "sha256": "ac1cade87f303c8ef488f7079b1e1e27758a1a0b5bf04cf8473ef2126f1d2ec1"
+  },
+  {
+   "name": "Supplemental-Material/minor-determinant/ricci_minor.json",
+   "size": 368,
+   "sha256": "036012a719c09668601b017791290ad4ff13469ea444531f9285b218a06100be"
+  },
+  {
+   "name": "Supplemental-Material/minor-determinant/ricci_minor.py",
+   "size": 5781,
+   "sha256": "10604d1acf0c209e028767158da16feb13cd11e1cd37c5c14d088a57179881a8"
+  },
+  {
+   "name": "Supplemental-Material/regularity-tensor/README.txt",
+   "size": 1456,
+   "sha256": "4e87156dc785aaddb336a7fa455e8b41622a70d8cb3d4632a2073140310acdb9"
+  },
+  {
+   "name": "Supplemental-Material/regularity-tensor/regularity_tensor.json",
+   "size": 447,
+   "sha256": "77403a714e581c28d9f9a3c37732a8bf67c82b534f25c530e110bd191b4b0663"
+  },
+  {
+   "name": "Supplemental-Material/regularity-tensor/regularity_tensor.py",
+   "size": 12409,
+   "sha256": "c76330bd52f7d826b7a7a57c4e64a1d880dbc7c3584f21ef90a0ecff19d533d4"
+  },
+  {
+   "name": "Supplemental-Material/robinson-trautman-control/README.txt",
+   "size": 1318,
+   "sha256": "a8b04af63a7aa92ad7664eb590954d0f7bc6149728f85bc29a06b550374e0c5c"
+  },
+  {
+   "name": "Supplemental-Material/robinson-trautman-control/robinson_trautman_control.json",
+   "size": 936,
+   "sha256": "512d50ebe5a937670fa393d261781217fddcdb550a9ec63f3453c59790623eb4"
+  },
+  {
+   "name": "Supplemental-Material/robinson-trautman-control/robinson_trautman_control.py",
+   "size": 11624,
+   "sha256": "6cfaee6b5846a7d6ad9a047d5c5d55e525df5624db23b33fa78a16c0208d3fd7"
+  },
+  {
+   "name": "Supplemental-Material/robinson-trautman-wave/README.txt",
+   "size": 1320,
+   "sha256": "f130a6f286e917b829a5a8db3c5aab75ec063e41b77a717aa70618cfb73f19d5"
+  },
+  {
+   "name": "Supplemental-Material/robinson-trautman-wave/first_order_extreme.json",
+   "size": 695,
+   "sha256": "6a4fc5290829ae687d0c98556cd66c8cbc770ba7b7d6f71a3b0cb6cf3a44a0cf"
+  },
+  {
+   "name": "Supplemental-Material/robinson-trautman-wave/first_order_extreme.py",
+   "size": 7999,
+   "sha256": "823f3f99c4e3081a3d5377b0620f7483b877c2730e7d9fc72db62820adbf4238"
+  },
+  {
+   "name": "Supplemental-Material/sky-shear-difference/README.txt",
+   "size": 2372,
+   "sha256": "6f257ab4084fb34c405354a9fe6436c6a1175cf57912bbe02031f74a5f911d1c"
+  },
+  {
+   "name": "Supplemental-Material/sky-shear-difference/sky_shear_difference.json",
+   "size": 950,
+   "sha256": "9460f7a762b2edd11e6634d72db3cef21b1c3e1516cbbc6d385a2148c8e7dc4e"
+  },
+  {
+   "name": "Supplemental-Material/sky-shear-difference/sky_shear_difference.py",
+   "size": 6361,
+   "sha256": "b79fc0ad453e121a04ba87bdc17556ce18e70e978441de28816d9e956b259774"
+  },
+  {
+   "name": "Supplemental-Material/teukolsky-route-differences/README.txt",
+   "size": 2576,
+   "sha256": "345407fed587df4ca2ec00fa48654c628976aa1c2d616704fcb6057c9cae1647"
+  },
+  {
+   "name": "Supplemental-Material/teukolsky-route-differences/teukolsky_routes.json",
+   "size": 734,
+   "sha256": "1e50fc0462aa62e80b7e9db8fc36e91fa4a27f3952d1005dbf7286ad0296ad01"
+  },
+  {
+   "name": "Supplemental-Material/teukolsky-route-differences/teukolsky_routes.py",
+   "size": 7756,
+   "sha256": "2157dde32defb0f3fc9433ac53c5502930ed7fdb0215fd5d71837e94254b2c9b"
+  },
+  {
+   "name": "Supplemental-Material/trial-reading-twist/README.txt",
+   "size": 2144,
+   "sha256": "39e25bc323291f7df6c8473d24682d650bbd74c6910774a403e84e318f8ea5f1"
+  },
+  {
+   "name": "Supplemental-Material/trial-reading-twist/trial_twist.json",
+   "size": 625,
+   "sha256": "e3efce2413ae1fbc836eb2658298f321b265cb668ecad52c8a86caed68f8208a"
+  },
+  {
+   "name": "Supplemental-Material/trial-reading-twist/trial_twist.py",
+   "size": 4996,
+   "sha256": "3f1b58a3f7b81966c7828eb42c08f044c7619e1397b492d0a14c0b8779c83b44"
+  },
+  {
+   "name": "Supplemental-Material/wave-sources-spin-and-wave/README.txt",
+   "size": 2955,
+   "sha256": "3bdac5a5fd4e6ebe19df5dfcee089a795588c8d3f7d78d479666a91256961d96"
+  },
+  {
+   "name": "Supplemental-Material/wave-sources-spin-and-wave/wave_sources_spin_and_wave.json",
+   "size": 4832,
+   "sha256": "a307b08001e7d8fab817f258b792aa43fb33653fc27c7d3d3a8afa2a7e2913a9"
+  },
+  {
+   "name": "Supplemental-Material/wave-sources-spin-and-wave/wave_sources_spin_and_wave.py",
+   "size": 13861,
+   "sha256": "6026cbb92b49f8d96d8cd7d8dd08c5df0f63c208acb213eb2cbc7c2b62e256fb"
+  },
+  {
+   "name": "Supplemental-Material/wave-trace-rate/README.txt",
+   "size": 1245,
+   "sha256": "2e3ee17f3c62486ce68323cbf174f808d2d861b16ce0c718a860d89fee044550"
+  },
+  {
+   "name": "Supplemental-Material/wave-trace-rate/wave_rate.json",
+   "size": 563,
+   "sha256": "1e759e80eebc04d5ccc1e0c4fc18f2d1b9318d67675d811e344800c63459f8de"
+  },
+  {
+   "name": "Supplemental-Material/wave-trace-rate/wave_rate.py",
+   "size": 10208,
+   "sha256": "084bb9a64d3dc049be97bc3f743a821831bbe321618437c5ace029b4f3fbed7f"
+  }
+ ],
+ "readme_path": "Supplemental-Material/README.txt",
+ "readme_text": "Ancillary files for the paper 'The Unrestricted Tidal Sky'.\n\nEach folder holds one stand-alone script (Python 3 with SymPy only, exact arithmetic throughout), the JSON file\nthe script writes, and a README.txt (groebner-basis-one-additions also holds the certificate data the script reads). Every script defines its objects (metric, frame, the quantities of the\nstatement) from what the paper states, with the paper's text quoted in comments, computes the stated value and\ncompares it exactly with the value written in the paper. Where the paper leaves a convention open, the script\nstates its choice in a comment. Where a sign convention decides the printed values (bianchi-ix and\nbivector-divergences), every combination of the signs was tried and the script runs in the one class of\nconventions that reproduces all printed values; its README states that convention in one sentence. Where a script\nspells out a definition in its own words (teukolsky-route-differences, mass-wave-row, mass-wave-source, trial-reading-twist,\nwave-sources-spin-and-wave), its comments mark it as \"definition used\" and its README lists it.\n\nThe folder bianchi-ix holds one script, which checks the four statements of one paragraph in one run.\n\nThe reference runs were made with Python 3.13 or 3.12 and SymPy 1.14, as each folder states.\n\nTo run a script, change into its folder and type: python3 <script>.py\n\nFolders:\n\naccelerating-witnesses/  the two accelerating type-D vacuum events: metric, tetrad and every printed value\nbianchi-ix/  diagonal vacuum Bianchi IX: rank of DY, DY(v) and the derivative of psi-double-dot, the two determinants\nbivector-divergences/  divergences of the principal bivector and of its dual on Kerr\nbridge-families/  the two analytic families with the same Weyl tensor at the marked event: frame, shear entries, bending and shear rows\ncentral-wave-trace-rate/  normal rate of the wave trace of the central Weyl scalar\ncharged-spin-reading/  spin reading on the charged (A)dS branch\nfirst-variation-witness/  first variation of the shear-derivative combination on a vacuum family through Kerr\ngowdy-extremes/  defining relation of the two Gowdy extremes\ngowdy-rate-recovery/  the two Gowdy rates recover both characteristic derivatives\ngowdy-source-remainder/  lower-order remainder of the Gowdy source at the marked event\ngroebner-basis-one/  exact elimination over the rationals whose ideal has Groebner basis one\ngroebner-basis-one-additions/  explicit certificate for the elimination of groebner-basis-one\nkasner-mass-reading/  mass reading on a Kasner metric\nmass-wave-row/  the mass x wave row of the source table and the mixed Einstein component\nmass-wave-source/  mass x wave second-order source of the lower extreme equation on the Robinson-Trautman wave\nmatched-kerr-gradients/  a plane-exchanged vacuum event and a matched Kerr event share w and all gradient products\nminor-determinant/  determinant of the 13 x 13 minor of the linearized Ricci identities\nregularity-tensor/  the regularity tensor Q(e, e) on a vector\nrobinson-trautman-control/  strict type-II Robinson-Trautman control: spin coefficients, Weyl scalars, Bianchi residual\nrobinson-trautman-wave/  first-order lower extreme of the Robinson-Trautman quadrupole wave\nsky-shear-difference/  shear difference of two formal first jets with the same quartic\nteukolsky-route-differences/  signed differences between the eliminated Teukolsky expressions and the projected Weyl operator\ntrial-reading-twist/  trial reading and imaginary twist on the charged accelerating chart\nwave-sources-spin-and-wave/  spin x wave and wave x wave rows of the source table\nwave-trace-rate/  normal rate of the wave trace on the static strict type-I seed\n",
+ "folder_readmes": {
+  "Supplemental-Material/accelerating-witnesses/README.txt": "accelerating-witnesses\n======================\n\nWhat the script computes\nFor R = 1 and R = 2 the script writes down the accelerating twisting vacuum metric named in the paper\n(Plebanski-Demianski in the Griffiths-Podolsky normalized rotating form, acceleration and twist one, mass\nparameter R^3/8, NUT parameter zero, remaining constants k = R^4 and eps = R^2/4 + R^6), checks that its Ricci\ntensor vanishes identically (exact rational-function arithmetic in the two non-ignorable coordinates), and at\nthe event p = 0, r = R computes in the repeated-ray tetrad: Psi_2; rho, mu, tau, pi; the screen bracket B and its\nlength; N|B|, N log|B|, the screen turning omega_scr(E); N log|Psi_2| and N arg Psi_2; w, Dw, Delta w, Nw; and the\nmass reading in three ways (the frame formula of the appendix, Eq. (optmass), and the tetrad-free Eq. (mass)).\nIt compares each with the printed value, then the printed comparisons between the two events (the gradient\ndifference -9 e^3, the conformal shift df = 3 e^3 that maps tau, pi at R = 1 to those at R = 2, the station slope\n-6 and the bound 11/2, and three pieces of algebra printed with the families: the extreme ratios, the\nexpansion differences and the determinant 8ca^2). It also checks seven identities the paper states for these\nquantities (Eq. long, S = tau + conj(pi) = |B|/sqrt2, Eq. screen, N log|Psi_2| = 3 sqrt2 Im tau, the real-screen\nsplit, Goldberg-Sachs, |tau| = |pi|).\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix on the local analytic realizations:\n    At $t=0$ the radii $R=1,2$ label different accelerating type-D vacua. In the normalized rotating form of\n    Griffiths and Podolsk\\'y \\cite{gp}, their acceleration and twist parameters are one, their mass parameter is\n    $R^3/8$, their NUT parameter is zero, and the remaining constants are $R^4$ and $R^2/4+R^6$. [...] At $p=0,\\ r=R$\n    these metrics give precisely the common longitudinal data and the different mixed coefficients used in\n    Section~\\ref{sec:survives}.\nSection \"Two vacuum events with different transverse slopes\":\n    At the marked radii $R=1,2$, with the tetrad and orientation of Appendix~\\ref{app:observations-B}, both have \\[\n    \\rho=\\mu=\\frac1{\\sqrt2},\\qquad B=2E. \\] Their mixed coefficients are \\[\n    \\tau=\\pi=\\frac{1-iR^2}{\\sqrt2}. \\] [...] magnitude slopes of $-3$ and $-12$ along $N$. The phase slope is $-3$ in\n    both. [...] the corresponding curvature mass readings are $5$ and $65$\nand, in the same section, \"$N|B|=-2$ and $-8$ along $N$\"; appendix on the real-screen calculation: \"At the $R=1$\nevent [...] $N\\log|B|=-1$ and $\\omega_{\\rm scr}(E)=-1$\"; appendix on the mass scalar: \"$w=2$, $Dw=-\\sqrt2$,\n$\\Delta w=\\sqrt2$ and $Nw=2(R^2+i)$. Thus $\\Real[2/w-2Dw\\,\\Delta w+(Nw)^2]=1+4R^4$\".\n\nConventions\nItems 1 to 5 are printed in the paper (appendix \"Analytic vacuum realization of the optical counterexample\":\nthe metric, the assignment k = R^4 and eps = R^2/4 + R^6, the null legs with dr(l) < 0, the orientation of the\nchart, and w as the real cube root of -1/Psi_2); the script uses them as printed. What the other assignment\nor the other signs would give (in items 2 to 4) is the script's own check, not a statement of the paper.\nItem 6 is the script's own computational convention.\n1. The metric: g = Omega^-2 [Q/Sig (dt - p^2 ds)^2 - Sig/Q dr^2 - Sig/P dp^2 - P/Sig (dt + r^2 ds)^2],\n   P = k + 2n p - eps p^2 + 2m p^3 - k p^4, Q = k - 2m r + eps r^2 - 2n r^3 - k r^4, Omega = 1 - p r,\n   Sig = r^2 + p^2, signature (+---), m = R^3/8, n = 0.\n2. The order of the two remaining constants: (k, eps) = (R^4, R^2/4 + R^6). Then P(0) = Q(R) = R^4 at the event.\n   The other order (k, eps) = (R^2/4 + R^6, R^4) is also Ricci-flat with Psi_2 = -1/8, but it reproduces none of\n   the printed optical values in any tetrad class: at R = 1 it gives Q(R) = 3/4, rho mu = 3/8, |B| = sqrt5 and the\n   mass reading 4; at R = 2 the event lies where Q < 0 (r timelike), with mass reading 16.\n3. The tetrad: l and n are the two repeated principal null directions, l.n = 1, and l is the one pointing to\n   decreasing r (dr(l) < 0). The time orientation does not matter: both signs of dt(l) give every printed value.\n   With dr(l) > 0 instead, rho, mu, Dw and Delta w change sign.\n4. The orientation of the chart: dt^ds^dr^dp is positive. With the paper's rule eps(l,n,m,mbar) = -i and\n   m = (E + iN)/sqrt2 this fixes N. With the opposite chart orientation tau and pi become their complex\n   conjugates and N|B|, N log|Psi_2|, Re Nw, N log|B| and omega_scr(E) change sign; rho, mu, |B|, Psi_2, the\n   phase slope -3, w, Dw, Delta w and the mass readings do not change.\n5. w is the real cube root of -1/Psi_2; e^3 is the covector of the frame (U, e_1, E, N) with e^3(N) = 1.\n6. For the conformal shift the script uses g -> e^{2f} g with l, n, m scaled by e^{-f}, f = 0 at the event; then\n   tau -> tau - delta f and pi -> pi + deltabar f (the derivation is in a comment).\n\nHow to run it\nFrom inside this folder: python3 accelerating_witnesses.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs and conventions, each\ncomputed value beside the printed value with the word AGREES or DIFFERS (exact comparison), the table of all\neight tetrad classes, the result for the other order of the constants, and the Python and SymPy versions, and\nwrites accelerating_witnesses.json beside itself. Exit code 0 if and only if every comparison AGREES.\nControl: python3 accelerating_witnesses.py --mutate orientation_plus_i replaces the orientation rule\neps(l,n,m,mbar) = -i by +i; it must report DIFFERS (tau = (1 + i)/sqrt2 and N|B| = +2 at R = 1) and exit 1; its\nJSON is written to the current working directory.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\nabout 1.3 minutes on the reference run\n",
+  "Supplemental-Material/bianchi-ix/README.txt": "bianchi-ix\n==========\n\nWhat the script computes\nIn the six variables (n1, n2, n3, h1, h2, h3) of diagonal vacuum Bianchi IX the script builds the orthonormal\nframe with [e_j, e_k] = +n_i e_i and [e_0, e_i] = -h_i e_i, its curvature, the vacuum evolution, the electric and\nmagnetic Weyl parts and the self-dual eigenvalues Q_i, and evaluates at the stated strict type-I base point every\nprinted quantity of the paragraph: Q(x_0), rank DY, DY(v), D psi-ddot(v), D Re I(v), the matched variation of\n(Re I, Im I), the unit time-shift variation, their determinant, and det D(Y, Re I). The statements it\nchecks are the four listed below.\n\nThe convention\nThe paper states the convention. The script keeps the three signs (electric part, orientation, Weyl scalars) as\nswitches: of their eight combinations exactly one class reproduces all printed values at once, and it is the one\nthe paper states; the script runs in that convention, fixed and documented at its top:\n    The printed values hold when the self-dual eigenvalues are Q_i = -E_ii + i B_ii with\n    E_ij = C(e_0,e_i,e_0,e_j), the Weyl tensor with all indices down taken in the signature (+---) of the\n    paper, and B_ij = epsilon_i^{kl} D_k K_lj with epsilon_123 = +1 as stated; equivalently, Q_i = E_ii + i B_ii\n    with E_ij formed from the Weyl tensor in the opposite signature (-+++).\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Wave-source recovery and limitations of extreme-only evolution', subsection\n'Limitations of extreme-only development':\n    At a strict-I base point the existing calculation gives $\\operatorname{rank}DY=5$.\n    [...]\n    DY(v)=0,\\qquad D\\ddot\\psi(v)=55397-56871i\n    [...]\n    Their determinant is $-4606125$.\n    [...]\n    Conversely $\\det D(Y,\\Real I)=15495/4$ there\n\nHow to run it\nFrom inside this folder: python3 bianchi_ix_convention.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints each computed value, the value\nstated in the paper, AGREES or DIFFERS per quantity and for the whole (the result of exact comparisons), and the\nPython and SymPy versions, and writes bianchi_ix_convention.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.01 minutes (about 0.6 seconds) on the reference run\n",
+  "Supplemental-Material/bivector-divergences/README.txt": "bivector-divergences\n====================\n\nWhat the script computes\nOn Kerr (Boyer-Lindquist coordinates, Kinnersley tetrad, U = l ^ n and *U = i m ^ mbar as the paper states) the\nscript computes the divergences delta_F U and delta_F(*_F U) in the conventions of the paper (g_F = -g,\ndelta_F = -div, *_F = -*, contractions in g_F), with w = (r - i a cos(theta))/M^(1/3), and compares both with the\ntwo displayed lines, together with the ordered incidence of the gradients.\n\nThe convention\nThe paper states that the divergence is contracted on the first index of the bivector. The script keeps that index\n(first or second) and the sign in delta_F = -div as switches: of the four combinations exactly one class reproduces\nboth displayed lines, and it is the one the paper states; the script runs in that convention, fixed and documented\nat its top:\n    The two displayed lines hold with delta_F = -div as stated when the divergence contracts the derivative\n    with the first index of the bivector, (div F)_a = nabla^b F_ba, indices moved with g_F.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Which type-D geometries pass the two tests?', subsection 'The\ntwo-coordinate family and its principal planes':\n    \\delta_F U_{\\rm FS}&=\\frac{2\\Real w}{|w|^2}\n           \\left[U_{\\rm FS}(\\dd\\Real w)+(\\star_F U_{\\rm FS})(\\dd\\Imag w)\\right],\\\\\n    \\delta_F(\\star_F U_{\\rm FS})&=\\frac{2\\Imag w}{|w|^2}\n           \\left[U_{\\rm FS}(\\dd\\Real w)+(\\star_F U_{\\rm FS})(\\dd\\Imag w)\\right].\n\nHow to run it\nFrom inside this folder: python3 bivector_divergence_convention.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints each computed value, the value\nstated in the paper, AGREES or DIFFERS per line and for the whole (the result of exact comparisons), and the\nPython and SymPy versions, and writes bivector_divergence_convention.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.1 minutes (about 6 seconds) on the reference run\n",
+  "Supplemental-Material/bridge-families/README.txt": "bridge-families\n===============\n\nWhat the script computes\nFrom the time-symmetric initial data h = u^4 delta, K = 0 of the paper, with\nu = 1 + 1/r + epsilon (x^2 - y^2)(1 + r^-5) + d (x^2 - y^2)(z - 1), d = epsilon or epsilon^2, the script computes\nat the marked point p = (0, 0, 1): that u is harmonic (the vacuum constraints hold), the Weyl scalars\nPsi_0 ... Psi_4 and zeta = Psi_0/Psi_2 in the symmetric transverse frame, and from the first derivatives of the\nRicci tensor of h: lambda in b = (lambda, -lambda, 0, 0), dzeta(l), X(l) and the vanishing of the other slots.\nIt then writes epsilon = 3 tau^2/(4(1 + tau^4)), checks that the principal quartic has the roots +-i tau, +-i/tau,\nand computes the bending and the shear of the four principal rays exactly, for the unit-energy rays L = U + u-hat\nwith screen orthogonal to U and, separately, in the frame l' = l + zbar m + z mbar + |z|^2 n, m' = m + z n of the\npaper's rate appendix, and takes their leading terms in tau. It compares every value with the printed one,\nincluding the orders in |zeta| stated in the proposition and the boost factor 2 between the two frames.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, proposition \"Transition . visibility\" and the paragraph \"Event data of the pair\":\n    Take the time-symmetric vacuum initial data \\(h=u^4\\delta\\), \\(K_{ij}=0\\) with \\[\n    u=1+1/r+\\epsilon(x^2-y^2)(1+r^{-5})+d(x^2-y^2)(z-1),\\qquad d\\in\\{\\epsilon,\\epsilon^2\\},\n    \\] at the marked point \\(p=(0,0,1)\\) [...]\n    \\Psi=\\left(-\\frac{\\epsilon}{4},0,-\\frac1{32},0,-\\frac{\\epsilon}{4}\\right),\\qquad \\zeta=8\\epsilon [...]\n    \\epsilon=\\frac{3\\tau^2}{4(1+\\tau^4)}. [...] These refer to the unit-energy rays $L=U+\\hat u$ of the registered\n    observer $U=(l+n)/\\sqrt2$, where $\\hat u$ is the unit spatial direction of the ray and the screen leg is\n    orthogonal to $U$.\nwith the table (lambda = 3 sqrt2 d/(128 epsilon^2 - 18), dzeta(l) = -dzeta(n) = sqrt2 d/2,\nX(l) = -X(n) = sqrt2 (256 epsilon^2 + 9) d/(6(64 epsilon^2 - 9)), largest bending sqrt2 tau/16 and\n3 sqrt2 tau^3/64, shear modulus 3 tau^2/8 and 9 tau^4/32) and the sentence \"In the frame $l'$, $m'=m+zn$ of\nAppendix~\\ref{app:rate}, the leading bending and shear moduli are $(\\sqrt2/32)\\tau$ and $(5\\sqrt2/32)\\tau^2$ for\n$d=\\epsilon$, and $(3\\sqrt2/128)\\tau^3$ and $(15\\sqrt2/128)\\tau^4$ for $d=\\epsilon^2$.\"\n\nConventions\n1. Route: on the time-symmetric vacuum slice the Weyl tensor is purely electric, C(U,e_i,U,e_j) = -Ric(h)_ij and\n   C(e_i,e_j,e_k,e_l) = -Riem(h)_ijkl (signature +---); the curl of the electric part vanishes at p (checked), so\n   the first derivative of the Weyl tensor along U vanishes at p and every quantity at p is a spatial derivative\n   computed from h. No time evolution is needed.\n2. Weyl sign Psi_2 = -C(l,m,mbar,n); the sign Psi_2 = -M/r^3 on Schwarzschild is printed in the paper (appendix\n   \"Connection freedom and the optical rate\", subsection \"Bianchi reconstruction and Ricci rank certificate\");\n   checked on the epsilon = 0 member (Schwarzschild, M = 2, areal radius 4, Psi_2 = -1/32).\n3. Frame, printed in the paper (section \"A differential atlas of vacuum speciality\"): U = unit normal of the\n   slice (it is the canonical observer, since the magnetic part vanishes there),\n   l = (U + Z)/sqrt2 and n = (U - Z)/sqrt2 with Z the eigenvector of the isolated eigenvalue pointing outward\n   (+z) at p, m = (e_1 + i e_2)/sqrt2 with e_1, e_2 the eigenvectors along x and y. The script also runs the\n   other three choices (not gated): with Z inward, lambda, dzeta(l) and X(l) change sign; with\n   m = (e_2 + i e_1)/sqrt2, Psi_0 = Psi_4 = +epsilon/4 and zeta = -8 epsilon, and lambda, dzeta(l), X(l) change\n   sign again. Only the stated choice reproduces every printed sign.\n   Orientation (the script's own statement, consistent with the paper's rule eps(l,n,m,mbar) = -i):\n   For it eps(l,n,m,mbar) = i eps(U,e_1,e_2,e_3),\n   so the paper's rule eps(l,n,m,mbar) = -i requires the orientation in which (U, d_x, d_y, d_z) is negative.\n4. Bending of a ray = |g(m_L, nabla_L L)| and shear = |g(m_L, nabla_{m_L} L)|, L = U + u-hat, m_L a unit complex\n   screen leg orthogonal to U and L. The four principal rays have equal leading moduli, so \"largest\" and \"modulus\"\n   agree with each ray's value.\n5. Frame l': near pair l' = l + zbar m + z mbar + |z|^2 n, m' = m + z n with z = +-i tau; far pair the same with\n   (l, n, m, mbar) replaced by (n, l, mbar, m). Then l' = ((1 + tau^2)/sqrt2) L, so the bending is multiplied by\n   f^2 = 2/(1 + tau^2)^2 -> 2 on passing to L. The leading bending is -X(l)/(4z) on the near pair; on the far pair\n   it is -X(n)/(4z) in this frame and X(n)/(4z) if the far frame keeps the chirality of m (moduli unchanged).\n\nHow to run it\nFrom inside this folder: python3 bridge_families.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs and conventions, each\ncomputed value beside the printed value with the word AGREES or DIFFERS (exact comparison), and the Python and\nSymPy versions, and writes bridge_families.json beside itself. Exit code 0 if and only if every comparison\nAGREES.\nControl: python3 bridge_families.py --mutate unit_energy_off evaluates the gate on the frame ray l' instead of the\nunit-energy ray L = U + u-hat (boost factor set to 1); it must report DIFFERS (largest bending sqrt2 tau/32\ninstead of sqrt2 tau/16) and exit 1; its JSON is written to the current working directory.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\nabout 6 seconds on the reference run\n",
+  "Supplemental-Material/central-wave-trace-rate/README.txt": "central-wave-trace-rate\n=======================\n\nWhat the script computes\nThe normal rate of the central wave trace Box q (q = Psi_2) on the static strict type-I seed\ng = r^(-4/7) dt^2 - dr^2 - r^(6/7) dy^2 - r^(12/7) dv^2 in the stated frame, for the stated half-curl\n(f_01 = f_23 = alpha, all other independent components zero) at r = 1. The paper prints the b-dependent part of\nBox e and that of Box q (section \"Realizing the six curvature variations in vacuum\", subsection\n\"A wave reading one derivative later\"). The script derives both scalar wave identities from the vacuum Newman-Penrose\nBianchi and Ricci identities in the registered symmetric transverse frame (Psi_1 = Psi_3 = 0, Psi_0 = Psi_4 = e),\nso that Box q and Box e become functions of q, e, their frame derivatives and b = (lambda, -sigma, nu, -kappa).\nIt then applies the paper's variation delta_*(nabla_a b_c) = f_ac/2 and contracts with N = r^(2/7) d_t.\n\nChecks made on the way\nThe Bianchi rows and the six Ricci identities used are verified on a boosted and twice null-rotated tetrad of the\nseed in which all twelve spin coefficients are nonzero. On the seed, the spin coefficients obtained from the jet\nand both derived wave traces equal the directly computed ones. The b-dependent part of the derived Box e equals\nthe one printed in the paper, and the derived rate of Box e reproduces the printed 1040/1029. The derived\nb-dependent part of Box q is (2/(3q))(9q^2 - e^2) b.b = -(2q/3)(zeta^2 - 9) b.b, with no d zeta term and no\ndependence on the conjugate of b.\n\nDefinitions the script spells out\nThe scalar wave operator Box f = D Delta f + Delta D f - delta deltabar f - deltabar delta f plus the divergence\nterms of the tetrad legs; the vacuum Newman-Penrose Bianchi and Ricci identities (Newman and Penrose 1962) with\nthe spin-coefficient definitions of that paper; delta_*(nabla_a bbar_c) = conj(f)_ac/2 for the conjugate of b.\nThe paper cites these identities but does not print them.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Realizing the six curvature variations in vacuum', subsection 'A wave\nreading one derivative later':\n    Equation~\\eqref{eq:germ-wave} and the corresponding central scalar wave give \\[\n    \\delta_\\ast N(\\Box e)=\\frac{1040}{1029}\\alpha,\\qquad\n    \\delta_\\ast N(\\Box q)=\\frac{80}{343}\\alpha . \\]\n\nHow to run it\nFrom inside this folder: python3 central_wave_rate.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs, the computed values, the\nvalues stated in the paper, AGREES or DIFFERS (the result of exact comparisons), and the Python and SymPy\nversions, and writes central_wave_rate.json beside itself with the same content. The exit code is 0 exactly when\nit prints AGREES.\n\nControl\npython3 central_wave_rate.py --mutate contracts f in the transposed slot (f_ca in place of f_ac). Both rates then\nchange sign, the script prints DIFFERS, exits with code 1, and writes central_wave_rate_mutated.json.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\n0.4 minutes (about 24 seconds) on the reference run\n",
+  "Supplemental-Material/charged-spin-reading/README.txt": "charged-spin-reading\n====================\n\nWhat the script computes\nOn the positive-mass, NUT-free charged (A)dS branch with s = r + i y and w = s/M^(1/3), the script\ncomputes the reading K from the stated metric polynomials, and then J = -|w|^2 (grad v)^2 + K v^2 +\nlambda v^4 with v = Im w.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'An aligned matter comparison':\n    J=-|w|^2(\\nabla v)^2+Kv^2+\\lambda_\\Lambda v^4=a^2M^{-4/3}.\n\nHow to run it\nFrom inside this folder: python3 spin_reading.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes spin_reading.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\nbelow 0.01 minutes (under one second) on the reference run\n",
+  "Supplemental-Material/first-variation-witness/README.txt": "first-variation-witness\n=======================\n\nWhat the script computes\nThe first variation, at one event of open Kerr (a = 3/5, M = 13/20), of the combination\n    (Delta - 3 gamma + gammabar + mu - mubar) sigma + (D + 3 epsbar - eps + rho - rhobar) lambdabar\nalong a vacuum family given by its jet data. Kerr is written in Plebanski-Carter form (signature +,-,-,-,\ncoordinates (tc, sg, pp, r), k = a^2 = 9/25) and the event is (tc, sg, pp, r) = (0, 0, 12/25, 144/125). The family is\nspecified by its metric 4-jet at the event, g(tau) = (x-jet of Kerr to degree 4) + tau h, where h is a homogeneous\nquartic in the coordinates built from two null-wave curvature elements; the script prints h in full, term by term.\nBecause h is homogeneous of degree 4, the metric 3-jet at the event is Kerr's for every tau, so both shears vanish\nat the event to first order. The script checks that the Ricci jet through x-degree 2 vanishes (the condition under\nwhich the jet is the 4-jet of a real-analytic vacuum family, by the Cauchy--Kowalevski step cited in the paper),\nbuilds the family's tetrad (Gram renormalisation, then null rotations about l and n until Psi1 = Psi3 = 0 through\nx-degree 2), and computes the tau^1 coefficient of the combination at the event by three routes:\n  1. directly from the family's own tetrad and spin coefficients;\n  2. as the bracket of the displayed formula: the background operators applied to the tau^1 coefficients of sigma\n     and lambda;\n  3. as d/dtau of (eth S - S T), eth S = delta S - (beta - alphabar) S, S = tau + pibar, T = tau - pibar.\nIt compares each exactly (Gaussian rationals, no tolerance) with 23280512/15234375 - 6537632 i/3046875. A control on\nthe same code path, the exact Kerr-parameter family k -> 9/25 + tau/8, is printed on a second line and gives 0.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix passage on the first variation of the shear-derivative combination\n(the display with the bracket on the right, followed by):\n    A real-analytic vacuum family through open Kerr with $a=3/5$, $M=13/20$, for which this first-order combination\n    is nonzero, exists. It is obtained by a Cauchy--Kowalevski realization of its jet data at one event \\cite{folland}, is given\n    there only by those jet data and has no closed form. At that event, in the axis frame, the first variation of\n    the combination (the bracket on the right) is $\\tfrac{23280512}{15234375}-\\tfrac{6537632}{3046875}\\,i$.\n\nHow to run it\nFrom inside this folder: python3 first_variation_witness.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs (Kerr data, event, tetrad\nvectors at the event, the null-wave covectors, the jet h), the Ricci condition, the three values, AGREES or DIFFERS,\nthe control line, and the Python and SymPy versions, and writes first_variation_witness.json beside itself with the\nsame content. Exit status 0 means AGREES (and control zero).\nOption --mutate adds 1 to the coefficient of x2 x3^3 in h_00 (a changed jet): the output must then be DIFFERS\n(exit status 1, nothing written).\n\nConventions (definitions used, stated in the script's header): Weyl scalars Psi_i, spin coefficients and the Riemann\ntensor as listed there; D = l^a d_a, Delta = n^a d_a, delta = m^a d_a; tetrad products l.n = 1, m.mbar = -1.\nThe tetrad at the event is printed. The family's tetrad differs from it at order tau only through the null\nrotations that enforce Psi1 = Psi3 = 0.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep 3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\nAbout 6 seconds on the reference run (both lines).\n",
+  "Supplemental-Material/gowdy-extremes/README.txt": "gowdy-extremes\n==============\n\nWhat the script computes\nFrom the polarized Gowdy metric and the stated frame, the script computes the two real extremes\nPsi_0 and Psi_4, imposes the stated vacuum equations, and tests the displayed relation for both\nsigns s = +1, -1 as an identity in the remaining free jet.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Restricted closure in polarized Gowdy':\n    and the frame contractions of the curvature give \\[\n    -4e^{2B}\\psi_s=\\partial_sw_s+(t^{-1}-2\\partial_sB)w_s . \\]\n\nHow to run it\nFrom inside this folder: python3 gowdy_extremes.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes gowdy_extremes.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.1 minutes (about 6.0 seconds) on the reference run\n",
+  "Supplemental-Material/gowdy-rate-recovery/README.txt": "gowdy-rate-recovery\n===================\n\nWhat the script computes\nOn polarized Gowdy the script checks the displayed rates as an identity on the vacuum jet, exhibits\nan exact rational point where the two-by-two derivative of their right sides with respect to (w_+,\nw_-) is invertible, and writes d_t Y = G(t, Y, d_x Y) explicitly, checking each component against\nthe time derivative on the vacuum jet.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Restricted closure in polarized Gowdy':\n    Where the two-by-two derivative of these right sides with respect to $w_+,w_-$ is invertible,\n    the two measured rates recover both characteristic derivatives locally, on a previously selected\n    continuous branch in state space (the inverse is not global: for $\\psi_+=\\psi_-$ three values of $w_+=w_-$ can give the same\n    pair of rates). Write\n    $Y=(B,\\psi_+,\\psi_-,\\mathcal V_+,\\mathcal V_-)$. The vacuum equations give\n    $\\partial_tY=G(t,Y,\\partial_xY)$.\n\nHow to run it\nFrom inside this folder: python3 gowdy_rate_recovery.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes gowdy_rate_recovery.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.11 minutes (about 6.6 seconds) on the reference run\n",
+  "Supplemental-Material/gowdy-source-remainder/README.txt": "gowdy-source-remainder\n======================\n\nWhat the script computes\nOn the polarized Gowdy family ds^2 = e^{2B}(-dt^2 + a^2 dx^2) + t(e^P dy^2 + e^{-P} dz^2) with\nP = N^(-m-2) f(t;a) cos(N x), the script builds the exact scalar expression L_g U obtained by inserting the two\nBianchi rows for kappa and sigma into the third (Ricci) row before the outer derivatives act, normalizes it by\nits time-time principal coefficient, and differentiates its coefficients with respect to a at fixed (t, x) at\na = 1. It forms the source src = -(dot L_2 d d U + dot L_1 d U + dot L_0 U) at the marked event (t, x) = (1, 0)\nfor both extremes (U_+ with the dyad as given, U_- with the dyad legs exchanged) and compares the remainder\nsrc(1,0) - N^(2-m) exactly with the paper for m = 2 and m = 3. The jets of P and B at the event are exact: f is\nexpanded from its ODE and B from its quadrature. The remainder is returned for general m as well.\n\nChecks made on the way\nPsi_1 = Psi_3 = 0 and Psi_0 = U_+; the paper's display -4 e^{2B} U_pm = D_pm^2 P + (t^{-1} - 2 D_pm B) D_pm P;\nthe constraint B_x = t P_t P_x/2 and the vacuum equations through second derivatives at the event; the launch\nvalues U_pm(1,0) = N^(-m)/(2a^2) and d_x^2 U_pm(1,0) = -N^(2-m)/(2a^2); and the normalized principal part\nd_t^2 - a^(-2) d_x^2 for both extremes.\n\nDefinitions the script spells out\nWhere the paper states them, the paper's wording governs (metric, profile, quadrature, null legs, Riemann\nconvention and raw contractions, the elimination, the normalization and the source formula). The screen leg is\nm = (e^{-P/2} d_y + i e^{P/2} d_z)/sqrt(2t), the leg of the polarized Gowdy subsection of the wave appendix; with\nthis leg the launch values have the printed sign.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Wave-source recovery and limitations of extreme-only evolution',\nsubsection 'An exact vacuum test at the regularity threshold':\n    With this operator the remainder at the marked event is exactly $-\\tfrac98N^{-m}$ for $m=2,3$ (the screen leg is that of the polarized Gowdy frame of\n    Appendix~\\ref{app:wave-gowdy}; Supplemental Material \\cite{supp}).\n\nHow to run it\nFrom inside this folder: python3 gowdy_source_remainder.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs, the computed values, the\nvalues stated in the paper, AGREES or DIFFERS (the result of exact comparisons), and the Python and SymPy\nversions, and writes gowdy_source_remainder.json beside itself with the same content. The exit code is 0 exactly\nwhen it prints AGREES.\n\nControl\npython3 gowdy_source_remainder.py --mutate lets the outer derivatives act only on the numerators, holding\n1/(3 Psi_2) constant, which the paper excludes. The remainder then becomes -(9/16) N^(-m), the script prints\nDIFFERS, exits with code 1, and writes gowdy_source_remainder_mutated.json.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\n0.2 minutes (about 13 seconds) on the reference run\n",
+  "Supplemental-Material/groebner-basis-one-additions/README.txt": "groebner-basis-one-additions\n============================\n\nWhat the script computes\nAn explicit certificate for the exact elimination in groebner-basis-one. The script rebuilds the 21 generators of the\nideal over the rationals (the 18 nonzero coefficient equations, as polynomials in (W, X), of Re E - K0 m^4 Z F^2; the\nrelation B P + 2 Re(gamma^3) = 0; t a - 1 = 0; s (g1^2 + g2^2) - 1 = 0), reads 21 cofactors h_i from\ngroebner_cofactors.json beside it, checks that the generators stored there are the rebuilt ones, and verifies by exact\nexpansion that\n    h_1 g_1 + ... + h_21 g_21 = 1.\nSix of the 21 cofactors are nonzero. The cofactors were produced by a lift in Singular through SageMath 10.9; the\nscript itself uses SymPy only, so the identity is checked independently of any Groebner-basis engine. An identity of\nthis kind shows that the ideal contains 1, i.e. that the equations have no common solution.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Which type-D geometries pass the two tests?', paragraph 'Acceleration':\n    an exact elimination over the rationals, whose ideal has Gr\\\"obner basis one, confirms that constancy of $\\Kerr$\n    excludes every accelerating stratum of those normal forms, including the null orbits, on every sheet (the ideal\n    combines the coefficient equations of constancy with auxiliary variables imposing a nonzero acceleration and a\n    nonzero cube-root factor; two independent engines agree; the ideal, its generators and a certificate are in the\n    Supplemental Material \\cite{supp})\n\nHow to run it\nFrom inside this folder: python3 groebner_certificate.py\nIt needs Python 3 with SymPy and nothing else. It reads groebner_cofactors.json (2003 bytes) and prints the generators,\nthe check that the stored generators equal the rebuilt ones, the cofactor identity, AGREES or DIFFERS, and the Python\nand SymPy versions, and writes groebner_certificate.json beside itself. Exit status 0 means AGREES.\nOption --perturb adds 1 to one cofactor (a changed certificate): the output must then be DIFFERS (exit status 1,\nnothing written).\n\nVersions of the reference run\nPython 3.12.14 (main, Sep 3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\nUnder one second on the reference run.\n",
+  "Supplemental-Material/groebner-basis-one/README.txt": "groebner-basis-one\n==================\n\nWhat the script computes\nThe exact elimination over the rationals whose ideal has Groebner basis one. The script writes the ideal out in\nfull and prints every generator: the 18 nonzero coefficients, as polynomials in (W, X), of\nRe E - K0 m^4 Z F^2 (the coefficient equations of constancy of the reading, K0 its constant value), the relation\nB P + 2 Re(gamma^3) = 0, and the two auxiliary equations t a - 1 = 0 (nonzero acceleration a) and\ns (g1^2 + g2^2) - 1 = 0 (nonzero cube-root factor gamma = g1 + i g2). Field: the rationals; variables, in this\norder: t, s, a, B, N, P, Q, g1, g2, K0; monomial order: graded reverse lexicographic. It computes the reduced\nGroebner basis with SymPy and checks that it is [1], i.e. that the equations have no common solution, and compares\nthe number of coefficient equations (18) and the two auxiliary polynomials with the reference computation.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Which type-D geometries pass the two tests?', subsection 'The\ntwo-coordinate family and its principal planes', paragraph 'Acceleration':\n    an exact elimination over the rationals, whose ideal has Gr\\\"obner basis one, ... (the ideal combines the\n    coefficient equations of constancy with auxiliary variables imposing a nonzero acceleration and a nonzero\n    cube-root factor; two independent engines agree; the ideal, its generators and a certificate are in the\n    Supplemental Material \\cite{supp})\n\nHow to run it\nFrom inside this folder: python3 groebner_basis_one.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the field, the variable and monomial\norder, every generator, the reduced Groebner basis, AGREES or DIFFERS (the result of exact comparisons), and the\nPython and SymPy versions, and writes groebner_basis_one.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.01 minutes (about 0.6 seconds) on the reference run\n",
+  "Supplemental-Material/kasner-mass-reading/README.txt": "kasner-mass-reading\n===================\n\nWhat the script computes\nFrom the Kasner metric with exponents p = (-2, 3, 6)/7 and the first-axis frame, the script\ncomputes the Weyl scalars, the spin coefficients, b, A, zeta and w, and evaluates the type-I mass\nreading K = Re[2/w - w^2 (A - zeta b/3)^2], and also 2/w - g^(-1)(dw, dw).\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Curvature-selected symmetry, strain and the mass--twist relation',\nsubsection 'The type-I divergence, strain and the extended mass--twist relation':\n    For an exact type-I check take Kasner with $p=(-2,3,6)/7$ on the first-axis branch. Here\n    $\\Psi_2=-9/(49t^2)$ and $w=kt^{2/3}$ with $k=(49/9)^{1/3}$. [...] Yet $\\Kerr=-34t^{-2/3}/(81k)$\n    varies\n\nHow to run it\nFrom inside this folder: python3 kasner_reading.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes kasner_reading.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.05 minutes (about 3.0 seconds) on the reference run\n",
+  "Supplemental-Material/mass-wave-row/README.txt": "mass-wave-row\n=============\n\nWhat the script computes\nAll three entries of the mass x wave row of the second-order source table, and the mixed Einstein component\n(G_2)_uu, on the Robinson-Trautman quadrupole wave over Schwarzschild in outgoing coordinates. The affine metric\nis the Schwarzschild metric of mass M + deltaM plus epsilon_w times the first-order wave coefficient, with the\nwave profile held fixed. The tetrad is l = d_r, n = d_u - (1/2) g_uu d_r, m = e^f m_0, rotated about l so that\nPsi_1 = Psi_3 = 0 at first order; at epsilon_w = 0 it is the outgoing Kinnersley tetrad of mass M + deltaM, as the\npaper states for this row. The script computes, as exact functions on the patch and at M = 1, r = 4, x = 1/2,\nu = 0: S_full = -(d_M T) phi (the derivative of the lower operator in the mass, with phi held fixed); Q_2, the\nmixed deltaM x epsilon_w coefficient of the full Psi_4, and T_0 Q_2; the mixed Einstein tensor G_2; and\n-S_G[G_2], once from the paper's relation S_full - T_0 Q_2 = -S_G[G_2] and once by applying S_G to G_2.\n\nChecks made on the way\nThe first-order wave is vacuum; Psi_2 = -M/r^3 on the background; the first-order lower extreme equals the\npaper's phi = 3 varpi (1-x^2)(r/M-1)/r^2; the tetrad is transverse at first order; S_full equals the paper's\ndisplay; G_2 has only the uu component, so its nn projection is the only surviving source slot; the paper's\nrelation holds on the whole patch; and the normalization T_0 Psi_4^[1] = S_G[G^[1]] holds for a generic\nnon-vacuum first-order perturbation that excites all three source slots.\n\nDefinitions the script spells out\nWhere the paper states them, the paper's wording governs (signature, affine lift, tetrads, the operators F_3, F_4,\nd_3, d_4 and the lower operator d_4 F_4 - d_3 F_3 - 3 Psi_2, the normalization of S_G and the relation between\nthe three columns). The structure of S_G is Teukolsky's source for the lower extreme (Teukolsky 1973,\nAstrophys. J. 185, 635, Eq. (2.15)) with the stress tensor replaced by the Einstein tensor; its factor 1/2 is the\none the paper's normalization fixes. The Ricci tensor is R_bd = R^a_bad with the paper's Riemann convention, and\nG_ab = R_ab - g_ab R/2.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Explicit higher-order source calculations':\n    Mass $\\times$ wave&$-27/1024$&$0$&$-27/1024$\\\\\n    [...]\n    The mixed Einstein component on the affine lift, with $R_{bd}=R^a{}_{bad}$ and the Riemann convention of\n    Appendix~\\ref{app:sky-gowdy}, is $(G_2)_{uu}=6\\,\\delta M \\varpi'Y/r^2$. Its $nn$\n    projection is the only surviving source slot.\n\nHow to run it\nFrom inside this folder: python3 mass_wave_row.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs, the computed values, the\nvalues stated in the paper, AGREES or DIFFERS (the result of exact comparisons), and the Python and SymPy\nversions, and writes mass_wave_row.json beside itself with the same content. The exit code is 0 exactly when it\nprints AGREES.\n\nControl\npython3 mass_wave_row.py --mutate contracts the Riemann tensor on its first and fourth slots in the Ricci tensor.\nThe Einstein tensor then changes sign: (G_2)_uu and the column -S_G[G_2] computed from S_G flip (the latter to\n+27/1024), the script prints DIFFERS, exits with code 1, and writes mass_wave_row_mutated.json.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\n0.7 minutes (about 43 seconds) on the reference run\n",
+  "Supplemental-Material/mass-wave-source/README.txt": "mass-wave-source\n================\n\nWhat the script computes\nThe mass x wave second-order source S_full of the lower extreme equation on the Robinson-Trautman quadrupole wave.\nOn the Schwarzschild background (outgoing coordinates) the lower extreme operator T_0(M) is built from the outgoing\nKinnersley tetrad and its spin coefficients, differentiated with respect to the mass M while the first-order lower\nextreme phi and the wave profile are held fixed, and S_full = -delta M (d_M T_0) phi is compared exactly with the\ndisplay and, at M = 1, r = 4, x = 1/2, u = 0, with the table value -27/1024.\n\nDefinitions the script spells out\nThe script uses these definitions explicitly, marked in its comments as \"definition used\"; where the paper\nstates them, the paper's wording governs: F_3 = delta + 4 beta - tau and F_4 = D + 4 epsilon - rho (with\nF_3 Psi_4 = -3 Psi_2 nu and F_4 Psi_4 = -3 Psi_2 lambda); d_3 = deltabar - taubar + betabar + 3 alpha + 4 pi and\nd_4 = Delta + 3 gamma - gammabar + 4 mu + mubar; the lower operator d_4 F_4 - d_3 F_3 - 3 Psi_2 with its\ncoefficients on the background. Stated choices: the signature (+---) of the paper as the negative of the displayed\nmetric, and the outgoing Kinnersley tetrad l = d_r, n = d_u - (F/2) d_r, m = (d_theta + i/sin(theta) d_phi)/(sqrt(2) r)\nwith F = 1 - 2M/r.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Explicit higher-order source calculations':\n    S_{\\rm full}=\\frac{3\\delta M}{2r^4} \\varpi'(\\partial_\\theta^2-\\cot\\theta\\,\\partial_\\theta)Y .\n    [...]\n    Mass $\\times$ wave&$-27/1024$&$0$&$-27/1024$\\\\\n\nHow to run it\nFrom inside this folder: python3 mass_wave_source.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed source, the value stated in\nthe paper, AGREES or DIFFERS for the display, the table point and the whole (the result of exact comparisons), and\nthe Python and SymPy versions, and writes mass_wave_source.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.01 minutes (about 0.6 seconds) on the reference run\n",
+  "Supplemental-Material/matched-kerr-gradients/README.txt": "matched-kerr-gradients\n======================\n\nWhat the script computes\nFor the plane-exchanged member of the non-accelerating vacuum family (m_0 = 0, n_0 = 1, c = i,\nepsilon = -1, k_0 = 1/4) and for Kerr with M = 1, a^2 = 1/4, r = 4, cos(theta) = -1/2, the script\ncomputes the curvature coordinate w and the three scalar products of the gradients of Re w and Im\nw, exactly, and compares them with the stated values.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Which type-D geometries pass the two tests?', subsection 'The\ntwo-coordinate family and its principal planes':\n    At $w=4+i/4$ the two curvature coordinates and all three scalar products of their gradients\n    agree with those at a matched Kerr event: with $M=1$, $a^2=1/4$, $r=4$ and $\\cos\\theta=-1/2$ on\n    Kerr, both geometries have $w=4+i/4$, squared gradients $-132/257$ of $\\Real w$ and $-3/257$ of\n    $\\Imag w$, and zero mixed product.\n\nHow to run it\nFrom inside this folder: python3 gradient_match.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes gradient_match.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\nbelow 0.01 minutes (under one second) on the reference run\n",
+  "Supplemental-Material/minor-determinant/README.txt": "minor-determinant\n=================\n\nWhat the script computes\nIn the symmetric transverse frame the linear part of the eighteen Newman-Penrose Ricci identities\nin the sixteen unknowns u_ac = e_a(b_c), with the metric, frame, Psi_2, Psi_0, their gradients and\nHessians and b held fixed, is a matrix M(zeta). The script builds M(zeta) from b = (lambda, -sigma,\nnu, -kappa), 3A = d log Psi_2 + zeta b and 4C = A - d log Psi_0 - 3b/zeta, checks its rank (13) and\nthe three zeta-independent two-forms in its kernel, and computes the determinant of the stated 13 x\n13 minor exactly over Q(zeta).\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Connection freedom and the optical rate', subsection 'Bianchi\nreconstruction and Ricci rank certificate':\n    the $13\\times13$ minor on the Ricci rows (a)--(g), (i), (j), (k), (n), (o), (p) and the\n    unknowns $u_{ac}$ [...] has determinant $(\\zeta^2-9)^7/(2^8\\,3^{10}\\zeta^4)\\ne0$.\n\nHow to run it\nFrom inside this folder: python3 ricci_minor.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes ricci_minor.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.01 minutes (about 0.6 seconds) on the reference run\n",
+  "Supplemental-Material/regularity-tensor/README.txt": "regularity-tensor\n=================\n\nWhat the script computes\nAt one event, in an orthonormal frame adapted to the principal null tetrad, the script builds the\ngeneral type-D Weyl tensor (only Psi_2 = a + i b nonzero), the Hodge star with eps(l, n, m, mbar) =\n-i, the star *_F = -*, the metric g_F = -g, the tensor Q = (Im Psi_2) C + (Re Psi_2) *_F C and the\nbivector U = l ^ n, and compares Q(e, e) with the display for a generic vector e.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Which type-D geometries pass the two tests?', subsection 'The\ntwo-coordinate family and its principal planes':\n    Their tensor $Q=(\\Imag\\Psi_2)C+(\\Real\\Psi_2)\\star_F C$, with $C$ the Weyl tensor (this is the\n    regularity tensor $Q$ above), satisfies, on a vector $e$, \\[ Q(e,e)=3|\\Psi_2|^2\\left[U_{\\rm\n    FS}(e)\\otimes(\\star_F U_{\\rm FS})(e)+(\\star_F U_{\\rm FS})(e)\\otimes U_{\\rm FS}(e)\\right]. \\]\n\nHow to run it\nFrom inside this folder: python3 regularity_tensor.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes regularity_tensor.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.05 minutes (about 3.0 seconds) on the reference run\n",
+  "Supplemental-Material/robinson-trautman-control/README.txt": "robinson-trautman-control\n=========================\n\nWhat the script computes\nFrom the Robinson-Trautman metric g = 2 du dr - (3x + 2M/r) du^2 - r^2 (dx^2 + dy^2)/(2 x^3) and l\n= d_r, the script builds an auxiliary tetrad, rotates it about l until Psi_3 = 0, and computes rho,\nlambda, nu, Psi_2, Psi_4 and the two rows of the lower vacuum Bianchi pair, symbolically in r, x, M\n> 0.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Explicit higher-order source calculations':\n    In this tetrad $\\rho=-1/r$, $\\lambda=3x^2/(2M)$ and $\\nu=3x^{5/2}(2M+rx)/(4M^2)$. Here\n    $\\Psi_2=-M/r^3$, $\\Psi_4=3x^2(rx-3M)/(2Mr^2)$. The lower Bianchi residual vanishes exactly.\n\nHow to run it\nFrom inside this folder: python3 robinson_trautman_control.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes robinson_trautman_control.json beside itself with the same\ncontent.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.09 minutes (about 5.4 seconds) on the reference run\n",
+  "Supplemental-Material/robinson-trautman-wave/README.txt": "robinson-trautman-wave\n======================\n\nWhat the script computes\nFrom the stated Robinson-Trautman metric family with f = epsilon varpi Y, Y = P_2(cos theta), varpi\n= exp(-2u/M), the script forms the affine lift (background plus epsilon times the first-order\nmetric), checks that the background and first-order Ricci tensors vanish, and computes the\nfirst-order Psi_4 in the outgoing principal tetrad of the Schwarzschild background.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Explicit higher-order source calculations':\n    The metric supplies an exactly linearized vacuum wave [...] The signed first-order lower\n    extreme is $\\phi=3\\varpi(1-x^2)(r/M-1)/r^2$.\n\nHow to run it\nFrom inside this folder: python3 first_order_extreme.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes first_order_extreme.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.02 minutes (about 1.2 seconds) on the reference run\n",
+  "Supplemental-Material/sky-shear-difference/README.txt": "sky-shear-difference\n====================\n\nWhat the script computes\nTwo first-order slope skies with the same quartic P = (z^2 - e^2)(1 - e^2 z^2), one with T' = 0 and one with\nT' = e(zbar - z). It changes to the unit dyad o' = (o + e iota)/sqrt(1+e^2), iota' = (iota - e o)/sqrt(1+e^2)\ncentered on the ray z = e, transforms P (bidegree (4,0)) and T' (bidegree (5,1)) to the new sky coordinate, and\nevaluates the signed shear m(z) = -d_zbar T'(0,0)/P_z(0) of each sky on that ray. It compares the difference of\nthe two shears, and its limit as e -> 0, exactly with the paper. The transformation is done twice: by the change\nof sky coordinate with its homogeneity weights, and by substituting the new dyad into the homogeneous forms in\ntwo-spinor components. It also checks that the four on-axis slopes of the two skies agree.\n\nDefinitions the script uses\nAll are printed in the paper: the sky coordinate z as the direction of o + z iota; the quartic\nP(z) = Psi_0 + 4 Psi_1 z + 6 Psi_2 z^2 + 4 Psi_3 z^3 + Psi_4 z^4; the bidegree (5,1) of the first slope after the\naffine and screen weights are removed; and the signed shear m(z) = -d_zbar T'(0,0)/P_z(0) with the sky coordinate\ncentered at the simple root.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'What calibrated sky derivatives can distinguish', subsection 'Simple rays\nwith indistinguishable longitudinal slopes':\n    The shear of the second sky minus that of the first is $-1/[2(1-e^2)(1+e^2)^2]$, tending to $-1/2$ (Supplemental Material \\cite{supp}).\n\nHow to run it\nFrom inside this folder: python3 sky_shear_difference.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs, the computed values, the\nvalues stated in the paper, AGREES or DIFFERS (the result of exact comparisons), and the Python and SymPy\nversions, and writes sky_shear_difference.json beside itself with the same content. The exit code is 0 exactly\nwhen it prints AGREES.\n\nControl\npython3 sky_shear_difference.py --mutate replaces d/d(zbar) in the shear formula by d/dz. The computed difference\nthen changes sign, the script prints DIFFERS, exits with code 1, and writes sky_shear_difference_mutated.json.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\n0.01 minutes (about 0.8 seconds) on the reference run\n",
+  "Supplemental-Material/teukolsky-route-differences/README.txt": "teukolsky-route-differences\n===========================\n\nWhat the script computes\nThe signed differences between the Teukolsky expressions obtained by eliminating spin coefficients from the vacuum\nNewman-Penrose Bianchi and Ricci identities, H_i = Psi_2 T_i^NP, and the projected Weyl wave operator,\n(1/2) L^W_i = T_i^D - (3/2) b.b, for the upper (i = 0) and the lower (i = 4) extreme, acting on a test\ncomponent. It works with formal jets: every spin coefficient, its conjugate, Psi_0, Psi_2, Psi_4 and the test\ncomponent are independent symbols and every directional derivative of a symbol is a new symbol; only the\nderivatives of Psi_2 are replaced, by the vacuum Bianchi identities with Psi_1 = Psi_3 = 0. Both sides are then\ncompared exactly as rational functions.\n\nDefinitions the script spells out\nThe script uses these definitions explicitly, marked in its comments as \"definition used\"; where the paper\nstates them, the paper's wording governs: T_i^D is the usual ordered type-D Teukolsky expression, including\n-3 Psi_2, evaluated with the actual spin coefficients; the inner multiplier 1/Psi_2 of the elimination stays inside\nthe derivatives; the lower row replaces Psi_0 and lambda Delta - nu deltabar by Psi_4 and kappa delta - sigma D,\nits two inner Bianchi equations having right sides -3 Psi_2 nu and -3 Psi_2 lambda. Stated choices: the ordered\ntype-D expressions are those of Teukolsky (1973), eqs. (2.12) and (2.14), in vacuum, and the elimination uses the\nRicci identities (4.2b) and (4.2j) of Newman and Penrose (1962).\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Derivation of the transverse projection':\n    H_0-\\tfrac12L^{\\rm W}_0&=\\tfrac{\\Psi_0}{\\Psi_2} [\\lambda(\\Delta+\\mu-4\\gamma)-\\nu(\\bar\\delta+\\pi-4\\alpha)] +\\tfrac32b\\cdot b,\\label{upper}\\\\\n    H_4-\\tfrac12L^{\\rm W}_4&=\\tfrac{\\Psi_4}{\\Psi_2} [\\kappa(\\delta+4\\beta-\\tau)-\\sigma(D+4\\epsilon-\\rho)] +\\tfrac32b\\cdot b .\\label{lower}\n\nHow to run it\nFrom inside this folder: python3 teukolsky_routes.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed differences, the\nstatement of the paper, AGREES or DIFFERS for each line and for the whole (the result of exact comparisons), and\nthe Python and SymPy versions, and writes teukolsky_routes.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.01 minutes (about 0.6 seconds) on the reference run\n",
+  "Supplemental-Material/trial-reading-twist/README.txt": "trial-reading-twist\n===================\n\nWhat the script computes\nThe two lines of the display on the trial reading K_trial and the imaginary twist on the regular expanding charged\naccelerating chart. With Omega, s, T_PD and Psi_2 as the paper states them, the twist omega(Z_s) is expressed\nthrough N_s = g(Z_s, Z_s) by the chiral balance relation, N_s being kept as an arbitrary smooth complex function of\n(r, y). Both lines are then tested as exact identities in r, y, alpha_PD, q, the complex mass parameter, Lambda and\nthe arbitrary function: dK_trial against -Im omega(Z_s) + q^2 (T_PD - 1) d|s|^(-2), and d Im omega(Z_s) against\nq^2 dT_PD ^ d|s|^(-2) and against 4 alpha_PD q^2 (r^2 - y^2)/(r^2 + y^2)^2 dr ^ dy. Real parts are taken by complex\nconjugation and every zero test is an exact cancellation.\n\nDefinitions the script spells out\nThe script uses these definitions explicitly, marked in its comments as \"definition used\"; where the paper\nstates them, the paper's wording governs: N_s = g(Z_s, Z_s) for the\naligned spinor amplitude s and its divergence Z_s in the same chirality; the chiral balance relation\n-dN_s + i omega(Z_s) = 2 s (Psi_2 + Lambda/3) ds; and that this relation holds on the chart with the positive\norientation of dtau ^ dsigma ^ dr ^ dy.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'An aligned matter comparison' (acceleration):\n    \\dd K_{\\rm trial}&=-\\Imag\\omega(Z_s)+q^2(T_{\\rm PD}-1)\\dd|s|^{-2},\\\\\n    \\dd\\Imag\\omega(Z_s)&=q^2\\dd T_{\\rm PD}\\wedge\\dd|s|^{-2} =\\frac{4\\alpha_{\\rm PD}q^2(r^2-y^2)}{(r^2+y^2)^2}\\dd r\\wedge\\dd y.\n\nHow to run it\nFrom inside this folder: python3 trial_twist.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed values, the values stated\nin the paper, AGREES or DIFFERS for each equality and for the whole (the result of exact comparisons), and the\nPython and SymPy versions, and writes trial_twist.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.02 minutes (about 1.2 seconds) on the reference run\n",
+  "Supplemental-Material/wave-sources-spin-and-wave/README.txt": "wave-sources-spin-and-wave\n==========================\n\nWhat the script computes\nThe spin x wave and wave x wave second-order sources of the lower extreme equation on the Robinson-Trautman\nquadrupole wave over Schwarzschild in outgoing coordinates: the three columns S_full, T_0 Q_2 and -S_G[G_2] of\nthe two table rows, as exact functions on the patch and at M = 1, r = 4, x = 1/2, u = 0, compared exactly with\nthe table. It also checks on the patch that S_full - T_0 Q_2 = -S_G[G_2].\n\nDefinitions the script spells out\nWhere the paper states them, the paper's wording governs: the signature (+---) as the negative of the displayed\nmetric; the affine lift (background plus eps times the first-order wave coefficient plus a times the slow-Kerr\ntangent g'_{u phi} = -2M(1-x^2)/r, g'_{r phi} = 1-x^2, no second-order metric coefficient); F_3 = delta + 4 beta\n- tau, F_4 = D + 4 epsilon - rho, d_3 = deltabar - taubar + betabar + 3 alpha + 4 pi, d_4 = Delta + 3 gamma -\ngammabar + 4 mu + mubar and the lower operator d_4 F_4 - d_3 F_3 - 3 Psi_2; the background outgoing Kinnersley\ntetrad; the profile varpi = exp(-2u/M), Y = P_2(x) and the first-order lower extreme\nphi = 3 varpi (1-x^2)(r/M-1)/r^2; mixed coefficients per unit variation, the wave-square row as the ordinary\nquadratic Taylor coefficient.\nThe paper prints the perturbed tetrad (spin direction: the outgoing Kinnersley tetrad of Kerr to first order\nin a; wave direction: l = d_r, n = d_u - (g_uu/2) d_r, m = e^f m_0, rotated about l so that Psi_1 = Psi_3 = 0 at\nfirst order) in the appendix \"Exact curvature-wave equations and their differential content\", subsection\n\"Explicit higher-order source calculations\".\nChoices the paper does not print, stated in the script: the source operator S_G as one half of Teukolsky's\nsource structure acting on the Einstein tensor G_ab = R_ab - g_ab R/2; the Weyl signs Psi_2 = -C(l,m,mbar,n),\nPsi_4 = -C(n,mbar,n,mbar) with R^a_{bcd} = d_c Gamma^a_{db} - ..., so that Psi_2 = -M/r^3 on the background.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Exact curvature-wave equations and their differential content', subsection\n'Explicit higher-order source calculations':\n    Spin $\\times$ wave&$801i/8192$&$3177i/32768$&$27i/32768$\\\\\n    Wave $\\times$ wave&$-333/4096$&$1197/4096$&$-765/2048$\\\\\n\nHow to run it\nFrom inside this folder: python3 wave_sources_spin_and_wave.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the inputs, the tetrad used, the six\ncomputed values, the values stated in the paper, AGREES or DIFFERS for each of them and for the whole (the result\nof exact comparisons), the checks listed above, and the Python and SymPy versions, and writes\nwave_sources_spin_and_wave.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]\nSymPy 1.14.0\n\nRun time\n0.5 minutes (about 31 seconds) on the reference run\n",
+  "Supplemental-Material/wave-trace-rate/README.txt": "wave-trace-rate\n===============\n\nWhat the script computes\nFrom the static vacuum seed g = r^(-4/7) dt^2 - dr^2 - r^(6/7) dy^2 - r^(12/7) dv^2 and the stated\nframe, the script computes q = Psi_2, e = Psi_0 = Psi_4, b and zeta, and evaluates the normal rate\nof the wave trace for the stated half-curl (f_01 = f_23 = alpha, all other independent components\nzero) at r = 1.\n\nThe statement of the paper it supports\nThe Unrestricted Tidal Sky, appendix 'Realizing the six curvature variations in vacuum', subsection\n'A wave reading one derivative later':\n    At \\(r=1\\) choose \\(f_{01}=f_{23}=\\alpha\\) with all other independent components zero and\n    \\(\\alpha\\) small and real. [...] \\delta_\\ast N(\\Box e)=\\frac{1040}{1029}\\alpha\n\nHow to run it\nFrom inside this folder: python3 wave_rate.py\nIt needs Python 3 with SymPy and nothing else, and reads no file. It prints the computed value, the\nvalue stated in the paper, the word AGREES or DIFFERS (the result of an exact comparison), and the\nPython and SymPy versions, and writes wave_rate.json beside itself with the same content.\n\nVersions of the reference run\nPython 3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]\nSymPy 1.14.0\n\nRun time\n0.05 minutes (about 3.0 seconds) on the reference run\n"
+ }
+}

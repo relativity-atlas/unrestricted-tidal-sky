@@ -1,0 +1,718 @@
+{
+ "entries": [
+  {
+   "paper": "uts",
+   "number": "1",
+   "key": "petrov",
+   "text_tex": "A.~Z. Petrov, \\emph{Classification of spaces defining gravitational fields}, Uchenye Zapiski Kazanskogo Universiteta \\textbf{114}, no.~8, 55--69 (1954), \\url{https://www.mathnet.ru/eng/uzku344}; English translation: Gen. Relativ. Gravit. \\textbf{32}, 1665--1685 (2000). \\doi{10.1023/A:1001910908054}."
+  },
+  {
+   "paper": "uts",
+   "number": "2",
+   "key": "penrose60",
+   "text_tex": "R. Penrose, \\emph{A spinor approach to general relativity}, Ann. Phys. \\textbf{10}, 171--201 (1960). \\doi{10.1016/0003-4916(60)90021-X}."
+  },
+  {
+   "paper": "uts",
+   "number": "3",
+   "key": "sachs",
+   "text_tex": "R.~K. Sachs, \\emph{Gravitational waves in general relativity. VI. The outgoing radiation condition}, Proc. R. Soc. Lond. A \\textbf{264}, 309--338 (1961). \\doi{10.1098/rspa.1961.0202}."
+  },
+  {
+   "paper": "uts",
+   "number": "4",
+   "key": "gs",
+   "text_tex": "J.~N. Goldberg and R.~K. Sachs, \\emph{A theorem on Petrov types}, Acta Phys. Pol. \\textbf{22} (suppl.), 13 (1962); republished in Gen. Relativ. Gravit. \\textbf{41}, 433--444 (2009). \\doi{10.1007/s10714-008-0722-5}."
+  },
+  {
+   "paper": "uts",
+   "number": "5",
+   "key": "walker",
+   "text_tex": "M. Walker and R. Penrose, \\emph{On quadratic first integrals of the geodesic equations for type \\(\\{22\\}\\) spacetimes}, Commun. Math. Phys. \\textbf{18}, 265--274 (1970). \\doi{10.1007/BF01649445}. See Theorem~1 and the Killing-spinor equation~(5) in its proof."
+  },
+  {
+   "paper": "uts",
+   "number": "6",
+   "key": "teuk72",
+   "text_tex": "S.~A. Teukolsky, \\emph{Rotating black holes: separable wave equations for gravitational and electromagnetic perturbations}, Phys. Rev. Lett. \\textbf{29}, 1114--1118 (1972). \\doi{10.1103/PhysRevLett.29.1114}."
+  },
+  {
+   "paper": "uts",
+   "number": "7",
+   "key": "teuk",
+   "text_tex": "S.~A. Teukolsky, \\emph{Perturbations of a rotating black hole. I. Fundamental equations for gravitational, electromagnetic, and neutrino-field perturbations}, Astrophys. J. \\textbf{185}, 635--647 (1973). \\doi{10.1086/152444}."
+  },
+  {
+   "paper": "uts",
+   "number": "8",
+   "key": "sw74",
+   "text_tex": "J.~M. Stewart and M. Walker, \\emph{Perturbations of space-times in general relativity}, Proc. R. Soc. Lond. A \\textbf{341}, 49--74 (1974). \\doi{10.1098/rspa.1974.0172}."
+  },
+  {
+   "paper": "uts",
+   "number": "9",
+   "key": "typeii",
+   "text_tex": "S. Aksteiner, L. Andersson, B. Araneda and B.~F. Whiting, \\emph{On the geometry of Petrov type II spacetimes}, Class. Quantum Grav. \\textbf{38}, 135023 (2021). \\doi{10.1088/1361-6382/abf542}; \\arxiv{2101.00856}."
+  },
+  {
+   "paper": "uts",
+   "number": "10",
+   "key": "skyjets",
+   "text_tex": "M.~A.~H. MacCallum and J.~E. \\AA man, \\emph{Algebraically independent $n$th derivatives of the Riemannian curvature spinor in a general spacetime}, Class. Quantum Grav. \\textbf{3}, 1133--1141 (1986). \\doi{10.1088/0264-9381/3/6/013}."
+  },
+  {
+   "paper": "uts",
+   "number": "11",
+   "key": "edgar1979",
+   "text_tex": "S.~B. Edgar, \\emph{A new approach to Einstein--Petrov type I spaces}, Int. J. Theor. Phys. \\textbf{18}, 251--270 (1979). \\doi{10.1007/BF00671762}."
+  },
+  {
+   "paper": "uts",
+   "number": "12",
+   "key": "nero11",
+   "text_tex": "A. Nerozzi, \\emph{A new approach to the Newman--Penrose formalism}, preprint (2011). \\arxiv{1109.4400}."
+  },
+  {
+   "paper": "uts",
+   "number": "13",
+   "key": "nero",
+   "text_tex": "A. Nerozzi, \\emph{Spin coefficients and gauge fixing in the Newman--Penrose formalism}, Phys. Rev. D \\textbf{95}, 064012 (2017). \\doi{10.1103/PhysRevD.95.064012}; \\arxiv{1609.04037}."
+  },
+  {
+   "paper": "uts",
+   "number": "14",
+   "key": "bonanos96",
+   "text_tex": "S. Bonanos, \\emph{The ``post-Bianchi equations'' and the integrability of the vacuum Einstein equations}, Class. Quantum Grav. \\textbf{13}, 2473--2484 (1996). \\doi{10.1088/0264-9381/13/9/012}."
+  },
+  {
+   "paper": "uts",
+   "number": "15",
+   "key": "letter",
+   "text_tex": "O. Elbracht, \\emph{Scalar-potential obstructions in Petrov type-I vacuum spacetimes}, preprint (2026); manuscript and programs at \\doi{10.5281/zenodo.24780834}."
+  },
+  {
+   "paper": "uts",
+   "number": "16",
+   "key": "bvk",
+   "text_tex": "T. B\\\"ackdahl and J.~A. Valiente Kroon, \\emph{Constructing ``non-Kerrness'' on compact domains}, J. Math. Phys. \\textbf{53}, 042503 (2012). \\doi{10.1063/1.3702569}; \\arxiv{1111.6019}. See Sec.~II.C."
+  },
+  {
+   "paper": "uts",
+   "number": "17",
+   "key": "bvk10",
+   "text_tex": "T. B\\\"ackdahl and J.~A. Valiente Kroon, \\emph{Geometric invariant measuring the deviation from Kerr data}, Phys. Rev. Lett. \\textbf{104}, 231102 (2010). \\doi{10.1103/PhysRevLett.104.231102}; \\arxiv{1001.4492}."
+  },
+  {
+   "paper": "uts",
+   "number": "18",
+   "key": "bvk11",
+   "text_tex": "T. B\\\"ackdahl and J.~A. Valiente Kroon, \\emph{The `non-Kerrness' of domains of outer communication of black holes and exteriors of stars}, Proc. R. Soc. A \\textbf{467}, 1701--1718 (2011). \\doi{10.1098/rspa.2010.0535}; \\arxiv{1010.2421}."
+  },
+  {
+   "paper": "uts",
+   "number": "19",
+   "key": "penrose93",
+   "text_tex": "R. Penrose, \\emph{A simple observation concerning $\\{22\\}$ vacuums}, Twistor Newsletter \\textbf{36}, 9 (Mathematical Institute, Oxford, 9 July 1993). \\url{https://people.maths.ox.ac.uk/lmason/Tn/36/TN36.pdf}."
+  },
+  {
+   "paper": "uts",
+   "number": "20",
+   "key": "penrose95",
+   "text_tex": "R. Penrose, \\emph{In $\\{22\\}$ vacuums, the null-datum on null rays is exactly $r^{-5}$}, Gen. Relativ. Gravit. \\textbf{27}, 1323--1325 (1995). \\doi{10.1007/BF02153320}."
+  },
+  {
+   "paper": "uts",
+   "number": "21",
+   "key": "bini",
+   "text_tex": "D. Bini, C. Cherubini, R.~T. Jantzen and R. Ruffini, \\emph{Teukolsky master equation: de Rham wave equation for the gravitational and electromagnetic fields in vacuum}, Prog. Theor. Phys. \\textbf{107}, 967--992 (2002). \\doi{10.1143/PTP.107.967}; \\arxiv{gr-qc/0203069}."
+  },
+  {
+   "paper": "uts",
+   "number": "22",
+   "key": "ab",
+   "text_tex": "S. Aksteiner and T. B\\\"ackdahl, \\emph{All local gauge invariants for perturbations of the Kerr spacetime}, Phys. Rev. Lett. \\textbf{121}, 051104 (2018). \\doi{10.1103/PhysRevLett.121.051104}; \\arxiv{1803.05341}. See Eqs.~(24), (27)--(30) of the preprint."
+  },
+  {
+   "paper": "uts",
+   "number": "23",
+   "key": "hs73b",
+   "text_tex": "L.~P. Hughston and P. Sommers, \\emph{The symmetries of Kerr black holes}, Commun. Math. Phys. \\textbf{33}, 129--133 (1973). \\doi{10.1007/BF01645624}."
+  },
+  {
+   "paper": "uts",
+   "number": "24",
+   "key": "pr2",
+   "text_tex": "R. Penrose and W. Rindler, \\emph{Spinors and Space-Time, Vol.~2: Spinor and Twistor Methods in Space-Time Geometry}, Cambridge University Press (1986). \\doi{10.1017/CBO9780511524486}."
+  },
+  {
+   "paper": "uts",
+   "number": "25",
+   "key": "dkm",
+   "text_tex": "R. Debever, N. Kamran and R.~G. McLenaghan, \\emph{Sur une nouvelle expression de la solution g\\'en\\'erale des \\'equations d'Einstein avec champ de Maxwell non singulier, align\\'e, sans source et avec constante cosmologique, en type D}, Ann. Inst. H. Poincar\\'e A \\textbf{41}, 191--206 (1984). \\url{https://www.numdam.org/item/AIHPA_1984__41_2_191_0/}. See Tables I--II and \\S3."
+  },
+  {
+   "paper": "uts",
+   "number": "26",
+   "key": "dkmintegration",
+   "text_tex": "R. Debever, N. Kamran and R.~G. McLenaghan, \\emph{Exhaustive integration and a single expression for the general solution of the type D vacuum and electrovac field equations with cosmological constant for a nonsingular aligned Maxwell field}, J. Math. Phys. \\textbf{25}, 1955--1972 (1984). \\doi{10.1063/1.526386}."
+  },
+  {
+   "paper": "uts",
+   "number": "27",
+   "key": "karlhede",
+   "text_tex": "A. Karlhede, \\emph{A review of the geometrical equivalence of metrics in general relativity}, Gen. Relativ. Gravit. \\textbf{12}, 693--707 (1980). \\doi{10.1007/BF00771861}."
+  },
+  {
+   "paper": "uts",
+   "number": "28",
+   "key": "stephani",
+   "text_tex": "H. Stephani, D. Kramer, M. MacCallum, C. Hoenselaers and E. Herlt, \\emph{Exact Solutions of Einstein's Field Equations}, 2nd ed., Cambridge University Press (2003). \\doi{10.1017/CBO9780511535185}. See Sec.~9.2."
+  },
+  {
+   "paper": "uts",
+   "number": "29",
+   "key": "fs2004",
+   "text_tex": "J.~J. Ferrando and J.~A. S\\'aez, \\emph{On the classification of type D spacetimes}, J. Math. Phys. \\textbf{45}, 652--667 (2004). \\doi{10.1063/1.1640795}; \\arxiv{gr-qc/0212086}."
+  },
+  {
+   "paper": "uts",
+   "number": "30",
+   "key": "araneda18",
+   "text_tex": "B. Araneda, \\emph{Conformal invariance, complex structures and the Teukolsky connection}, Class. Quantum Grav. \\textbf{35}, 175001 (2018). \\doi{10.1088/1361-6382/aad13b}; \\arxiv{1805.11600}."
+  },
+  {
+   "paper": "uts",
+   "number": "31",
+   "key": "cbbp04",
+   "text_tex": "C. Cherubini, D. Bini, M. Bruni and Z. Perj\\'es, \\emph{Petrov classification of perturbed spacetimes: the Kasner example}, Class. Quantum Grav. \\textbf{21}, 4833--4843 (2004). \\doi{10.1088/0264-9381/21/21/006}; \\arxiv{gr-qc/0404075}."
+  },
+  {
+   "paper": "uts",
+   "number": "32",
+   "key": "skysplit",
+   "text_tex": "B. Araneda and G. Dotti, \\emph{Petrov type of linearly perturbed type D spacetimes}, Class. Quantum Grav. \\textbf{32}, 195013 (2015). \\doi{10.1088/0264-9381/32/19/195013}; \\arxiv{1502.07153}."
+  },
+  {
+   "paper": "uts",
+   "number": "33",
+   "key": "fs",
+   "text_tex": "J.~J. Ferrando and J.~A. S\\'aez, \\emph{An intrinsic characterization of the Kerr metric}, Class. Quantum Grav. \\textbf{26}, 075013 (2009). \\doi{10.1088/0264-9381/26/7/075013}; \\arxiv{0812.3310}. See Theorem~1, Proposition~1, Eqs.~(18) and (34), and Lemmas~5--7."
+  },
+  {
+   "paper": "uts",
+   "number": "34",
+   "key": "mars99",
+   "text_tex": "M. Mars, \\emph{A spacetime characterization of the Kerr metric}, Class. Quantum Grav. \\textbf{16}, 2507--2523 (1999). \\doi{10.1088/0264-9381/16/7/323}; \\arxiv{gr-qc/9904070}."
+  },
+  {
+   "paper": "uts",
+   "number": "35",
+   "key": "mars00",
+   "text_tex": "M. Mars, \\emph{Uniqueness properties of the Kerr metric}, Class. Quantum Grav. \\textbf{17}, 3353--3373 (2000). \\doi{10.1088/0264-9381/17/16/317}; \\arxiv{gr-qc/0004018}."
+  },
+  {
+   "paper": "uts",
+   "number": "36",
+   "key": "rnl21",
+   "text_tex": "N. Rosato, H. Nakano and C.~O. Lousto, \\emph{Local and approximate classification of spacetimes in the transverse frames}, Phys. Rev. D \\textbf{104}, 044047 (2021). \\doi{10.1103/PhysRevD.104.044047}; \\arxiv{2106.05991}."
+  },
+  {
+   "paper": "uts",
+   "number": "37",
+   "key": "gw25",
+   "text_tex": "E. Gasper\\'in and J.~L. Williams, \\emph{An invariant measure of deviation from Petrov type D at the level of initial data}, preprint (2025). \\arxiv{2509.08021}."
+  },
+  {
+   "paper": "uts",
+   "number": "38",
+   "key": "pv03",
+   "text_tex": "Z. Perj\\'es and M. Vas\\'uth, \\emph{Principal null directions of perturbed black holes}, Class. Quantum Grav. \\textbf{20}, 5241--5252 (2003). \\doi{10.1088/0264-9381/20/24/001}; \\arxiv{gr-qc/0310022}."
+  },
+  {
+   "paper": "uts",
+   "number": "39",
+   "key": "cp01",
+   "text_tex": "T. Chrobok and V. Perlick, \\emph{Classification of image distortions in terms of Petrov types}, Class. Quantum Grav. \\textbf{18}, 3059--3079 (2001). \\doi{10.1088/0264-9381/18/15/318}; \\arxiv{gr-qc/0012088}."
+  },
+  {
+   "paper": "uts",
+   "number": "40",
+   "key": "ks66",
+   "text_tex": "J. Kristian and R.~K. Sachs, \\emph{Observations in cosmology}, Astrophys. J. \\textbf{143}, 379 (1966). \\doi{10.1086/148522}."
+  },
+  {
+   "paper": "uts",
+   "number": "41",
+   "key": "np1962",
+   "text_tex": "E. Newman and R. Penrose, \\emph{An approach to gravitational radiation by a method of spin coefficients}, J. Math. Phys. \\textbf{3}, 566--578 (1962). \\doi{10.1063/1.1724257}."
+  },
+  {
+   "paper": "uts",
+   "number": "42",
+   "key": "owensky",
+   "text_tex": "R. Owen, \\emph{Degeneracy measures for the algebraic classification of numerical spacetimes}, Phys. Rev. D \\textbf{81}, 124042 (2010). \\doi{10.1103/PhysRevD.81.124042}; \\arxiv{1004.3768}. See Eqs.~(36)--(43)."
+  },
+  {
+   "paper": "uts",
+   "number": "43",
+   "key": "pr1",
+   "text_tex": "R. Penrose and W. Rindler, \\emph{Spinors and Space-Time, Vol.~1: Two-Spinor Calculus and Relativistic Fields}, Cambridge University Press (1984). \\doi{10.1017/CBO9780511564048}."
+  },
+  {
+   "paper": "uts",
+   "number": "44",
+   "key": "kerr1963",
+   "text_tex": "R.~P. Kerr, \\emph{Gravitational field of a spinning mass as an example of algebraically special metrics}, Phys. Rev. Lett. \\textbf{11}, 237--238 (1963). \\doi{10.1103/PhysRevLett.11.237}."
+  },
+  {
+   "paper": "uts",
+   "number": "45",
+   "key": "qk",
+   "text_tex": "C. Beetle, M. Bruni, L.~M. Burko and A. Nerozzi, \\emph{Towards a wave-extraction method for numerical relativity. I. Foundations and initial-value formulation}, Phys. Rev. D \\textbf{72}, 024013 (2005). \\doi{10.1103/PhysRevD.72.024013}; \\arxiv{gr-qc/0407012}."
+  },
+  {
+   "paper": "uts",
+   "number": "46",
+   "key": "edgar",
+   "text_tex": "S.~B. Edgar, A. Garc\\'ia-Parrado G\\'omez-Lobo and J.~M. Mart\\'in-Garc\\'ia, \\emph{Petrov D vacuum spaces revisited: identities and invariant classification}, Class. Quantum Grav. \\textbf{26}, 105022 (2009). \\doi{10.1088/0264-9381/26/10/105022}; \\arxiv{0812.1232}. See Eqs.~(3)--(9), (21), (28), (35) and the appendix."
+  },
+  {
+   "paper": "uts",
+   "number": "47",
+   "key": "carter",
+   "text_tex": "B. Carter, \\emph{Global structure of the Kerr family of gravitational fields}, Phys. Rev. \\textbf{174}, 1559--1571 (1968). \\doi{10.1103/PhysRev.174.1559}."
+  },
+  {
+   "paper": "uts",
+   "number": "48",
+   "key": "backdahl",
+   "text_tex": "T. B\\\"ackdahl, \\emph{Perturbations of Kerr with approximate Killing spinors---wave version}, J. Math. Phys. \\textbf{67}, 012501 (2026). \\doi{10.1063/5.0298916}. See Eqs.~(4.3a) and (7.1)--(7.7)."
+  },
+  {
+   "paper": "uts",
+   "number": "49",
+   "key": "gpvk",
+   "text_tex": "A. Garc\\'ia-Parrado G\\'omez-Lobo and J.~A. Valiente Kroon, \\emph{Killing spinor initial data sets}, J. Geom. Phys. \\textbf{58}, 1186--1202 (2008). \\doi{10.1016/j.geomphys.2008.04.003}; \\arxiv{0712.3373}."
+  },
+  {
+   "paper": "uts",
+   "number": "50",
+   "key": "cfk",
+   "text_tex": "S. Chawla, K. Fransen and C. Keeler, \\emph{The Penrose limit of the Weyl double copy}, Class. Quantum Grav. \\textbf{41}, 245015 (2024). \\doi{10.1088/1361-6382/ad8f8c}; \\arxiv{2406.14601}."
+  },
+  {
+   "paper": "uts",
+   "number": "51",
+   "key": "cvk",
+   "text_tex": "M.~J. Cole and J.~A. Valiente Kroon, \\emph{Killing spinors as a characterisation of rotating black hole spacetimes}, Class. Quantum Grav. \\textbf{33}, 125019 (2016). \\doi{10.1088/0264-9381/33/12/125019}; \\arxiv{1601.04666}. See Eqs.~(13)--(16) and (22)--(34)."
+  },
+  {
+   "paper": "uts",
+   "number": "52",
+   "key": "fgw19",
+   "text_tex": "J.~C. Feng, E. Gasper\\'in and J.~L. Williams, \\emph{Almost-Killing equation: stability, hyperbolicity, and black hole Gauss law}, Phys. Rev. D \\textbf{100}, 124034 (2019). \\doi{10.1103/PhysRevD.100.124034}; \\arxiv{1911.04354}."
+  },
+  {
+   "paper": "uts",
+   "number": "53",
+   "key": "cf21",
+   "text_tex": "S. Chakraborty and J.~C. Feng, \\emph{Perturbations of the almost Killing equation and their implications}, Phys. Rev. D \\textbf{103}, 084020 (2021). \\doi{10.1103/PhysRevD.103.084020}; \\arxiv{2011.13955}."
+  },
+  {
+   "paper": "uts",
+   "number": "54",
+   "key": "cl99",
+   "text_tex": "M. Campanelli and C.~O. Lousto, \\emph{Second order gauge invariant gravitational perturbations of a Kerr black hole}, Phys. Rev. D \\textbf{59}, 124022 (1999). \\doi{10.1103/PhysRevD.59.124022}; \\arxiv{gr-qc/9811019}."
+  },
+  {
+   "paper": "uts",
+   "number": "55",
+   "key": "ghz20",
+   "text_tex": "S.~R. Green, S. Hollands and P. Zimmerman, \\emph{Teukolsky formalism for nonlinear Kerr perturbations}, Class. Quantum Grav. \\textbf{37}, 075001 (2020). \\doi{10.1088/1361-6382/ab7075}; \\arxiv{1908.09095}."
+  },
+  {
+   "paper": "uts",
+   "number": "56",
+   "key": "penrose63",
+   "text_tex": "R. Penrose, \\emph{Null hypersurface initial data for classical fields of arbitrary spin and for general relativity}, Aerospace Research Laboratories Report 63-56 (1963); reprinted in Gen. Relativ. Gravit. \\textbf{12}, 225--264 (1980). \\doi{10.1007/BF00756234}."
+  },
+  {
+   "paper": "uts",
+   "number": "57",
+   "key": "friedrich13",
+   "text_tex": "H. Friedrich, \\emph{The Taylor expansion at past time-like infinity}, Commun. Math. Phys. \\textbf{324}, 263--300 (2013). \\doi{10.1007/s00220-013-1803-1}; \\arxiv{1306.5626}."
+  },
+  {
+   "paper": "uts",
+   "number": "58",
+   "key": "fs14",
+   "text_tex": "J.~J. Ferrando and J.~A. S\\'aez, \\emph{Type D vacuum solutions: a new intrinsic approach}, Gen. Relativ. Gravit. \\textbf{46}, 1703 (2014). \\doi{10.1007/s10714-014-1703-5}; \\arxiv{1309.4633}."
+  },
+  {
+   "paper": "uts",
+   "number": "59",
+   "key": "paetz17",
+   "text_tex": "T.~T. Paetz, \\emph{Algorithmic characterization results for the Kerr--NUT--(A)dS space-time. I. A space-time approach}, J. Math. Phys. \\textbf{58}, 042501 (2017). \\doi{10.1063/1.4980067}; \\arxiv{1701.02959}."
+  },
+  {
+   "paper": "uts",
+   "number": "60",
+   "key": "aab16",
+   "text_tex": "S. Aksteiner, L. Andersson and T. B\\\"ackdahl, \\emph{New identities for linearized gravity on the Kerr spacetime}, Phys. Rev. D \\textbf{99}, 044043 (2019). \\doi{10.1103/PhysRevD.99.044043}; \\arxiv{1601.06084}."
+  },
+  {
+   "paper": "uts",
+   "number": "61",
+   "key": "tod20",
+   "text_tex": "P. Tod, \\emph{One-sided type-D Ricci-flat metrics}, preprint (2020). \\arxiv{2003.03234}."
+  },
+  {
+   "paper": "uts",
+   "number": "62",
+   "key": "nbbbp05",
+   "text_tex": "A. Nerozzi, C. Beetle, M. Bruni, L.~M. Burko and D. Pollney, \\emph{Towards a wave-extraction method for numerical relativity. II. The quasi-Kinnersley frame}, Phys. Rev. D \\textbf{72}, 024014 (2005). \\doi{10.1103/PhysRevD.72.024014}; \\arxiv{gr-qc/0407013}."
+  },
+  {
+   "paper": "uts",
+   "number": "63",
+   "key": "supp",
+   "text_tex": "Supplemental Material: the computer-algebra scripts, each reproducing the printed values or the statement named in its description, and their recorded outputs, deposited with this manuscript at \\doi{10.5281/zenodo.24866146}."
+  },
+  {
+   "paper": "uts",
+   "number": "64",
+   "key": "fs03",
+   "text_tex": "J.~J. Ferrando and J.~A. S\\'aez, \\emph{Vacuum type I spacetimes and aligned Papapetrou fields: symmetries}, Class. Quantum Grav. \\textbf{20}, 5291--5307 (2003). \\doi{10.1088/0264-9381/20/24/004}; \\arxiv{gr-qc/0309124}."
+  },
+  {
+   "paper": "uts",
+   "number": "65",
+   "key": "npids",
+   "text_tex": "D. Hilditch, J.~A. Valiente Kroon and P. Zhao, \\emph{Revisiting the characteristic initial value problem for the vacuum Einstein field equations}, Gen. Relativ. Gravit. \\textbf{52}, 99 (2020). \\doi{10.1007/s10714-020-02747-2}. See Appendix~A."
+  },
+  {
+   "paper": "uts",
+   "number": "66",
+   "key": "ghp",
+   "text_tex": "R. Geroch, A. Held and R. Penrose, \\emph{A space-time calculus based on pairs of null directions}, J. Math. Phys. \\textbf{14}, 874--881 (1973). \\doi{10.1063/1.1666410}."
+  },
+  {
+   "paper": "uts",
+   "number": "67",
+   "key": "gp",
+   "text_tex": "J.~B. Griffiths and J. Podolsk\\'y, \\emph{A new look at the Pleba\\'nski--Demia\\'nski family of solutions}, Int. J. Mod. Phys. D \\textbf{15}, 335--369 (2006). \\doi{10.1142/S0218271806007742}; \\arxiv{gr-qc/0511091}. See Sections~2 and 5--7."
+  },
+  {
+   "paper": "uts",
+   "number": "68",
+   "key": "folland",
+   "text_tex": "G.~B. Folland, \\emph{Introduction to Partial Differential Equations}, 2nd ed., Princeton University Press (1995). See Chapter~1, Sections C--D, (1.21) and (1.24)--(1.25)."
+  },
+  {
+   "paper": "uts",
+   "number": "69",
+   "key": "jetmetric",
+   "text_tex": "T. Jentsch, \\emph{The jet isomorphism theorem of pseudo-Riemannian geometry}, preprint, version~1 (2015). \\href{https://arxiv.org/abs/1509.08269v1}{arXiv:1509.08269v1}. See Theorem~3."
+  },
+  {
+   "paper": "uts",
+   "number": "70",
+   "key": "dm00",
+   "text_tex": "S. Dain and O.~M. Moreschi, \\emph{The Goldberg--Sachs theorem in linearized gravity}, J. Math. Phys. \\textbf{41}, 6296--6299 (2000). \\doi{10.1063/1.1288249}; \\arxiv{gr-qc/0203057}."
+  },
+  {
+   "paper": "uts",
+   "number": "71",
+   "key": "kruglikov",
+   "text_tex": "B. Kruglikov, \\emph{Involutivity of field equations}, J. Math. Phys. \\textbf{51}, 032502 (2010). \\doi{10.1063/1.3305321}; \\arxiv{0902.1685}."
+  },
+  {
+   "paper": "uts",
+   "number": "72",
+   "key": "gasqui",
+   "text_tex": "J. Gasqui, \\emph{Sur la r\\'esolubilit\\'e locale des \\'equations d'Einstein}, Compositio Math. \\textbf{47}, 43--69 (1982)."
+  },
+  {
+   "paper": "uts",
+   "number": "73",
+   "key": "kinthesis",
+   "text_tex": "W. Kinnersley, \\emph{Type D gravitational fields}, Ph.D. thesis, California Institute of Technology (1969), Chapter~IV. \\url{https://thesis.caltech.edu/1521/}."
+  },
+  {
+   "paper": "uts",
+   "number": "74",
+   "key": "kin",
+   "text_tex": "W. Kinnersley, \\emph{Type D vacuum metrics}, J. Math. Phys. \\textbf{10}, 1195--1203 (1969). \\doi{10.1063/1.1664958}. See also \\emph{Type D gravitational fields}, Ph.D. thesis, California Institute of Technology (1969), Chapter~IV, \\url{https://thesis.caltech.edu/1521/}."
+  },
+  {
+   "paper": "uts",
+   "number": "75",
+   "key": "ntu",
+   "text_tex": "E. Newman, L. Tamburino and T. Unti, \\emph{Empty-space generalization of the Schwarzschild metric}, J. Math. Phys. \\textbf{4}, 915--923 (1963). \\doi{10.1063/1.1704018}."
+  },
+  {
+   "paper": "uts",
+   "number": "76",
+   "key": "al15",
+   "text_tex": "M. Abdelqader and K. Lake, \\emph{Invariant characterization of the Kerr spacetime: Locating the horizon and measuring the mass and spin of rotating black holes using curvature invariants}, Phys. Rev. D \\textbf{91}, 084017 (2015). \\doi{10.1103/PhysRevD.91.084017}; \\arxiv{1412.8757}."
+  },
+  {
+   "paper": "uts",
+   "number": "77",
+   "key": "cmetric",
+   "text_tex": "J.~B. Griffiths, P. Krtou\\v{s} and J. Podolsk\\'y, \\emph{Interpreting the C-metric}, Class. Quantum Grav. \\textbf{23}, 6745--6766 (2006). \\doi{10.1088/0264-9381/23/23/008}; \\arxiv{gr-qc/0609056}. See Eqs.~(5)--(8)."
+  },
+  {
+   "paper": "uts",
+   "number": "78",
+   "key": "fms",
+   "text_tex": "J.~J. Ferrando, J.~A. Morales and J.~A. S\\'aez, \\emph{Covariant determination of the Weyl tensor geometry}, Class. Quantum Grav. \\textbf{18}, 4939--4959 (2001). \\doi{10.1088/0264-9381/18/22/315}. See Sec.~3."
+  },
+  {
+   "paper": "uts",
+   "number": "79",
+   "key": "dmv",
+   "text_tex": "V.~E. Didenko, A.~S. Matveev and M.~A. Vasiliev, \\emph{Unfolded dynamics and parameter flow of generic AdS$_4$ black hole}, preprint (2009). \\arxiv{0901.2172}. See Eq.~(5.13), Sec.~9.1 and App.~F."
+  },
+  {
+   "paper": "uts",
+   "number": "80",
+   "key": "bh",
+   "text_tex": "J.~M. Bardeen and G.~T. Horowitz, \\emph{The extreme Kerr throat geometry: a vacuum analog of AdS$_2\\times S^2$}, Phys. Rev. D \\textbf{60}, 104030 (1999). \\doi{10.1103/PhysRevD.60.104030}; \\arxiv{hep-th/9905099}."
+  },
+  {
+   "paper": "uts",
+   "number": "81",
+   "key": "spm",
+   "text_tex": "A. Spiers, A. Pound and J. Moxon, \\emph{Second-order Teukolsky formalism in Kerr spacetime: formulation and nonlinear source}, Phys. Rev. D \\textbf{108}, 064002 (2023). \\doi{10.1103/PhysRevD.108.064002}; \\arxiv{2305.19332}."
+  },
+  {
+   "paper": "uts",
+   "number": "82",
+   "key": "green",
+   "text_tex": "S.~R. Green and R.~M. Wald, \\emph{Examples of backreaction of small-scale inhomogeneities in cosmology}, Phys. Rev. D \\textbf{87}, 124037 (2013). \\doi{10.1103/PhysRevD.87.124037}; \\arxiv{1304.2318}. See Sec.~III."
+  },
+  {
+   "paper": "uts",
+   "number": "83",
+   "key": "shadrin",
+   "text_tex": "A. Shadrin, \\emph{The Landau--Kolmogorov inequality revisited}, Discrete Contin. Dyn. Syst. \\textbf{34}, 1183--1210 (2014). \\doi{10.3934/dcds.2014.34.1183}; \\arxiv{1210.7708}."
+  },
+  {
+   "paper": "uts",
+   "number": "84",
+   "key": "ks22",
+   "text_tex": "K. Krasnov and A. Shaw, \\emph{Weyl curvature evolution system for GR}, Class. Quantum Grav. \\textbf{40}, 075013 (2023). \\doi{10.1088/1361-6382/acc0cc}; \\arxiv{2212.12273}."
+  },
+  {
+   "paper": "letter",
+   "number": "1",
+   "key": "PR2",
+   "text_tex": "R.~Penrose and W.~Rindler, \\emph{Spinors and Space-Time}, vol.~2 (Cambridge University Press, 1986), Sec.~8.6."
+  },
+  {
+   "paper": "letter",
+   "number": "2",
+   "key": "Karlhede1980",
+   "text_tex": "A.~Karlhede, Gen. Relativ. Gravit. \\textbf{12}, 693 (1980)."
+  },
+  {
+   "paper": "letter",
+   "number": "3",
+   "key": "Stephani",
+   "text_tex": "H.~Stephani \\emph{et al.}, \\emph{Exact Solutions of Einstein's Field Equations}, 2nd ed. (Cambridge University Press, 2003)."
+  },
+  {
+   "paper": "letter",
+   "number": "4",
+   "key": "ColeyHervikPelavas",
+   "text_tex": "A.~Coley, S.~Hervik and N.~Pelavas, Class. Quantum Grav. \\textbf{26}, 025013 (2009)."
+  },
+  {
+   "paper": "letter",
+   "number": "5",
+   "key": "Nerozzi",
+   "text_tex": "A.~Nerozzi, Phys. Rev. D \\textbf{95}, 064012 (2017)."
+  },
+  {
+   "paper": "letter",
+   "number": "6",
+   "key": "Campanelli09",
+   "text_tex": "M.~Campanelli, C.~O.~Lousto and Y.~Zlochower, Phys. Rev. D \\textbf{79}, 084012 (2009)."
+  },
+  {
+   "paper": "letter",
+   "number": "7",
+   "key": "Rosato21",
+   "text_tex": "N.~Rosato, H.~Nakano and C.~O.~Lousto, Phys. Rev. D \\textbf{104}, 044047 (2021)."
+  },
+  {
+   "paper": "letter",
+   "number": "8",
+   "key": "Bonanos89",
+   "text_tex": "S.~Bonanos, Gen. Relativ. Gravit. \\textbf{21}, 953 (1989)."
+  },
+  {
+   "paper": "letter",
+   "number": "9",
+   "key": "Brans77",
+   "text_tex": "C.~H.~Brans, J. Math. Phys. \\textbf{18}, 1378 (1977)."
+  },
+  {
+   "paper": "letter",
+   "number": "10",
+   "key": "Edgar79",
+   "text_tex": "S.~B.~Edgar, Int. J. Theor. Phys. \\textbf{18}, 251 (1979)."
+  },
+  {
+   "paper": "letter",
+   "number": "11",
+   "key": "Edgar86",
+   "text_tex": "S.~B.~Edgar, Int. J. Theor. Phys. \\textbf{25}, 425 (1986); Erratum and Addendum, \\textbf{26}, 107 (1987)."
+  },
+  {
+   "paper": "letter",
+   "number": "12",
+   "key": "Bonanos91",
+   "text_tex": "S.~Bonanos, J. Math. Phys. \\textbf{32}, 193 (1991)."
+  },
+  {
+   "paper": "letter",
+   "number": "13",
+   "key": "FerrandoSaez03",
+   "text_tex": "J.~J.~Ferrando and J.~A.~S\\'aez, Class. Quantum Grav. \\textbf{20}, 5291 (2003)."
+  },
+  {
+   "paper": "letter",
+   "number": "14",
+   "key": "FerrandoSaez06",
+   "text_tex": "J.~J.~Ferrando and J.~A.~S\\'aez, J. Math. Phys. \\textbf{47}, 112501 (2006)."
+  },
+  {
+   "paper": "letter",
+   "number": "15",
+   "key": "FerrandoSaez07",
+   "text_tex": "J.~J.~Ferrando and J.~A.~S\\'aez, J. Math. Phys. \\textbf{48}, 102504 (2007)."
+  },
+  {
+   "paper": "letter",
+   "number": "16",
+   "key": "FerrandoSaez10",
+   "text_tex": "J.~J.~Ferrando and J.~A.~S\\'aez, Class. Quantum Grav. \\textbf{27}, 205023 (2010)."
+  },
+  {
+   "paper": "letter",
+   "number": "17",
+   "key": "Bonanos96",
+   "text_tex": "S.~Bonanos, Class. Quantum Grav. \\textbf{13}, 2473 (1996)."
+  },
+  {
+   "paper": "letter",
+   "number": "18",
+   "key": "SM",
+   "text_tex": "See Supplemental Material at https://doi.org/\\allowbreak 10.5281/zenodo.24780834 for the proofs of the propositions and corollaries, the specification of the witnesses with their exact values, the convention maps and the scope of the Lean statements; it includes Refs.~\\cite{Bonanos97,BCG3,PR1}."
+  },
+  {
+   "paper": "letter",
+   "number": "19",
+   "key": "Bonanos97",
+   "text_tex": "S.~Bonanos, Class. Quantum Grav. \\textbf{14}, L83 (1997)."
+  },
+  {
+   "paper": "letter",
+   "number": "20",
+   "key": "BCG3",
+   "text_tex": "R.~L.~Bryant, S.~S.~Chern, R.~B.~Gardner, H.~L.~Goldschmidt and P.~A.~Griffiths, \\emph{Exterior Differential Systems}, MSRI Publ.~18 (Springer, 1991), Thm.~II.3.4."
+  },
+  {
+   "paper": "letter",
+   "number": "21",
+   "key": "PR1",
+   "text_tex": "R.~Penrose and W.~Rindler, \\emph{Spinors and Space-Time}, vol.~1 (Cambridge University Press, 1984), Sec.~5.10."
+  },
+  {
+   "paper": "letter",
+   "number": "22",
+   "key": "BrillLindquist",
+   "text_tex": "D.~R.~Brill and R.~W.~Lindquist, Phys. Rev. \\textbf{131}, 471 (1963)."
+  },
+  {
+   "paper": "letter",
+   "number": "23",
+   "key": "Zipoy",
+   "text_tex": "D.~M.~Zipoy, J. Math. Phys. \\textbf{7}, 1137 (1966)."
+  },
+  {
+   "paper": "letter",
+   "number": "24",
+   "key": "Voorhees",
+   "text_tex": "B.~H.~Voorhees, Phys. Rev. D \\textbf{2}, 2119 (1970)."
+  },
+  {
+   "paper": "letter",
+   "number": "25",
+   "key": "Bonanos89b",
+   "text_tex": "S.~Bonanos, Gen. Relativ. Gravit. \\textbf{21}, 1073 (1989)."
+  },
+  {
+   "paper": "letter",
+   "number": "26",
+   "key": "BeetleBBN05",
+   "text_tex": "C.~Beetle, M.~Bruni, L.~M.~Burko and A.~Nerozzi, Phys. Rev. D \\textbf{72}, 024013 (2005)."
+  },
+  {
+   "paper": "letter",
+   "number": "27",
+   "key": "Kruglikov",
+   "text_tex": "B.~Kruglikov, J. Math. Phys. \\textbf{51}, 032502 (2010), arXiv:0902.1685."
+  },
+  {
+   "paper": "letter",
+   "number": "28",
+   "key": "AndersonTorre",
+   "text_tex": "I.~M.~Anderson and C.~G.~Torre, Commun. Math. Phys. \\textbf{176}, 479 (1996), arXiv:gr-qc/9404030, Theorems 2.7 and 2.8 of the arXiv version."
+  },
+  {
+   "paper": "letter",
+   "number": "29",
+   "key": "BradleyKarlhede",
+   "text_tex": "M.~Bradley and A.~Karlhede, Class. Quantum Grav. \\textbf{7}, 449 (1990)."
+  },
+  {
+   "paper": "letter",
+   "number": "30",
+   "key": "SaezMengualFerrando23",
+   "text_tex": "J.~A.~S\\'aez, S.~Mengual and J.~J.~Ferrando, arXiv:2309.14100 (2023)."
+  },
+  {
+   "paper": "letter",
+   "number": "31",
+   "key": "EllisMacCallum",
+   "text_tex": "G.~F.~R.~Ellis and M.~A.~H.~MacCallum, Commun. Math. Phys. \\textbf{12}, 108 (1969)."
+  },
+  {
+   "paper": "letter",
+   "number": "32",
+   "key": "ElbrachtTidalSky",
+   "text_tex": "O.~Elbracht, ``The Unrestricted Tidal Sky: The Geometry of Becoming Special'', Zenodo (2026), https://doi.org/\\allowbreak 10.5281/zenodo.24866146."
+  },
+  {
+   "paper": "letter",
+   "number": "33",
+   "key": "AnderssonAraneda",
+   "text_tex": "L.~Andersson and B.~Araneda, arXiv:2601.17206 (2026)."
+  },
+  {
+   "paper": "letter",
+   "number": "34",
+   "key": "Araneda18",
+   "text_tex": "B.~Araneda, Class. Quantum Grav. \\textbf{35}, 175001 (2018), arXiv:1805.11600."
+  },
+  {
+   "paper": "letter",
+   "number": "35",
+   "key": "deposit",
+   "text_tex": "O.~Elbracht, Reproducibility pack for ``Scalar-potential obstructions in Petrov type-I vacuum spacetimes'' Zenodo (2026), https://doi.org/\\allowbreak 10.5281/zenodo.24780834."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+<!--
+title: Contribute: one statement, one check
+description: How to contribute to the Relativity Atlas. A contribution is one exact statement with its hypotheses, its sources by page and equation, a check that anyone can replay, and a control that must fail. The check decides, and a status says what was done to a record.
+-->
+<section>
+  <p class="kicker">Contribute</p>
+  <h1>One statement, one check</h1>
+  <p class="lede">You do not need permission, an affiliation or a new theorem. You need one statement that another person can check without trusting you.</p>
+</section>
+
+<section id="what">
+  <h2>What counts</h2>
+  <ul>
+    <li><strong>A problem with a result.</strong> A sign, a missing condition, a step that does not follow. Name the result, the page and the step.</li>
+    <li><strong>A pointer to earlier work.</strong> A paper, page and equation where a statement on this site already appears. Credit is corrected in the open.</li>
+    <li><strong>A reconstruction.</strong> An established equation read through the six steps: what it holds fixed, what it uses, what it leaves open. Agreement with the source is a complete result.</li>
+    <li><strong>An answer to an open question.</strong> A proof, a bound or an admissible counterexample for one cell of the grid.</li>
+    <li><strong>A new application.</strong> The method applied to a construction the papers do not treat.</li>
+  </ul>
+  <p>The first two can be raised as an issue in the repository, or filed as a record. The other three enter as a record.</p>
+</section>
+
+<section id="gate">
+  <h2>The gate</h2>
+  <p>Text is cheap to produce and expensive to check. The gate is therefore not an opinion about the contribution. It is a list of things that must be present so that checking is cheap.</p>
+  <ol>
+    <li><strong>One exact statement</strong>, with every hypothesis written as a sentence.</li>
+    <li><strong>What is held fixed</strong>: frame, normalisation, branch, region, class of spacetimes.</li>
+    <li><strong>Sources by exact place</strong>: edition, page, equation. A premise taken from a paper is named as a premise.</li>
+    <li><strong>A check that replays</strong> on its own, in a clean directory, and writes a record.</li>
+    <li><strong>A control that must fail</strong>: a deliberately wrong variant on which the same check reports failure, with the reason it must.</li>
+    <li><strong>The limits</strong>: what the check does not cover, and what observation would refute the statement.</li>
+    <li><strong>The argument</strong>, as short as it can be made.</li>
+    <li><strong>A disclosure</strong> of how AI tools were used and how their output was verified. Using them is welcome. Hiding it is not.</li>
+    <li><strong>Credit and licence</strong>: how you want to be named, and your agreement that the record is published under the repository's licences: MIT for check scripts, CC BY 4.0 for the record and its argument.</li>
+  </ol>
+  <p>A record that lacks one of these is returned with the missing item named. A record that has them all is merged as <em>stated</em>. Nothing more is implied by a merge.</p>
+</section>
+
+<section id="status">
+  <h2>What a status means</h2>
+  <p>A label says what was done to a record. There is no label that means "true". A contributed record may give itself no label or <em>stated</em>; the maintainer assigns the others.</p>
+  <ul>
+    <li><strong>stated</strong>: the record is complete and well-formed.</li>
+    <li><strong>checked-as-disclosed</strong>: checked by the methods that the paper's own disclosure describes. It is given only to results of a paper that prints such a disclosure, and it says no more than that disclosure says.</li>
+    <li><strong>replayed</strong>: the maintainer ran its check and its controls in isolation at a named revision; the check reproduced its expected record and every control failed in the way its card says.</li>
+    <li><strong>second-engine</strong>: reproduced by an independently written check.</li>
+    <li><strong>formally-checked</strong>: a named statement is machine-proved; the record says which premises are not formalized.</li>
+    <li><strong>read-by-human</strong>: a named reader, a date and what they read.</li>
+    <li><strong>disputed</strong> and <strong>withdrawn</strong>: with the issue or the reason, and the earlier version kept.</li>
+  </ul>
+  <p>The results of the two papers carry the first two labels and no other. The scripts deposited with The Unrestricted Tidal Sky have each been run once and are listed on the checks page with what each reproduces.</p>
+</section>
+
+<section id="how">
+  <h2>How</h2>
+  <p>Open an issue for a problem or a pointer. For a record, copy the example in the repository, fill it in, run the validator locally and open a pull request. A contributed check script is never executed automatically; the maintainer reads it first and replays it in isolation.</p>
+  <p>Credit follows the contribution: the author of a source result, the person who reconstructed or refuted it, and the tools used are named separately on the record.</p>
+  <p class="actions"><a class="button" href="{{repo_url}}">Repository</a> <a class="button ghost" href="/open/">Open questions</a> <a class="button ghost" href="/method/">The method</a></p>
+</section>

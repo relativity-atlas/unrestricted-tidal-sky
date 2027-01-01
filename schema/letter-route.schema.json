@@ -1,0 +1,64 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Programs and formal steps of the Letter's results (records/letter-routes.json)",
+ "type": "object",
+ "required": ["results"],
+ "additionalProperties": false,
+ "properties": {"results": {"type": "array", "minItems": 1, "items": {
+  "type": "object",
+  "required": ["id", "programs", "formal_steps", "not_formalised"],
+  "additionalProperties": false,
+  "properties": {
+   "id": {"type": "string", "pattern": "letter-[a-z]+-[0-9]+"},
+   "programs": {"type": "array", "items": {
+    "type": "object", "required": ["file", "computes", "tie"], "additionalProperties": false,
+    "properties": {
+     "file": {"type": "string", "minLength": 1},
+     "computes": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "required": ["file", "line", "quote"], "additionalProperties": false,
+      "properties": {"file": {"type": "string", "minLength": 1}, "line": {"type": "integer", "minimum": 1},
+                     "quote": {"type": "string", "minLength": 1}}}},
+     "tie": {"type": "object", "required": ["source", "file", "line", "quote"], "additionalProperties": false,
+             "properties": {"source": {"enum": ["Letter", "pack"]}, "file": {"type": "string", "minLength": 1},
+                            "line": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1},
+                            "position": {"type": "string", "minLength": 1}}}}}},
+   "formal_steps": {"type": "array", "items": {
+    "type": "object",
+    "required": ["declaration", "file", "line", "statement_file", "statement_line", "tie", "axioms"],
+    "additionalProperties": false,
+    "properties": {
+     "declaration": {"type": "string", "pattern": "GSWeyl(\\.[A-Za-z0-9_']+)+"},
+     "file": {"type": "string", "pattern": "GSWeyl/[A-Za-z0-9_/]+\\.lean"},
+     "line": {"type": "integer", "minimum": 1},
+     "statement_file": {"type": "string", "pattern": "GSWeyl/[A-Za-z0-9_/]+\\.lean"},
+     "statement_line": {"type": "integer", "minimum": 1},
+     "tie": {"type": "object", "required": ["source", "file", "line", "quote"], "additionalProperties": false,
+             "properties": {"source": {"enum": ["Letter", "pack"]}, "file": {"type": "string", "minLength": 1},
+                            "line": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1}}},
+     "axioms": {"type": "array", "items": {"type": "string", "minLength": 1}}}}},
+   "formal_steps_of_the_argument": {
+    "type": "object", "required": ["note", "quote", "steps"], "additionalProperties": false,
+    "properties": {
+     "note": {"type": "string", "minLength": 1},
+     "quote": {"type": "object", "required": ["source", "file", "line", "quote"], "additionalProperties": false,
+               "properties": {"source": {"enum": ["Letter", "pack"]}, "file": {"type": "string", "minLength": 1},
+                              "line": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1}}},
+     "steps": {"type": "array", "minItems": 1, "items": {
+      "type": "object",
+      "required": ["declaration", "file", "line", "statement_file", "statement_line", "tie", "axioms"],
+      "additionalProperties": false,
+      "properties": {
+       "declaration": {"type": "string", "pattern": "GSWeyl(\\.[A-Za-z0-9_']+)+"},
+       "file": {"type": "string", "pattern": "GSWeyl/[A-Za-z0-9_/]+\\.lean"},
+       "line": {"type": "integer", "minimum": 1},
+       "statement_file": {"type": "string", "pattern": "GSWeyl/[A-Za-z0-9_/]+\\.lean"},
+       "statement_line": {"type": "integer", "minimum": 1},
+       "tie": {"type": "object", "required": ["source", "file", "line", "quote"], "additionalProperties": false,
+               "properties": {"source": {"enum": ["Letter", "pack"]}, "file": {"type": "string", "minLength": 1},
+                              "line": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1}}},
+       "axioms": {"type": "array", "items": {"type": "string", "minLength": 1}}}}}}},
+   "not_formalised": {"type": "array", "items": {
+    "type": "object", "required": ["source", "file", "line", "quote"], "additionalProperties": false,
+    "properties": {"source": {"enum": ["Letter", "pack"]}, "file": {"type": "string", "minLength": 1},
+                   "line": {"type": "integer", "minimum": 1}, "quote": {"type": "string", "minLength": 1}}}}}}}}
+}

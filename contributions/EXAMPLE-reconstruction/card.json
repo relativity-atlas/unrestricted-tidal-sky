@@ -1,0 +1,62 @@
+{
+  "id": "proposed-example-reconstruction",
+  "kind": "reconstruction",
+  "title": "Example card: two double roots of a degenerate binary quartic",
+  "statement": "For $p=0$ the binary quartic $P(z,w)=p(z^4+w^4)+6z^2w^2$ has exactly two roots on the complex projective line, $z=0$ and $z=\\infty$, each of multiplicity 2.",
+  "hypotheses": [
+    "The parameter p is exactly zero.",
+    "P is read as a binary form of degree 4, so that a root at infinity is counted.",
+    "Roots are taken on the complex projective line."
+  ],
+  "held_fixed": [
+    "The degree of the form (4).",
+    "The coordinates [z:w] in which the form is written."
+  ],
+  "targets": [],
+  "sources": [],
+  "argument": "argument.txt",
+  "check": {
+    "script": "check.py",
+    "command": [
+      "python3",
+      "check.py"
+    ],
+    "expected_record": "expected.json",
+    "runtime_minutes_max": 1,
+    "dependencies": []
+  },
+  "controls": [
+    {
+      "description": "Set p to 1/100.",
+      "command": [
+        "python3",
+        "check.py",
+        "--mutate",
+        "p=1/100"
+      ],
+      "expected": "FAIL",
+      "exit": 1,
+      "differs_in": [
+        "p",
+        "multiplicity_at_zero",
+        "multiplicity_at_infinity"
+      ],
+      "reason_it_must_fail": "For p different from zero the coefficients of z^4 and w^4 do not vanish, so neither z = 0 nor z = infinity is a root."
+    }
+  ],
+  "limits": "This is an illustration of the card format, not a result of either paper. Only p = 0 is treated; nothing is said about other values of p beyond the single control value, and nothing about any spacetime.",
+  "falsifier": "A third root of 6 z^2 w^2 on the projective line, or a multiplicity other than 2 at z = 0 or at z = infinity.",
+  "ai_use": {
+    "used": true,
+    "tools": [
+      "Claude"
+    ],
+    "what_for": "Writing the example card, argument and check.",
+    "verified_how": "The check was run in exact rational arithmetic and its control reported FAIL."
+  },
+  "contributor": {
+    "name_or_handle": "example-contributor",
+    "credit_line": "Example card of the repository."
+  },
+  "licence_agreement": true
+}

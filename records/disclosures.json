@@ -1,0 +1,14 @@
+{
+ "letter": {
+  "paper": "letter",
+  "pdf_page": 6,
+  "quote": "The results were checked by independently instructed derivations, by exact computation reproduced with the deposited programs, and by the Lean package; the principal theorem is not formalized end to end in Lean.",
+  "section": "AI Use Disclosure"
+ },
+ "uts": {
+  "paper": "uts",
+  "pdf_page": 56,
+  "quote": "The results were checked by independently instructed derivations and by exact computation reproduced with the programs in the Supplemental Material.",
+  "section": "AI Use Disclosure"
+ }
+}

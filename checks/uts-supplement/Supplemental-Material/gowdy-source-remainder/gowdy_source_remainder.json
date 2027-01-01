@@ -1,0 +1,96 @@
+{
+ "computed": {
+  "checks": {
+   "B_x_constraint_through_order_4": true,
+   "Psi0_equals_U_plus": true,
+   "Psi1_Psi3_zero": true,
+   "displayed_U_formula_minus": true,
+   "displayed_U_formula_plus": true,
+   "launch_dxx_U_minus": true,
+   "launch_dxx_U_plus": true,
+   "launch_value_U_minus": true,
+   "launch_value_U_plus": true,
+   "principal_part_minus": true,
+   "principal_part_plus": true,
+   "vacuum_jet_at_event_through_order_2": true
+  },
+  "rays": {
+   "minus": {
+    "U_jet_at_event_a1": {
+     "0": "N**2*varepsilon/2",
+     "t": "3*N**2*varepsilon/8",
+     "tt": "-N**2*varepsilon*(4*N**2 + 3)/8",
+     "tx": "N**2*varepsilon*(8*N**2 + 3)/16",
+     "x": "-3*N**2*varepsilon/8",
+     "xx": "-N**4*varepsilon/2"
+    },
+    "a_derivative_at_a1": {
+     "0": "0",
+     "t": "0",
+     "tt": "0",
+     "tx": "0",
+     "x": "-3",
+     "xx": "2"
+    },
+    "normalized_coefficients_at_event": {
+     "0": "3/4",
+     "t": "3",
+     "tt": "1",
+     "tx": "0",
+     "x": "3/a",
+     "xx": "-1/a**2"
+    },
+    "remainder_general_m": "-9/(8*N**m)",
+    "remainder_m2": "-9/(8*N**2)",
+    "remainder_m3": "-9/(8*N**3)",
+    "src_at_event": "N**2/N**m - 9/(8*N**m)"
+   },
+   "plus": {
+    "U_jet_at_event_a1": {
+     "0": "N**2*varepsilon/2",
+     "t": "3*N**2*varepsilon/8",
+     "tt": "-N**2*varepsilon*(4*N**2 + 3)/8",
+     "tx": "-N**2*varepsilon*(8*N**2 + 3)/16",
+     "x": "3*N**2*varepsilon/8",
+     "xx": "-N**4*varepsilon/2"
+    },
+    "a_derivative_at_a1": {
+     "0": "0",
+     "t": "0",
+     "tt": "0",
+     "tx": "0",
+     "x": "3",
+     "xx": "2"
+    },
+    "normalized_coefficients_at_event": {
+     "0": "3/4",
+     "t": "3",
+     "tt": "1",
+     "tx": "0",
+     "x": "-3/a",
+     "xx": "-1/a**2"
+    },
+    "remainder_general_m": "-9/(8*N**m)",
+    "remainder_m2": "-9/(8*N**2)",
+    "remainder_m3": "-9/(8*N**3)",
+    "src_at_event": "N**2/N**m - 9/(8*N**m)"
+   }
+  }
+ },
+ "inputs": {
+  "P": "N^(-m-2) f(t;a) cos(N x), f(1) = 1, f'(1) = 0",
+  "event": "(t, x) = (1, 0)",
+  "metric": "e^{2B}(-dt^2 + a^2 dx^2) + t(e^P dy^2 + e^{-P} dz^2)",
+  "mutate": false,
+  "taylor_degree": 6,
+  "variation": "d/da at a = 1"
+ },
+ "manuscript": {
+  "principal": "N^(2-m)",
+  "remainder_m2": "-9/(8*N**2)",
+  "remainder_m3": "-9/(8*N**3)"
+ },
+ "python": "3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

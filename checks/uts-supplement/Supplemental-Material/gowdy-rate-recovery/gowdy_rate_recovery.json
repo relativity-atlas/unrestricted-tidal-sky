@@ -1,0 +1,27 @@
+{
+ "computed": {
+  "G_free_of_time_and_w_derivatives": true,
+  "dtB_matches_G": true,
+  "dtV_matches_G": true,
+  "dtpsi_matches_G": true,
+  "jacobian_det": "(-256*T**6*Wm*Wp*qm*qp*exp(4*Bv) - 48*T**5*(Wm**3*qp + Wp**3*qm)*exp(2*Bv) + 27*T**4*Wm**2*Wp**2 - 36*T**2*Wm*Wp + 9)*exp(-4*Bv)/(256*T**4)",
+  "jacobian_det_at_sample": "-899/256",
+  "rates_identity_both_signs": true,
+  "sample_point": {
+   "Bv": "0",
+   "T": "1",
+   "Wm": "2",
+   "Wp": "1",
+   "qm": "1",
+   "qp": "1"
+  },
+  "stated_vacuum_equations_kill_Ricci": true
+ },
+ "manuscript": {
+  "V_s": "-(t/2) w_{-s}^2 psi_s + (3 e^{-2B}/16) w_s (t^-2 - w_s w_{-s})",
+  "statement": "where d(V_+,V_-)/d(w_+,w_-) is invertible the rates recover w_+,w_-; with Y=(B,psi_+,psi_-,V_+,V_-) the vacuum equations give d_t Y = G(t,Y,d_x Y)"
+ },
+ "python": "3.13.15 (main, Aug 14 2026, 15:24:40) [Clang 22.1.3 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}

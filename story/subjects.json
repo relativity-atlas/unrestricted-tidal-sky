@@ -1,0 +1,558 @@
+{
+ "subjects": [
+  {
+   "id": "petrov-classification",
+   "name": "Petrov classification",
+   "also": [
+    "petrov type",
+    "petrov types",
+    "algebraic classification of the weyl tensor",
+    "algebraic speciality"
+   ]
+  },
+  {
+   "id": "goldberg-sachs",
+   "name": "Goldberg–Sachs theorem",
+   "also": [
+    "goldberg sachs",
+    "shear-free congruence theorem",
+    "gs",
+    "gs theorem"
+   ]
+  },
+  {
+   "id": "killing-spinor",
+   "name": "Killing spinors and hidden symmetry",
+   "also": [
+    "killing spinor",
+    "hidden symmetry",
+    "killing-spinor equation",
+    "walker-penrose constant",
+    "walker-penrose integral",
+    "carter constant",
+    "conserved quantity along null geodesics"
+   ]
+  },
+  {
+   "id": "teukolsky",
+   "name": "Teukolsky equation",
+   "also": [
+    "teukolsky",
+    "teukolsky decoupling",
+    "black hole perturbations",
+    "gravitational perturbation theory"
+   ]
+  },
+  {
+   "id": "kerr",
+   "name": "Kerr spacetime",
+   "also": [
+    "kerr",
+    "rotating black hole"
+   ]
+  },
+  {
+   "id": "schwarzschild",
+   "name": "Schwarzschild spacetime",
+   "also": [
+    "schwarzschild"
+   ]
+  },
+  {
+   "id": "c-metric",
+   "name": "C-metric",
+   "also": [
+    "c metric",
+    "accelerating black holes"
+   ]
+  },
+  {
+   "id": "bianchi-ix",
+   "name": "Bianchi IX",
+   "also": [
+    "bianchi type ix",
+    "homogeneous cosmology"
+   ]
+  },
+  {
+   "id": "brill-lindquist",
+   "name": "Brill–Lindquist data",
+   "also": [
+    "brill lindquist",
+    "multi black hole initial data"
+   ]
+  },
+  {
+   "id": "type-i",
+   "name": "Type I (algebraically general)",
+   "also": [
+    "petrov type i",
+    "type 1",
+    "algebraically general"
+   ]
+  },
+  {
+   "id": "type-ii",
+   "name": "Type II",
+   "also": [
+    "petrov type ii",
+    "type 2",
+    "algebraic speciality",
+    "algebraically special"
+   ]
+  },
+  {
+   "id": "type-d",
+   "name": "Type D",
+   "also": [
+    "petrov type d",
+    "algebraically special",
+    "double repeated principal directions",
+    "algebraic speciality"
+   ]
+  },
+  {
+   "id": "principal-directions",
+   "name": "Principal null directions and merging directions",
+   "also": [
+    "principal null directions",
+    "dark directions",
+    "merger",
+    "algebraic speciality",
+    "petrov type"
+   ]
+  },
+  {
+   "id": "bending-shear",
+   "name": "Bending and shear of principal rays and frames",
+   "also": [
+    "geodesic and shear-free",
+    "shear-free",
+    "geodesic",
+    "shear",
+    "optical scalars",
+    "spin coefficients",
+    "newman-penrose formalism",
+    "np formalism"
+   ]
+  },
+  {
+   "id": "transverse-frames",
+   "name": "Transverse frames",
+   "also": [
+    "transverse frame",
+    "transverse tetrad",
+    "quasi-kinnersley",
+    "weyl scalars",
+    "newman-penrose formalism",
+    "gravitational-wave extraction",
+    "wave extraction"
+   ]
+  },
+  {
+   "id": "invariants-ij",
+   "name": "Scalar invariants I and J",
+   "also": [
+    "weyl invariants",
+    "curvature invariants"
+   ]
+  },
+  {
+   "id": "half-curl",
+   "name": "Free half-curl and the Ricci identities",
+   "also": [
+    "half curl",
+    "free data",
+    "ricci identities",
+    "integrability conditions"
+   ]
+  },
+  {
+   "id": "reconstruction",
+   "name": "Curvature reconstruction from optical readings",
+   "also": [
+    "inverse problem",
+    "curvature gradient",
+    "tidal readings",
+    "geodesic deviation"
+   ]
+  },
+  {
+   "id": "stability",
+   "name": "Stability and error bounds of reconstruction",
+   "also": [
+    "stable recovery",
+    "error estimate",
+    "ill-posed",
+    "conditioning",
+    "observational error"
+   ]
+  },
+  {
+   "id": "waves",
+   "name": "Extreme-curvature perturbations and wave equations",
+   "also": [
+    "gravitational waves",
+    "perturbation theory",
+    "psi0 psi4",
+    "decoupling",
+    "gravitational perturbation theory",
+    "black hole perturbation theory",
+    "weyl scalars",
+    "newman-penrose formalism"
+   ]
+  },
+  {
+   "id": "mass-reading",
+   "name": "Curvature mass reading (on vacuum type D: real part of the Aksteiner–Bäckdahl invariant)",
+   "also": [
+    "mass reading",
+    "mass parameter",
+    "black hole mass and spin",
+    "aksteiner-bäckdahl invariant",
+    "kerr mass",
+    "mass and spin"
+   ]
+  },
+  {
+   "id": "vacuum-realization",
+   "name": "Analytic vacuum realization and genericity",
+   "also": [
+    "local existence",
+    "jets",
+    "germs",
+    "generic"
+   ]
+  },
+  {
+   "id": "connection-obstructions",
+   "name": "Scalar potentials for the invariant connection",
+   "also": [
+    "integrating factor",
+    "third scalar",
+    "connection reconstruction"
+   ]
+  },
+  {
+   "id": "isometries",
+   "name": "Spacetimes with isometries",
+   "also": [
+    "symmetry group",
+    "killing vector",
+    "stationary axisymmetric"
+   ]
+  },
+  {
+   "id": "speciality-classification",
+   "name": "Classification by event, region and transition",
+   "also": [
+    "differential classification",
+    "atlas"
+   ]
+  }
+ ],
+ "results": {
+  "uts-proposition-1": {
+   "title": "Reconstructing vacuum curvature and its first two derivatives from the unrestricted tidal sky",
+   "subjects": [
+    "reconstruction",
+    "petrov-classification",
+    "principal-directions"
+   ]
+  },
+  "uts-classification-1": {
+   "title": "Proposed classification of vacuum speciality by event, region and transition data",
+   "subjects": [
+    "speciality-classification",
+    "principal-directions"
+   ]
+  },
+  "uts-theorem-2": {
+   "title": "Free half-curl of bending and shear at a regular type-I vacuum event",
+   "subjects": [
+    "half-curl",
+    "vacuum-realization",
+    "bending-shear",
+    "invariants-ij",
+    "type-i"
+   ]
+  },
+  "uts-proposition-3": {
+   "title": "Gradient of the isolated Weyl amplitude Ψ₂ from I and J, regular at types D and II",
+   "subjects": [
+    "invariants-ij",
+    "transverse-frames",
+    "principal-directions",
+    "type-ii",
+    "type-d"
+   ]
+  },
+  "uts-theorem-4": {
+   "title": "Goldberg–Sachs as a rate criterion near a type-D merger",
+   "subjects": [
+    "goldberg-sachs",
+    "bending-shear",
+    "transverse-frames",
+    "principal-directions",
+    "type-d"
+   ]
+  },
+  "uts-theorem-5": {
+   "title": "Quantitative converse of Goldberg–Sachs: the cube-root bound on Ψ₁",
+   "subjects": [
+    "goldberg-sachs",
+    "bending-shear",
+    "principal-directions"
+   ]
+  },
+  "uts-corollary-6": {
+   "title": "Type-D limits when bending and shear of two separated principal rays tend to zero on a region",
+   "subjects": [
+    "goldberg-sachs",
+    "petrov-classification",
+    "bending-shear",
+    "principal-directions",
+    "type-d"
+   ]
+  },
+  "uts-proposition-7": {
+   "title": "Logarithmic curvature gradient from the two repeated rays, their bracket and its derivative on a vacuum type-D region",
+   "subjects": [
+    "reconstruction",
+    "type-d"
+   ]
+  },
+  "uts-proposition-8": {
+   "title": "No uniform recovery of the logarithmic curvature gradient from one event's principal-ray readings in a merger",
+   "subjects": [
+    "stability",
+    "reconstruction",
+    "principal-directions"
+   ]
+  },
+  "uts-proposition-9": {
+   "title": "Station-array uncertainty in the logarithmic curvature gradient: square root of the reading error",
+   "subjects": [
+    "stability",
+    "reconstruction",
+    "principal-directions"
+   ]
+  },
+  "uts-proposition-10": {
+   "title": "The complete optical obstruction for a curvature-built Killing-spinor candidate",
+   "subjects": [
+    "killing-spinor",
+    "bending-shear",
+    "transverse-frames"
+   ]
+  },
+  "uts-proposition-11": {
+   "title": "Logarithmic curvature gradient from the tide's slope along four off-axis beams on a vacuum type-D region",
+   "subjects": [
+    "reconstruction",
+    "type-d"
+   ]
+  },
+  "uts-proposition-12": {
+   "title": "Possibly complex Killing vector and the gradient of the mass reading on a vacuum type-D patch",
+   "subjects": [
+    "killing-spinor",
+    "mass-reading",
+    "isometries",
+    "type-d"
+   ]
+  },
+  "uts-theorem-13": {
+   "title": "Detection of the free half-curl by the strain at matched type-I events",
+   "subjects": [
+    "half-curl",
+    "transverse-frames",
+    "type-i"
+   ]
+  },
+  "uts-proposition-14": {
+   "title": "Extreme Weyl perturbations as the first-order departure from Petrov type D",
+   "subjects": [
+    "waves",
+    "petrov-classification",
+    "principal-directions",
+    "type-d"
+   ]
+  },
+  "uts-proposition-15": {
+   "title": "Teukolsky operators in a transverse frame: a determinant potential of bending and shear",
+   "subjects": [
+    "teukolsky",
+    "waves",
+    "bending-shear",
+    "transverse-frames"
+   ]
+  },
+  "uts-proposition-16": {
+   "title": "Why repeated rays protect two wave equations on type D (Teukolsky) and one on strict type II",
+   "subjects": [
+    "teukolsky",
+    "waves",
+    "goldberg-sachs",
+    "type-ii",
+    "type-d"
+   ]
+  },
+  "uts-theorem-17": {
+   "title": "Wave-source bound near a double zero from a small tide and bounded derivatives",
+   "subjects": [
+    "waves",
+    "principal-directions"
+   ]
+  },
+  "uts-proposition-18": {
+   "title": "Mass reading from Ψ₂, expansions, twists, the ray bracket and its derivative on a vacuum type-D patch",
+   "subjects": [
+    "mass-reading",
+    "reconstruction",
+    "type-d"
+   ]
+  },
+  "uts-proposition-19": {
+   "title": "Mass magnitude and squared spin read from the curvature on a Kerr patch",
+   "subjects": [
+    "kerr",
+    "mass-reading"
+   ]
+  },
+  "uts-theorem-20": {
+   "title": "Local Kerr characterization by a constant positive mass reading and a ray test in vacuum type-D normal forms",
+   "subjects": [
+    "kerr",
+    "mass-reading",
+    "schwarzschild",
+    "type-d"
+   ]
+  },
+  "uts-proposition-21": {
+   "title": "Mass and ray tests on vacuum witness patches, including Kerr and the C-metric",
+   "subjects": [
+    "mass-reading",
+    "kerr",
+    "c-metric",
+    "type-d"
+   ]
+  },
+  "uts-proposition-22": {
+   "title": "Identical curvature at an event, different rates of optical recovery towards Schwarzschild",
+   "subjects": [
+    "bending-shear",
+    "goldberg-sachs",
+    "vacuum-realization",
+    "schwarzschild",
+    "principal-directions"
+   ]
+  },
+  "uts-proposition-23": {
+   "title": "The curvature Ψ₂ itself from optical coefficients and derivatives on type-D charts",
+   "subjects": [
+    "reconstruction",
+    "schwarzschild",
+    "type-d"
+   ]
+  },
+  "uts-lemma-C.1": {
+   "title": "Analytic vacuum metrics realizing compatible next-order curvature jets at an event",
+   "subjects": [
+    "vacuum-realization"
+   ]
+  },
+  "uts-proposition-24": {
+   "title": "Regional uniqueness of mixed optical coefficients on a twisting type-D patch",
+   "subjects": [
+    "reconstruction",
+    "type-d"
+   ]
+  },
+  "uts-proposition-25": {
+   "title": "Equal logarithmic curvature gradients at a type-D merger from equal readings at dense type-I stations",
+   "subjects": [
+    "reconstruction",
+    "principal-directions",
+    "type-i",
+    "type-d"
+   ]
+  },
+  "uts-proposition-26": {
+   "title": "Error bound on the logarithmic curvature gradient, uniform in the smallest opening under relative shear control",
+   "subjects": [
+    "stability",
+    "reconstruction",
+    "principal-directions"
+   ]
+  },
+  "uts-lemma-F.1": {
+   "title": "Lipschitz dependence of the logarithmic curvature gradient on optical data at finite opening",
+   "subjects": [
+    "stability",
+    "reconstruction",
+    "transverse-frames",
+    "principal-directions"
+   ]
+  },
+  "uts-lemma-F.2": {
+   "title": "Spread of logarithmic curvature gradients compatible with station-grid readings of given accuracy",
+   "subjects": [
+    "stability",
+    "reconstruction"
+   ]
+  },
+  "uts-proposition-27": {
+   "title": "Bianchi IX: matching extreme curvature and rates on a slice, different accelerations",
+   "subjects": [
+    "waves",
+    "bianchi-ix",
+    "type-i"
+   ]
+  },
+  "letter-theorem-1": {
+   "title": "Generic obstructions to a scalar potential for the connection left open by I and J",
+   "subjects": [
+    "connection-obstructions",
+    "vacuum-realization",
+    "brill-lindquist",
+    "invariants-ij",
+    "type-i"
+   ]
+  },
+  "letter-corollary-1": {
+   "title": "No gradient or holomorphic three-scalar form for the invariant covector of generic germs",
+   "subjects": [
+    "connection-obstructions",
+    "vacuum-realization",
+    "invariants-ij"
+   ]
+  },
+  "letter-proposition-1": {
+   "title": "No integrating factor or holomorphic three-scalar form near two Brill–Lindquist points",
+   "subjects": [
+    "connection-obstructions",
+    "brill-lindquist",
+    "invariants-ij"
+   ]
+  },
+  "letter-proposition-2": {
+   "title": "Vanishing obstructions on type-I vacua with commuting, orthogonally transitive symmetries",
+   "subjects": [
+    "connection-obstructions",
+    "isometries",
+    "invariants-ij",
+    "type-i"
+   ]
+  },
+  "letter-corollary-2": {
+   "title": "No rule built from curvature one-jet scalars for the covector near a Brill–Lindquist jet",
+   "subjects": [
+    "connection-obstructions",
+    "vacuum-realization",
+    "brill-lindquist",
+    "invariants-ij"
+   ]
+  }
+ }
+}

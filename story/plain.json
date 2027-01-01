@@ -1,0 +1,110 @@
+{
+ "uts-proposition-1": {
+  "plain": "From one event in vacuum, ideal calibrated readings of the tide and of its first two rates of change along the rays, taken over an open patch of the sky, determine 5, 12 and 21 independent complex curvature components, each count at fixed lower orders and with known weights removed. The dark directions of a nonzero pattern, with their multiplicities, fix it only up to one complex factor, which one calibrated tide away from them supplies."
+ },
+ "uts-classification-1": {
+  "plain": "This is a proposal, not a theorem: sort the properties of special vacuum fields by the data that decide them. The data can be given at one event, on a region, or along a family of geometries compared as directions merge."
+ },
+ "uts-theorem-2": {
+  "plain": "At a vacuum event of general type, under the conditions stated below, the curvature data split into the two scalar invariants with their derivatives and a remainder: the frame, its bending and shear, and three complex components of a half-curl that the Ricci identities leave free. From a regular analytic starting field with a suitable slice, every prescribed difference in this half-curl is realized by a local analytic vacuum metric that agrees in the stated data at the event."
+ },
+ "uts-proposition-3": {
+  "plain": "In a transverse frame, one of the three characteristic curvature strengths is a root of a cubic built from the two invariants, and its gradient follows from theirs wherever a stated denominator is nonzero. At nonflat type D and at strict type II, for the simple root, that denominator does not vanish."
+ },
+ "uts-theorem-4": {
+  "plain": "Take a family of vacuum fields on the registered symmetric transverse chart whose dark directions merge in two pairs with distinct limiting axes and nonzero isolated curvature strength, under the rate hypothesis stated below. Then the bending and shear of all four principal rays, the curves that follow the four directions, fade in the registered ray frames faster than the opening scale if and only if one covector, X, fades faster than the splitting ratio."
+ },
+ "uts-theorem-5": {
+  "plain": "In a four-dimensional vacuum spacetime, on an observer ball of fixed radius and compact closure, with rays of unit energy for a smooth timelike observer and under the bounds stated below, follow a continuous principal direction that is smooth where it is simple, and simple at the centre. If its combined bending and shear are at most ε wherever it is simple, then the size of the curvature component Ψ₁ at the centre is at most a constant, depending only on those bounds and the radius, times the cube root of ε. With a second such ray, a fixed positive angle between the two at the centre and a positive lower bound on the central Weyl quartic norm, each direction has a distinct companion within the same order for small ε."
+ },
+ "uts-corollary-6": {
+  "plain": "Take a sequence of vacuum metrics on a common region that satisfies the hypotheses of the regional theorem for two followed, separated rays, whose bending and shear tend to zero, under the uniformity and compactness conditions stated below. Then every limiting metric of the sequence is vacuum type D."
+ },
+ "uts-proposition-7": {
+  "plain": "On an open nonflat vacuum region of type D, where the screen projection of the bracket of the two repeated rays is nonzero, the logarithmic gradient of the curvature strength can be read from the light rays in a registered screen. It uses their expansions and twists, the bracket, and the way the bracket changes nearby."
+ },
+ "uts-proposition-8": {
+  "plain": "In two analytic vacuum families, compared in the same calibrated frame, the listed principal-ray readings at one event approach each other as the directions merge, while the logarithmic curvature gradients differ by a fixed amount, so these readings give no uniform modulus of continuity for the gradient. A second station a small distance away distinguishes the two families, under the conditions stated below."
+ },
+ "uts-proposition-9": {
+  "plain": "On the smooth class of proportional openings stated below, take ideal stations in a common metric frame, spaced in spacetime at about the fourth root of the reading error η in fixed calibration units: two compatible records fitting the same measurements then have logarithmic curvature gradients within a constant times the square root of η at an interior station. The constant does not deteriorate as the smallest opening closes, provided the stated derivative bounds, registration, relative control of the shears of the axes and lower bounds hold."
+ },
+ "uts-proposition-10": {
+  "plain": "The curvature suggests a candidate for a hidden symmetry of light rays. For this candidate, in vacuum and on the symmetric transverse chart, the four coefficients of the bending and shear of the frame's two axes give the full obstruction: when they vanish, its equation holds."
+ },
+ "uts-proposition-11": {
+  "plain": "Throughout an open vacuum region of type D, the tide along a beam changes at five thirds of its own value times the relative rate of change of the curvature strength. Four nonzero tides away from the dark directions, with calibrated slopes and ray directions that span spacetime, therefore determine that relative gradient."
+ },
+ "uts-proposition-12": {
+  "plain": "On an open connected nonflat vacuum patch of type D, with frame, orientation and root fixed as stated below, the curvature-built spinor yields a Killing vector, possibly complex. The change of the mass reading from place to place is minus the imaginary part of the twist of this vector."
+ },
+ "uts-theorem-13": {
+  "plain": "Compare two regular type-I events, on the same sheet and under the chart condition stated below, that agree in all the data listed there and differ only in the free half-curl. The strain of the curvature-built vector then differs by an invertible linear map of that difference, while its curl, its twist and the gradient of the mass reading agree."
+ },
+ "uts-proposition-14": {
+  "plain": "At a type-D event with nonzero curvature, let the field vary along a family and take the initial rates of change of the tide at the two distinct old double zeros, held fixed, in a registered principal frame. They are precisely the two complex components of the first-order change that lead away from type D. If both vanish, the change is tangent to type D at first order, and nothing is said beyond that order."
+ },
+ "uts-proposition-15": {
+  "plain": "In a smooth transverse frame on an open vacuum region where the isolated curvature strength does not vanish, under the further conditions stated below and for the ordered wave expression defined there, the exact equations for the two extreme curvature components contain the same potential. It is three times the determinant of the four coefficients of the bending and shear of the frame's two axes."
+ },
+ "uts-proposition-16": {
+  "plain": "For vacuum families in transverse frames, one repeated ray that persists on an open strict type-II background protects the linear wave equation of the extreme component aligned with it. On an open principal type-D background the two repeated rays protect both equations."
+ },
+ "uts-theorem-17": {
+  "plain": "On a patch with a safety margin, follow the tide U at the stationary point of the pattern near a double zero, with the isolated curvature strength bounded away from zero. If the size of U is at most η, k of its derivatives are uniformly bounded, with k an integer greater than 2, and the operator coefficients vary boundedly as stated below, then on the regular dyad chart the interior source in the wave equation is of order η to the power 1 − 2/k."
+ },
+ "uts-proposition-18": {
+  "plain": "On an open vacuum type-D patch, on one sheet and where the screen projection of the bracket of the two repeated rays is nonzero, the mass reading can be written in optical terms. It uses a cube root w of the negative reciprocal of the isolated amplitude (w³ = −1/Ψ₂), the expansions and twists of the two bundles, and the bracket with its derivative."
+ },
+ "uts-proposition-19": {
+  "plain": "On a regular Kerr patch, on the matched branch of the cube root, the mass reading gives the size of the mass parameter, not its sign. Once a region is identified as Kerr, in the same normalization, the angular part of the cube root gives the square of the spin parameter."
+ },
+ "uts-theorem-20": {
+  "plain": "Within one regular chart of the established normal forms of vacuum type-D fields, and under the conditions stated below, a mass reading that is a positive constant throughout, together with a sign test along one repeated ray at one event, implies that the metric is locally Kerr, Schwarzschild included. The statement is local and allows a mass parameter of either sign."
+ },
+ "uts-proposition-21": {
+  "plain": "Six vacuum spacetimes are compared on stated patches and curvature sheets, and the entries of the table hold there. In that table Kerr passes both the mass test and the ray test, three other type-D examples pass one of them alone, and equal entries do not mean equal geometry."
+ },
+ "uts-proposition-22": {
+  "plain": "Two families of local analytic vacuum fields have the same Weyl tensor at a marked event for every small value of the parameter and the same Schwarzschild endpoint. For the unit-energy principal rays of the registered observer (the curves that follow the principal directions), with the screen orthogonal to it, their bending and shear at that event fade at different rates."
+ },
+ "uts-proposition-23": {
+  "plain": "On an open principal vacuum type-D chart, under the nonvanishing conditions stated below, optical coefficients and certain of their derivatives give the curvature strength itself, not only its relative change. A separate form covers an open stratum where the two mixed coefficients vanish, a case that includes Schwarzschild."
+ },
+ "uts-lemma-C.1": {
+  "plain": "Given an analytic vacuum field near an event, a prescribed change of the next order of curvature derivatives at that event is realized by an actual analytic vacuum metric, provided it meets the compatibility conditions stated below. The lower-order metric data at the event stay as they were, and analytic dependence on a parameter is preserved near each value of the parameter."
+ },
+ "uts-proposition-24": {
+  "plain": "On an open connected nonflat vacuum type-D patch, in a principal frame and where the expansion-and-twist coefficients of both rays are nonzero, a formula stated below gives the sideways derivative of their product. Where the first ray also twists, this derivative and the bracket reading determine the two remaining mixed coefficients; established type-D identities are used as input."
+ },
+ "uts-proposition-25": {
+  "plain": "If compatible smooth vacuum geometries agree on the full normalized optical readings at a dense set of resolved, spanning type-I stations, in the same physical registration, then the logarithmic gradient of the isolated curvature strength also agrees at a nonflat type-D merger in the closure of that set. This holds by continuity on the matched branch."
+ },
+ "uts-proposition-26": {
+  "plain": "On the class of compatible records described in the paper, with the shears of the axes controlled relative to the openings, the error in each component of the reconstructed logarithmic curvature gradient is at most a chart-dependent constant times the sum of the specified absolute data errors. The constant does not depend on the smallest nonzero opening."
+ },
+ "uts-lemma-F.1": {
+  "plain": "For compatible records under the conditions stated below, which satisfy all the bounds listed there at the event considered, each component of the logarithmic curvature gradient differs between two records by at most a constant times the sum of the differences of the listed data. The constant depends on the bounds and not on how small the openings are."
+ },
+ "uts-lemma-F.2": {
+  "plain": "On the class of fields stated below, with readings accurate to η at every point of a grid with spacing equal to the fourth root of η, and η small enough, consider all records of the class that fit the same measurements. At the central point x₀ of the grid, the chart components of their gradients lie within a constant times the square root of η of each other."
+ },
+ "uts-proposition-27": {
+  "plain": "In diagonal vacuum Bianchi IX, a family of spatially homogeneous spacetimes, there are vacuum data near a specified strict type-I point whose registered extreme curvature fields and first rates of change match everywhere on their initial slices, and whose accelerations differ. The numbers below establish this at that point."
+ },
+ "letter-theorem-1": {
+  "plain": "In the normalization in which the question was posed, the obstruction forms built from the covector left open by the two scalar invariants, and those of its related covectors (the rescaled covector and, on all three transverse branches, the bending-and-shear covector of the curvature-selected frame), are nonzero for an open and dense set of germs of analytic vacuum metrics at a point, in the topology of k derivatives for every k ≥ 4. On a connected real-analytic vacuum spacetime each of the first two forms either vanishes identically on the regular type-I region or is nonzero on an open dense subset of the spacetime. For the example, the real-analytic vacuum development of three-centre Brill–Lindquist data, both are nonzero on open dense subsets of a connected neighbourhood of the initial hypersurface."
+ },
+ "letter-corollary-1": {
+  "plain": "For a generic analytic vacuum germ, in the sense stated below and in the normalization in which the question was posed, the covector left open by the two scalar invariants is not a gradient, and no nonvanishing local C¹ factor makes it one. It is also not a combination of the gradients of the two invariants and one further C² complex function with coefficients holomorphic in their values."
+ },
+ "letter-proposition-1": {
+  "plain": "At two stated points of one vacuum field, developed from data with three centres, the obstruction forms are nonzero in the normalization in which the question was posed. Near these points the covector has no local C¹ integrating factor and no representation through the two invariants and one further C² complex function with holomorphic coefficients."
+ },
+ "letter-proposition-2": {
+  "plain": "On vacuum type-I regions with an abelian two-parameter symmetry group of the kind stated below, the obstruction forms of the covector, in the normalization in which the question was posed, vanish identically, and those of the related covectors vanish at regular points. If in addition the germ is real-analytic and the gradients of the two invariants are independent at a point, the covector is near it a combination of these two gradients, with coefficients that depend holomorphically on the invariants."
+ },
+ "letter-corollary-2": {
+  "plain": "Consider the analytic vacuum germs whose curvature and first curvature derivative at a point lie in an open set containing those at the Brill–Lindquist origin. No rule writes the covector on every one of them as a combination of gradients of finitely many natural scalars of the kind stated below, with coefficients that are functions of those data."
+ }
+}

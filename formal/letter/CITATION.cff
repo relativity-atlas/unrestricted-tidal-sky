@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below. The code is licensed under MIT (LICENSE); the texts are licensed under CC-BY-4.0 (LICENSE-TEXTS)."
+title: "Lean 4 certificates for the article 'Scalar-potential obstructions in Petrov type-I vacuum spacetimes' (working title: 'Beyond the two invariants: the covector of a Petrov type-I vacuum')"
+version: "0.6.2"
+type: software
+authors:
+  - name: "Oliver Elbracht"
+    orcid: "https://orcid.org/0009-0009-3485-6310"
+date-released: "2026-11-06"
+doi: "10.5281/zenodo.24780834"
+repository-code: "https://doi.org/10.5281/zenodo.24780834"
+license: MIT
+abstract: "Machine-checked algebraic steps (Lean 4.34.1 with Mathlib at a pinned commit) of the proofs in the Letter: the exterior-power step, the Frobenius step, the reduction identity, the value-only lemma, the density step, the algebraic core of the argument that no one-jet rule exists, the integrating-factor step of the transfer to b, and the algebra relating the Nijenhuis tensor of the almost-complex structure of a curvature branch to the covector b, with a dictionary from each Lean theorem to the claim of the Letter it serves. Version 0.6.2 contains 207 theorems in eleven modules (85 in the five modules that carry a dictionary to the claims of the Letter)."
+keywords:
+  - Lean 4
+  - Mathlib
+  - Petrov type I
+  - vacuum spacetimes
+  - differential forms

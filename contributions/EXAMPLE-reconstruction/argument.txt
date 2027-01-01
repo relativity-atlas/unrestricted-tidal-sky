@@ -1,0 +1,8 @@
+At p = 0 the binary quartic is P(z,w) = 6 z^2 w^2.
+
+The factor z^2 vanishes to order 2 at the point [z:w] = [0:1] (that is, z = 0), and the factor w^2 vanishes
+to order 2 at [z:w] = [1:0] (that is, z = infinity). The two multiplicities add up to 4, the degree of the
+binary quartic, so there are no other roots.
+
+The root at infinity exists only because the degree is held at 4. Read as a polynomial in z alone, 6 z^2 has
+degree 2 and shows the root z = 0 only.

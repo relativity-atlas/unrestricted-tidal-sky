@@ -1,0 +1,116 @@
+name: gate
+
+# Versions used by the jobs: Python 3.12 (all jobs), Node 26 (site job). Actions are pinned by major version tag.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      commit_sha:
+        description: "Commit to replay (40 hex characters). Read the contributed code at this commit first."
+        required: true
+      contribution:
+        description: "Folder name under contributions/"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  gate:  # Python standard library only
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0  # the scope step compares with the base branch
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # No step below runs a contributed check script on a pull request (GATE_NO_EXEC).
+      - name: Scope of the pull request
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPOSITORY: ${{ github.repository }}
+        run: python3 tools/pr_scope.py "origin/$BASE_REF" --head-repository "$HEAD_REPOSITORY" --base-repository "$BASE_REPOSITORY"
+      - name: Validate cards
+        run: python3 tools/gate_validate.py
+      - name: Gate tests
+        env:
+          GATE_NO_EXEC: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+        run: python3 tools/test_gate.py
+      - name: Control and scope tests
+        env:
+          GATE_NO_EXEC: ${{ github.event_name == 'pull_request' && '1' || '0' }}
+        run: |
+          python3 tools/test_controls.py
+          python3 tools/test_pr_scope.py
+
+  site:  # the site is generated here, never committed
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "26"
+      - name: Build the site into a temporary folder
+        run: python3 tools/build_site.py --out "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/atlas/site"
+      - name: Site tests
+        run: ATLAS_SITE="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/atlas/site" ATLAS_REAL=1 ATLAS_RECORDS=records python3 tools/test_site.py
+
+  replay:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      COMMIT_SHA: ${{ inputs.commit_sha }}
+      CONTRIBUTION: ${{ inputs.contribution }}
+    steps:
+      - name: Check the inputs
+        run: |
+          [[ "$COMMIT_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "commit_sha must be 40 hex characters"; exit 1; }
+          [[ "$CONTRIBUTION" =~ ^[A-Za-z0-9][A-Za-z0-9_-]*$ ]] || { echo "bad folder name"; exit 1; }
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.commit_sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Validate the card
+        # --before-replay: a changed admitted folder must be replayable, since the new replay record repairs it
+        run: python tools/gate_validate.py --before-replay "contributions/$CONTRIBUTION"
+      - name: Install the pinned dependencies of the card
+        run: |
+          python3 -c 'import json,os; print("\n".join(json.load(open("contributions/%s/card.json" % os.environ["CONTRIBUTION"]))["check"]["dependencies"]))' > "$RUNNER_TEMP/requirements.txt"
+          if grep -q . "$RUNNER_TEMP/requirements.txt"; then
+            python3 -m pip install --only-binary=:all: -r "$RUNNER_TEMP/requirements.txt"
+          fi
+      - name: Replay without network
+        # New network namespace; then back to the runner user with no supplementary groups and no new privileges.
+        run: |
+          sudo unshare --net -- setpriv --reuid="$(id -u)" --regid="$(id -g)" --clear-groups --no-new-privs \
+            env PATH="$PATH" LANG=C.UTF-8 "$(command -v python3)" tools/gate_replay.py "contributions/$CONTRIBUTION" \
+            --i-have-read-the-code --commit "$COMMIT_SHA" --out "$RUNNER_TEMP/replay-record.json"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: replay-record
+          path: ${{ runner.temp }}/replay-record.json

@@ -1,0 +1,147 @@
+{
+ "scripts": [
+  {
+   "script": "accelerating-witnesses/accelerating_witnesses.py",
+   "sha256": "e26a568633ea9187b18fdc8642f9b2442ef1d0a40b007eb085aa9ffadf9b4eeb",
+   "shipped_control_option": [
+    "--mutate",
+    "orientation_plus_i"
+   ]
+  },
+  {
+   "script": "bianchi-ix/bianchi_ix_convention.py",
+   "sha256": "073cb62e66bfb574b3ced809c2541799aeae6188525b430b69ade5ba92caaaf6",
+   "shipped_control_option": []
+  },
+  {
+   "script": "bivector-divergences/bivector_divergence_convention.py",
+   "sha256": "96f575b9b414e04dd0368b8e463c822f4e0e7ecbe4196972bb531f5522a5d608",
+   "shipped_control_option": []
+  },
+  {
+   "script": "bridge-families/bridge_families.py",
+   "sha256": "5c5a7e56e5f2398aa2557f6aa54ef2e32364b11f225d680a6bd9da106b49f84b",
+   "shipped_control_option": [
+    "--mutate",
+    "unit_energy_off"
+   ]
+  },
+  {
+   "script": "central-wave-trace-rate/central_wave_rate.py",
+   "sha256": "0b0bbd4e34a9b4749edf8818df73d08f2c43d4e56bc020903575a9f66a0f5121",
+   "shipped_control_option": [
+    "--mutate"
+   ]
+  },
+  {
+   "script": "charged-spin-reading/spin_reading.py",
+   "sha256": "f1394220ebdae9e6ee33007f6cc107c6bac483c5c9bddea4a86373cbac0b0ba0",
+   "shipped_control_option": []
+  },
+  {
+   "script": "first-variation-witness/first_variation_witness.py",
+   "sha256": "344b51b8846bb348895e7c77f92596e1c76f74f8e132dac1f902d5809637e423",
+   "shipped_control_option": [
+    "--mutate"
+   ]
+  },
+  {
+   "script": "gowdy-extremes/gowdy_extremes.py",
+   "sha256": "f9f96f1b06084764c8e89627a251c00fdfea38aa0b03a03d41d4517247718fb2",
+   "shipped_control_option": []
+  },
+  {
+   "script": "gowdy-rate-recovery/gowdy_rate_recovery.py",
+   "sha256": "3d7d412a7bc2339565209c99abaa9ea1403ad17660317f9a10e5505001f16722",
+   "shipped_control_option": []
+  },
+  {
+   "script": "gowdy-source-remainder/gowdy_source_remainder.py",
+   "sha256": "aacc1c1fe39c4f6252fd7ebd15411359f774df01989a73083a54eb56044dc01e",
+   "shipped_control_option": [
+    "--mutate"
+   ]
+  },
+  {
+   "script": "groebner-basis-one/groebner_basis_one.py",
+   "sha256": "2528fa31847ba961de9da1852d2e3f479dac1db50bdd84cfd410a5779e69b2ff",
+   "shipped_control_option": []
+  },
+  {
+   "script": "groebner-basis-one-additions/groebner_certificate.py",
+   "sha256": "5c8786ef2ef0a6ed2e4b427762c72b8dd890d71b6b89815a71a485b80bb8f199",
+   "shipped_control_option": [
+    "--perturb"
+   ]
+  },
+  {
+   "script": "kasner-mass-reading/kasner_reading.py",
+   "sha256": "4d5b8b9c157ebbce8111df4e7533b1235a18cdd097870c7abd96b5fbcdcf23e2",
+   "shipped_control_option": []
+  },
+  {
+   "script": "mass-wave-row/mass_wave_row.py",
+   "sha256": "1c2ebe809eea59a97353ea59a79221439844b030eb8f6e1b705220fb227d5755",
+   "shipped_control_option": [
+    "--mutate"
+   ]
+  },
+  {
+   "script": "mass-wave-source/mass_wave_source.py",
+   "sha256": "431c2ea9f7897d4fb4dbc62482e55a92bfe487ecdb8ec2ae12340df7fdd0b07b",
+   "shipped_control_option": []
+  },
+  {
+   "script": "matched-kerr-gradients/gradient_match.py",
+   "sha256": "e6d3e06c035e561dc2d728f4bc13032fd54bd2c6563e6d8a90a9996f340f90fa",
+   "shipped_control_option": []
+  },
+  {
+   "script": "minor-determinant/ricci_minor.py",
+   "sha256": "10604d1acf0c209e028767158da16feb13cd11e1cd37c5c14d088a57179881a8",
+   "shipped_control_option": []
+  },
+  {
+   "script": "regularity-tensor/regularity_tensor.py",
+   "sha256": "c76330bd52f7d826b7a7a57c4e64a1d880dbc7c3584f21ef90a0ecff19d533d4",
+   "shipped_control_option": []
+  },
+  {
+   "script": "robinson-trautman-control/robinson_trautman_control.py",
+   "sha256": "6cfaee6b5846a7d6ad9a047d5c5d55e525df5624db23b33fa78a16c0208d3fd7",
+   "shipped_control_option": []
+  },
+  {
+   "script": "robinson-trautman-wave/first_order_extreme.py",
+   "sha256": "823f3f99c4e3081a3d5377b0620f7483b877c2730e7d9fc72db62820adbf4238",
+   "shipped_control_option": []
+  },
+  {
+   "script": "sky-shear-difference/sky_shear_difference.py",
+   "sha256": "b79fc0ad453e121a04ba87bdc17556ce18e70e978441de28816d9e956b259774",
+   "shipped_control_option": [
+    "--mutate"
+   ]
+  },
+  {
+   "script": "teukolsky-route-differences/teukolsky_routes.py",
+   "sha256": "2157dde32defb0f3fc9433ac53c5502930ed7fdb0215fd5d71837e94254b2c9b",
+   "shipped_control_option": []
+  },
+  {
+   "script": "trial-reading-twist/trial_twist.py",
+   "sha256": "3f1b58a3f7b81966c7828eb42c08f044c7619e1397b492d0a14c0b8779c83b44",
+   "shipped_control_option": []
+  },
+  {
+   "script": "wave-sources-spin-and-wave/wave_sources_spin_and_wave.py",
+   "sha256": "6026cbb92b49f8d96d8cd7d8dd08c5df0f63c208acb213eb2cbc7c2b62e256fb",
+   "shipped_control_option": []
+  },
+  {
+   "script": "wave-trace-rate/wave_rate.py",
+   "sha256": "084bb9a64d3dc049be97bc3f743a821831bbe321618437c5ace029b4f3fbed7f",
+   "shipped_control_option": []
+  }
+ ]
+}

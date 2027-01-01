@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "records/links.json: which deposited calculation bears on which result",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "card": {"type": "string", "minLength": 1},
+          "script": {"type": "string", "minLength": 1},
+          "basis": {"type": "string", "pattern": "[\\s\\S]*\\S[\\s\\S]*"},
+          "supports": {"type": "string", "pattern": "[\\s\\S]*\\S[\\s\\S]*"},
+          "leaves_open": {"type": "string", "pattern": "[\\s\\S]*\\S[\\s\\S]*"},
+          "kind": {"type": "string", "pattern": "[\\s\\S]*\\S[\\s\\S]*"}
+        },
+        "required": ["card", "script", "basis", "supports", "leaves_open", "kind"]
+      }
+    }
+  },
+  "required": ["links"]
+}

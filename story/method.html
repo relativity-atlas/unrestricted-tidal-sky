@@ -1,0 +1,55 @@
+<!--
+title: The method: six steps and nine questions
+description: How to read an established equation of general relativity through the Unrestricted Tidal Sky: six steps, three domains (event, region, transition) and three questions (determination, visibility, stable recovery), with a worked reading and a checklist.
+-->
+<section>
+  <p class="kicker">Method</p>
+  <h1>Six steps and nine questions</h1>
+  <p class="lede">The framework is a way of asking, not a list of answers. It takes a complete physical description, recovers the classical structures from it, and asks of each selection what it retains, what it conceals and what it constrains.</p>
+</section>
+
+<section id="steps">
+  <h2>The six steps</h2>
+  <p>As printed in the paper:</p>
+  {{steps}}
+  <p>A counterexample is admissible when it is an exact vacuum solution, or a vacuum germ where the text says so.</p>
+</section>
+
+<section id="grid">
+  <h2>The nine questions</h2>
+  <p>A property of a gravitational field is established at an <strong>event</strong>, on a <strong>region</strong> or along a <strong>transition</strong>. In each domain one can ask what is <strong>determined</strong>, what is <strong>visible</strong> and what can be <strong>stably recovered</strong>. That gives nine cells. A result belongs to the cell that names the information it needs and the question it answers.</p>
+  {{grid}}
+  <p>The paper separates four situations that are easy to confuse.</p>
+  <blockquote class="paper">
+    <p>Selecting principal directions can conceal information without constraining the geometry. Requiring their multiplicity to persist throughout a region can exclude variations that remain admissible at an individual event. An exact reconstruction can become unstable along a transition, and a differential quantity can disappear from one equation through cancellation while remaining detectable through another.</p>
+    <footer>The Unrestricted Tidal Sky, Introduction</footer>
+  </blockquote>
+</section>
+
+<section id="worked">
+  <h2>A worked reading: one term of the wave equation</h2>
+  <p>The exact extreme-curvature equations of Stewart and Walker, in the operator form of Bini, Cherubini, Jantzen and Ruffini, contain a common scalar term for both extreme Weyl components. The paper reads it from the unrestricted sky.</p>
+  <p><span data-ref="prop:projection">In a transverse frame on an open vacuum region with \(\Psi_2\ne0\), with the residual spin and boost fixed, the corresponding multiplicative wave potential is \(V=\tfrac32\,b\cdot b=3(\kappa\nu-\lambda\sigma)\), the determinant of the two optical rows that supply the outer components of the Killing-spinor obstruction.</span></p>
+  <ol class="reading">
+    <li><strong>What does the classical setting hold fixed?</strong> An open vacuum type-D region, with the frame along the repeated directions. There all four coefficients vanish, so the term is absent and so is the obstruction to hidden symmetry.</li>
+    <li><strong>What does the equation actually use?</strong> Its explicit potential term uses only the determinant of the two rows; the other coefficients of the wave operator still depend on the geometry. <span data-ref="prop:spinor">For the curvature-built spinor candidate, on the symmetric transverse chart, the four optical coefficients give the full obstruction.</span></li>
+    <li><strong>What follows?</strong> The two simplifications coincide at the endpoint and have different conditions of emergence before it. <span data-ref="prop:protect">On an open strict vacuum type-II background the repeated ray protects the aligned linear extreme equation, and on type D the two repeated rays protect both; the equations are those of Stewart and Walker and of Teukolsky.</span></li>
+    <li><strong>What stays open?</strong> A vanishing determinant alone does not establish that a wave equation decouples; the regional hypotheses of the linked results are needed. <span data-ref="thm:source">Under the bounds stated in the theorem (a buffered patch, \(|\Psi_2|\) bounded away from zero, \(|U|\le\eta\) for the tidal value \(U\) followed in the paper, a uniform spacetime \(C^k\) bound on \(U\) with \(k>2\) an integer, bounded variations of the normalized operator coefficients), the interior source defined in the paper is of order \(\eta^{1-2/k}\) on the regular dyad chart.</span></li>
+  </ol>
+  <p>The equation was known. The reading shows which of its inputs are doing the work.</p>
+</section>
+
+<section id="apply">
+  <h2>Applying it to your equation</h2>
+  <p>Before any calculation, write down five things. A contribution record on this site has fields for the hypotheses, for what is held fixed, and for the results or open cells it bears on.</p>
+  <ol>
+    <li><strong>The class.</strong> Which spacetimes are admitted: vacuum, a Petrov type, analytic, an exact solution or a germ at a point.</li>
+    <li><strong>What is held fixed.</strong> Frame, normalisation, branch of a root, the region, the data at lower order. A statement is only as wide as this list allows.</li>
+    <li><strong>The reading.</strong> What is measured or computed: which components, at which order, at one event or on a set.</li>
+    <li><strong>The target.</strong> What is to be inferred from the reading.</li>
+    <li><strong>The cell.</strong> Event, region or transition; determination, visibility or stable recovery.</li>
+  </ol>
+  <p>Then ask the question of the cell. For determination: can two admitted geometries share the reading and differ in the target? For visibility: which admitted variations leave the reading unchanged at first order? For stable recovery: if the reading is wrong by a small amount, how wrong can the target be, and does the bound survive along the transition?</p>
+  <p>A missing answer is an open question, never a negative result. A reconstruction that confirms every sign of a familiar equation is a complete contribution: it tells the next reader which inputs the equation needs.</p>
+  <p class="actions"><a class="button" href="/open/">Open questions</a> <a class="button ghost" href="/contribute/">How to contribute</a></p>
+</section>

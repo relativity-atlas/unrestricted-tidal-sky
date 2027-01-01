@@ -1,0 +1,39 @@
+{
+ "computed": {
+  "b_part_of_Box_q": "4*(-e + 3*q)*(e + 3*q)*(kap*nu - lam*sig)/(3*q)",
+  "b_part_of_Box_q_free_of_bbar": true,
+  "checks": {
+   "bianchi_rows_on_generic_tetrad": true,
+   "derived_b_part_of_box_e_equals_print": true,
+   "derived_box_e_equals_seed_box_e": true,
+   "derived_box_q_equals_seed_box_q": true,
+   "generic_tetrad_all_spin_coefficients_nonzero": true,
+   "generic_tetrad_normalized": true,
+   "rate_of_box_e_equals_print_1040_1029": true,
+   "ricci_identities_on_generic_tetrad": true,
+   "seed_spin_coefficients_from_jet": true
+  },
+  "delta_N_Box_e_at_r1": "1040*alpha/1029",
+  "delta_N_Box_q_at_r1": "80*alpha/343",
+  "seed_q_e_b": [
+   "9/(49*r**2)",
+   "3/(49*r**2)",
+   "[3*sqrt(2)/(28*r), -3*sqrt(2)/(28*r), 0, 0]"
+  ],
+  "seed_raw_lambda_sigma_nu_kappa": "[3*sqrt(2)/(28*r), 3*sqrt(2)/(28*r), 0, 0]",
+  "weyl_sign_s": "-1"
+ },
+ "inputs": {
+  "event": "r = 1",
+  "f": "f_01 = f_23 = alpha (frame order l, n, m, mbar), others zero",
+  "mutate": false,
+  "seed": "g = r^(-4/7) dt^2 - dr^2 - r^(6/7) dy^2 - r^(12/7) dv^2"
+ },
+ "manuscript": {
+  "delta_N_Box_e": "1040*alpha/1029",
+  "delta_N_Box_q": "80*alpha/343"
+ },
+ "python": "3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]",
+ "sympy": "1.14.0",
+ "verdict": "AGREES"
+}
